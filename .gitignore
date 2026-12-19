@@ -18,3 +18,9 @@ data/integrated/
 
 # Notas internas de continuidade da sessão
 docs/CONTINUACAO.md
+
+# Roteiros pessoais de apresentação: manter apenas na máquina local
+docs/roteiro*.md
+scripts/build_presentation_script.py
+scripts/templates/presentation_script.html
+entregaveis/guia-didatico/roteiro-*

@@ -17,7 +17,7 @@ O dossiê principal foi aprovado e a decisão aplicada ao checkpoint. Comparaç�
 | Alternativa Kubernetes | deployment/validation.json | Helm lint/render; sem imagem construída ou cluster executado |
 | Revisão dos pareceres | revisao-humana/declaracao-usuario.json | Aprovação global considerada por instrução do usuário; sem notas individuais ou calibração quantitativa inventadas |
 | Falha no pedido livre | diagnostico-ultima-execucao/result.json; docs/incidentes/INC-008.md | Pergunta sobre Tabata rodou sem filtro de deputado, pesquisou três de cinco empresas e recebeu falso PASS. Corrigida com resolução por catálogo, veto determinístico e reexecução real; resultado anterior preservado |
-| Vídeo | docs/roteiro-video.md | Roteiro pronto; gravação pessoal pendente |
+| Vídeo | Material de gravação mantido localmente | Roteiro pronto; gravação pessoal pendente |
 
 Os caminhos da tabela sem prefixo estão sob entregaveis/. Comparações detalhadas: [comparacoes.md](comparacoes.md). Fontes: [fontes-pesquisador.md](fontes-pesquisador.md). Configuração e publicação: [deployment](../deployment/README.md).
 

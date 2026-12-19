@@ -6,6 +6,22 @@ from hashlib import sha256
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
+local_only = {
+    "docs/CONTINUACAO.md",
+    "scripts/build_presentation_script.py",
+    "scripts/templates/presentation_script.html",
+}
+
+
+def include_in_delivery(path):
+    relative = path.relative_to(root).as_posix()
+    return (
+        relative not in local_only
+        and not (relative.startswith("docs/roteiro") and relative.endswith(".md"))
+        and not relative.startswith("entregaveis/guia-didatico/roteiro-")
+    )
+
+
 files = []
 for directory in [
     "src",
@@ -54,6 +70,7 @@ files.extend(
     and p.suffix in {".json", ".jsonl", ".xml", ".pdf", ".png", ".md", ".csv", ".html", ".yaml", ".dot"}
 )
 archive = root / "entregaveis/mapa-fornecedores-camara.zip"
+files = [path for path in files if include_in_delivery(path)]
 with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
     for path in sorted(set(files)):
         z.write(path, path.relative_to(root))
