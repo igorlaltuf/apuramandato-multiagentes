@@ -29,6 +29,7 @@ for directory in [
 for name in [
     "README.md",
     "PLANO_DE_IMPLEMENTACAO.md",
+    "PROPOSTA_DO_PROJETO.md",
     "REQUISITOS_DO_TRABALHO.md",
     "pyproject.toml",
     "uv.lock",
@@ -50,7 +51,7 @@ files.extend(
     for p in (root / "entregaveis").rglob("*")
     if p.is_file()
     and p.name != "pacote-manifest.json"
-    and p.suffix in {".json", ".jsonl", ".xml", ".pdf", ".png", ".md", ".csv", ".html", ".yaml"}
+    and p.suffix in {".json", ".jsonl", ".xml", ".pdf", ".png", ".md", ".csv", ".html", ".yaml", ".dot"}
 )
 archive = root / "entregaveis/mapa-fornecedores-camara.zip"
 with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:

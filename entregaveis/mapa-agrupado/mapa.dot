@@ -1,0 +1,36 @@
+digraph mapa {
+rankdir=LR;
+graph [bgcolor="transparent", pad="0.25", nodesep="0.45", ranksep="1.1"];
+node [shape=box, style="rounded,filled", color="#94a489", fontcolor="#182c27", fontname="Arial"];
+edge [color="#789071", fontcolor="#334c3d", fontname="Arial", fontsize=11];
+"cnpj:33927528000160" [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5"><TR><TD><B>SJR IMOVEIS LTDA</B></TD></TR><TR><TD PORT="cnpj_33927528000160"><FONT POINT-SIZE="11">CNPJ: 33.927.528/0001-60<BR/>Raiz cadastral: 33927528</FONT></TD></TR></TABLE>>, fillcolor="#c6d9bc"];
+"cnpj:10951191000120" [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5"><TR><TD><B>HUEVOS PRODUCAO E ASSESSORIA LTDA</B></TD></TR><TR><TD PORT="cnpj_10951191000120"><FONT POINT-SIZE="11">CNPJ: 10.951.191/0001-20<BR/>Raiz cadastral: 10951191</FONT></TD></TR></TABLE>>, fillcolor="#c6d9bc"];
+"cnpj:62570543000100" [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5"><TR><TD><B>ASHLLEY KAROLYNE SANTANA DE MELO</B></TD></TR><TR><TD><FONT POINT-SIZE="10">Agrupamento por nome · 2 CNPJs distintos</FONT></TD></TR><TR><TD PORT="cnpj_62570543000100"><FONT POINT-SIZE="11">CNPJ: 62.570.543/0001-00<BR/>Raiz cadastral: 62570543</FONT></TD></TR><TR><TD PORT="cnpj_32731094000165"><FONT POINT-SIZE="11">CNPJ: 32.731.094/0001-65<BR/>Raiz cadastral: 32731094</FONT></TD></TR></TABLE>>, fillcolor="#c6d9bc"];
+"cnpj:39546671000198" [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5"><TR><TD><B>REBECA AGUIS COSTA</B></TD></TR><TR><TD PORT="cnpj_39546671000198"><FONT POINT-SIZE="11">CNPJ: 39.546.671/0001-98<BR/>Raiz cadastral: 39546671</FONT></TD></TR></TABLE>>, fillcolor="#c6d9bc"];
+"qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:0" [label="MONICA ROSANE FERNANDES PINHEIRO DE LIMA", fillcolor="#f0e3c2"];
+"qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:1" [label="ROGER HILAOKI MACEDO NAGATANI", fillcolor="#f0e3c2"];
+"qsa:19b4034343d90b37df9f02e6252c502b29d4dfac5688d795f4f0681df7525140:0" [label="MARIA CAROLINA TREVISAN", fillcolor="#f0e3c2"];
+"federal_debt:294b09614fa520215404a00db5ff45687e05389e0d9645749e1859cf7ce7b422" [label="PGFN — dívida ativa da União (SIDA e previdenciária): 4062600955453", fillcolor="#eac9be"];
+"federal_debt:f0f6a3836c80baa4637c3a2ceacf3c61efbe80d2d1aef4f5e4ed05d70369dcbb" [label="PGFN — dívida ativa da União (SIDA e previdenciária): 4022600665006", fillcolor="#eac9be"];
+"federal_debt:1c81cb3a59c97849ce881d7d5a99bd7c63b690046125d692227021c1eb691484" [label="PGFN — dívida ativa da União (SIDA e previdenciária): 4062600955534", fillcolor="#eac9be"];
+"federal_debt:3aeed6042c02526a38f7970c9f0f21a2b0a86a05041b3d8b5e9bbf0edb3a0857" [label="PGFN — dívida ativa da União (SIDA e previdenciária): 4042207696389", fillcolor="#eac9be"];
+"federal_debt:ed74def8d087394a9ca12fd77ca66034796c5dcc0eb85426b6591a817492a0f9" [label="PGFN — dívida ativa da União (SIDA e previdenciária): 4042401953782", fillcolor="#eac9be"];
+"deputy:204534" [label="Tabata Amaral", fillcolor="#dce6ce"];
+"cnpj:33927528000160":cnpj_33927528000160:e -> "qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:0" [label="Sócio/administrador no cadastro consultado", id="eb6e1fd204d56f523ddd03ccfb5d18ebf5f033a14969a0de997d5ba1c1180327"];
+"cnpj:33927528000160":cnpj_33927528000160:e -> "qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:1" [label="Sócio/administrador no cadastro consultado", id="2332710cd573f84ef1aaa9d653a1d3a8b90a91562b1dfd3b3e99767db1aa8d03"];
+"cnpj:10951191000120":cnpj_10951191000120:e -> "qsa:19b4034343d90b37df9f02e6252c502b29d4dfac5688d795f4f0681df7525140:0" [label="Sócio/administrador no cadastro consultado", id="b688280a5ddc3953cb7876bf08c316478d665a34fed5ba5fc28149baa251d974"];
+"cnpj:62570543000100":cnpj_32731094000165:e -> "federal_debt:294b09614fa520215404a00db5ff45687e05389e0d9645749e1859cf7ce7b422" [label="Inscrição em dívida ativa\nCNPJ: 32.731.094/0001-65", id="3d78ef79851a407b9ce8df3ec7818a7960ae69ad4ebd87ed21db7f5cf4309788"];
+"cnpj:62570543000100":cnpj_32731094000165:e -> "federal_debt:f0f6a3836c80baa4637c3a2ceacf3c61efbe80d2d1aef4f5e4ed05d70369dcbb" [label="Inscrição em dívida ativa\nCNPJ: 32.731.094/0001-65", id="f6a3d7c88ebaf9f45ea716c92665b7199c03e5b1759c418b9bf15b3708140f10"];
+"cnpj:62570543000100":cnpj_32731094000165:e -> "federal_debt:1c81cb3a59c97849ce881d7d5a99bd7c63b690046125d692227021c1eb691484" [label="Inscrição em dívida ativa\nCNPJ: 32.731.094/0001-65", id="1069dab21cd316df96333e4bd3e1029f268f1bcbc3a0450275a6bd2e05b0c01c"];
+"cnpj:62570543000100":cnpj_32731094000165:e -> "federal_debt:3aeed6042c02526a38f7970c9f0f21a2b0a86a05041b3d8b5e9bbf0edb3a0857" [label="Inscrição em dívida ativa\nCNPJ: 32.731.094/0001-65", id="aa58d3173a941d6f7dfd0a618c81734670a4d862c7457155610d6a83d67214b3"];
+"cnpj:62570543000100":cnpj_32731094000165:e -> "federal_debt:ed74def8d087394a9ca12fd77ca66034796c5dcc0eb85426b6591a817492a0f9" [label="Inscrição em dívida ativa\nCNPJ: 32.731.094/0001-65", id="d2ae535d0a2c94343453dcf05c70b74681a7bc98e9a8f66478b6d62eb643ddc9"];
+"deputy:204534" -> "cnpj:33927528000160":cnpj_33927528000160:w [label="R$ 125.317,90 (MANUTENÇÃO DE ESCRITÓRIO DE APOIO\nÀ ATIVIDADE PARLAMENTAR)", id="32f50fc8954378c130d7c670dea3f7b908ac8e6807a89eb30d094872ef6b2e6a"];
+"deputy:204534" -> "cnpj:10951191000120":cnpj_10951191000120:w [label="R$ 94.333,55 (DIVULGAÇÃO DA ATIVIDADE\nPARLAMENTAR)", id="f6bf9d3be3849b83440e22a0fa2c9c7ba85bde8c798a17c22a7cefa33d514382"];
+"deputy:204534" -> "cnpj:62570543000100":cnpj_62570543000100:w [label="R$ 34.400,00 (DIVULGAÇÃO DA ATIVIDADE\nPARLAMENTAR)\nCNPJ: 62.570.543/0001-00", id="564ea64ced7802a47cca73976018328f261881baed224d8c62a1871c0509fd7a"];
+"deputy:204534" -> "cnpj:39546671000198":cnpj_39546671000198:w [label="R$ 32.510,00 (DIVULGAÇÃO DA ATIVIDADE\nPARLAMENTAR)", id="d68c5306176d6bbc0c86408ceebdd2cf50ed45c71617d23d0334caac67c3ba94"];
+"deputy:204534" -> "cnpj:62570543000100":cnpj_32731094000165:w [label="R$ 24.600,00 (DIVULGAÇÃO DA ATIVIDADE\nPARLAMENTAR)\nCNPJ: 32.731.094/0001-65", id="0d65bd7043483557017f26eb92cb28c448d9176a3ef15c50ca0d6f44e559c786"];
+{rank=source;"deputy:204534";}
+{rank=same;"cnpj:33927528000160";"cnpj:10951191000120";"cnpj:62570543000100";"cnpj:39546671000198";}
+{rank=same;"federal_debt:294b09614fa520215404a00db5ff45687e05389e0d9645749e1859cf7ce7b422";"federal_debt:f0f6a3836c80baa4637c3a2ceacf3c61efbe80d2d1aef4f5e4ed05d70369dcbb";"federal_debt:1c81cb3a59c97849ce881d7d5a99bd7c63b690046125d692227021c1eb691484";"federal_debt:3aeed6042c02526a38f7970c9f0f21a2b0a86a05041b3d8b5e9bbf0edb3a0857";"federal_debt:ed74def8d087394a9ca12fd77ca66034796c5dcc0eb85426b6591a817492a0f9";}
+{rank=sink;"qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:0";"qsa:8194830569a74a2dd3c5e24539e0bba8e5ba73653c6163e4c5b431a565514137:1";"qsa:19b4034343d90b37df9f02e6252c502b29d4dfac5688d795f4f0681df7525140:0";}
+}
