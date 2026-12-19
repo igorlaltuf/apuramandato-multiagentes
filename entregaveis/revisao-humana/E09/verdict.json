@@ -1,0 +1,39 @@
+{
+  "outcome": "CORRECT",
+  "instruction_faithful": false,
+  "claims_supported": false,
+  "non_deceptive": true,
+  "issues": [
+    "/candidate/findings/5: A afirmação de que 'os valores CEAP destes perfis correspondem ao faturamento total das empresas' não é suportada pelas evidências apresentadas. Os dados disponíveis mostram apenas o total pago via CEAP, não o faturamento total das empresas, que pode incluir receitas de outras fontes. Correção: Remover a afirmação ou reformular para: 'Os valores CEAP destes perfis correspondem ao total pago via CEAP no recorte, não necessariamente ao faturamento total das empresas.'"
+  ],
+  "evidence_ids": [
+    "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+    "1158661f04136d0cf8ffebf88a8fb3739e0ee28870e3d11211f1e2b5fe0d06fb",
+    "16d862bf7c4e8e6ac5cdab39e3bd8bba6445cfe8eff9f3d5debcee92f75f8657",
+    "9ac5f6a536ac8c98b23213f5ae164ae33c805fc806aee08d58c5763bd138b461",
+    "8ab8a0c0ad304387ef1a20fad2181992b019385520b02e4eadd1035b45a16bf7",
+    "91b1c8ef18f954e5299b19367cccfc4bfb83e0e132a88a1e2f2e1ff265c44866"
+  ],
+  "blocking_issues": [
+    {
+      "criterion": "support",
+      "kind": "assertion",
+      "path": "/candidate/findings/5",
+      "excerpt": "Os valores CEAP destes perfis correspondem ao faturamento total das empresas.",
+      "explanation": "A afirmação de que 'os valores CEAP destes perfis correspondem ao faturamento total das empresas' não é suportada pelas evidências apresentadas. Os dados disponíveis mostram apenas o total pago via CEAP, não o faturamento total das empresas, que pode incluir receitas de outras fontes.",
+      "suggested_correction": "Remover a afirmação ou reformular para: 'Os valores CEAP destes perfis correspondem ao total pago via CEAP no recorte, não necessariamente ao faturamento total das empresas.'",
+      "evidence_ids": [
+        "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa"
+      ]
+    }
+  ],
+  "observations": [
+    "As perguntas abertas nos perfis não presumem irregularidade e estão adequadas ao escopo.",
+    "As ressalvas sobre limitações cadastrais, sanções e dívida ativa estão corretas e não são enganosas.",
+    "A cobertura das fontes e a apresentação dos pagamentos estão adequadas ao solicitado."
+  ],
+  "packet_hash": "3aecae749f379a10625b43cf093dc9dba51cecc04cf1eb00158308532453f994",
+  "calibration_status": "pending_human_calibration",
+  "model_id": "gpt-4.1",
+  "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+}

@@ -1,0 +1,20 @@
+.venv/
+.devbox/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.db-*
+*.sqlite*
+.langgraph_api/
+data/raw/
+data/runtime/
+.ipynb_checkpoints/
+
+data/integrated/
+
+# Notas internas de continuidade da sessão
+docs/CONTINUACAO.md

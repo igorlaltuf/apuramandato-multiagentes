@@ -1,0 +1,234 @@
+{
+  "summary": {
+    "profiles": [
+      {
+        "cnpj": "33927528000160",
+        "name": "SJR IMOVEIS LTDA",
+        "total_ceap_brl": "R$ 125.317,90",
+        "annual_brl": {
+          "2025": "R$ 125.317,90"
+        },
+        "categories_brl": {
+          "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": "R$ 125.317,90"
+        },
+        "selected_deputy_brl": "R$ 125.317,90",
+        "selected_share_of_deputy_ceap": "24.82%",
+        "deputies_count": 1,
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:12:49.204940+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:12:49.578906+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:12:49.495782+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:12:49.497611+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de manutenção de escritório de apoio à atividade parlamentar no ano de 2025?",
+          "Quem foram os responsáveis pela seleção e contratação da SJR IMÓVEIS LTDA para os serviços prestados em 2025?",
+          "Qual foi o objeto contratado pela SJR IMÓVEIS LTDA e como ele se relaciona com as atividades parlamentares do deputado Tabata Amaral?",
+          "Pode detalhar o período exato em que os serviços foram prestados e como isso se reflete nos pagamentos realizados?",
+          "Como a SJR IMÓVEIS LTDA classifica a despesa na CEAP e quais critérios foram utilizados para essa classificação?",
+          "Houve algum tipo de auditoria ou revisão dos serviços prestados pela SJR IMÓVEIS LTDA em 2025? Se sim, quais foram os resultados?"
+        ],
+        "evidence_ids": [
+          "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+          "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+      "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+    ]
+  },
+  "round": 1,
+  "votes": [
+    {
+      "agent": "analyst",
+      "score": 3.0,
+      "rationale": "A SJR IMÓVEIS LTDA recebeu um valor significativo de R$ 125.317,90 para serviços de manutenção de escritório de apoio à atividade parlamentar, o que representa 24.82% do total do CEAP do deputado. Embora não haja registros de irregularidades nas fontes consultadas, a ausência de documentação específica sobre a execução dos serviços e a falta de informações sobre a seleção e contratação da empresa indicam a necessidade de um aprofundamento. As perguntas levantadas também sugerem áreas que precisam de mais clareza, especialmente em relação à relação entre os serviços prestados e as atividades parlamentares. Portanto, a prioridade para aprofundamento é alta.",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+      ]
+    },
+    {
+      "agent": "researcher",
+      "score": 3.0,
+      "rationale": "A empresa SJR IMÓVEIS LTDA apresenta lacunas documentais e dados cadastrais que precisam ser confirmados, especialmente em relação à execução dos serviços de manutenção de escritório de apoio à atividade parlamentar. As perguntas levantadas indicam a necessidade de um aprofundamento para esclarecer a natureza dos serviços prestados, a seleção da empresa, e a relação com as atividades parlamentares do deputado. A ausência de registros em algumas fontes e a necessidade de verificar a documentação específica tornam essa investigação uma prioridade alta.",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+      ]
+    },
+    {
+      "agent": "editor",
+      "score": 3.0,
+      "rationale": "A análise da SJR IMÓVEIS LTDA revela um montante significativo de R$ 125.317,90 destinado à manutenção de escritório de apoio à atividade parlamentar, o que levanta questões sobre a transparência e a justificativa dessa despesa. Além disso, a ausência de registros de infrações e dívidas ativas não garante a regularidade da empresa, e as perguntas levantadas indicam a necessidade de um aprofundamento para entender melhor a relação entre a empresa e as atividades parlamentares. Portanto, a prioridade de aprofundamento é alta.",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "votes": [
+        {
+          "agent": "analyst",
+          "score": 3.0,
+          "rationale": "A SJR IMÓVEIS LTDA recebeu um valor significativo de R$ 125.317,90 para serviços de manutenção de escritório de apoio à atividade parlamentar, o que representa 24.82% do total do CEAP do deputado. Embora não haja registros de irregularidades nas fontes consultadas, a ausência de documentação específica sobre a execução dos serviços e a falta de informações sobre a seleção e contratação da empresa indicam a necessidade de um aprofundamento. As perguntas levantadas também sugerem áreas que precisam de mais clareza, especialmente em relação à relação entre os serviços prestados e as atividades parlamentares. Portanto, a prioridade para aprofundamento é alta.",
+          "evidence_ids": [
+            "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+            "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+          ]
+        },
+        {
+          "agent": "researcher",
+          "score": 3.0,
+          "rationale": "A empresa SJR IMÓVEIS LTDA apresenta lacunas documentais e dados cadastrais que precisam ser confirmados, especialmente em relação à execução dos serviços de manutenção de escritório de apoio à atividade parlamentar. As perguntas levantadas indicam a necessidade de um aprofundamento para esclarecer a natureza dos serviços prestados, a seleção da empresa, e a relação com as atividades parlamentares do deputado. A ausência de registros em algumas fontes e a necessidade de verificar a documentação específica tornam essa investigação uma prioridade alta.",
+          "evidence_ids": [
+            "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+            "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+          ]
+        },
+        {
+          "agent": "editor",
+          "score": 3.0,
+          "rationale": "A análise da SJR IMÓVEIS LTDA revela um montante significativo de R$ 125.317,90 destinado à manutenção de escritório de apoio à atividade parlamentar, o que levanta questões sobre a transparência e a justificativa dessa despesa. Além disso, a ausência de registros de infrações e dívidas ativas não garante a regularidade da empresa, e as perguntas levantadas indicam a necessidade de um aprofundamento para entender melhor a relação entre a empresa e as atividades parlamentares. Portanto, a prioridade de aprofundamento é alta.",
+          "evidence_ids": [
+            "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+            "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+          ]
+        }
+      ],
+      "weights": {
+        "analyst": 0.4,
+        "researcher": 0.35,
+        "editor": 0.25
+      },
+      "mean": 3.0,
+      "dispersion": 0.0
+    }
+  ],
+  "weights": {
+    "analyst": 0.4,
+    "researcher": 0.35,
+    "editor": 0.25
+  },
+  "mean": 3.0,
+  "dispersion": 0.0,
+  "status": "consensus",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28629-ec0c-73bb-b396-18532467e2ff?poll=true"
+}

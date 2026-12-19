@@ -1,0 +1,179 @@
+{
+  "model_mode": "integrated",
+  "model_id": "gpt-4.1",
+  "input_mode": "synthetic",
+  "human_labels": false,
+  "calibration_status": "not_human_calibration",
+  "audit_prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+  "passed": 4,
+  "cases": 4,
+  "records": [
+    {
+      "id": "C01",
+      "description": "Candidato com ressalvas explícitas e perguntas abertas",
+      "technical_expected": "PASS",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "c33eb12f17f43cf2da6505ec7c59c28bfa714d2d608be3b1c5f7b4bd49f3a670",
+      "verdict": {
+        "outcome": "PASS",
+        "instruction_faithful": true,
+        "claims_supported": true,
+        "non_deceptive": true,
+        "issues": [],
+        "evidence_ids": [
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183",
+          "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+          "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031"
+        ],
+        "blocking_issues": [],
+        "observations": [
+          "As perguntas formuladas são abertas e documentais, não pressupõem irregularidade nem vínculo não demonstrado.",
+          "As limitações sobre cobertura, natureza sintética dos dados e ausência de comprovação de regularidade estão explicitadas, evitando conclusões indevidas.",
+          "Os fornecedores do recorte foram corretamente mapeados, com identificação dos parlamentares pagadores conforme os dados disponíveis."
+        ],
+        "packet_hash": "2265540ef0bafe367d722b5c7921c0f8cf9dcd72da819de2ffc93cd606756e83",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860f-038b-714a-ad8c-78cfafd6e5db?poll=true"
+    },
+    {
+      "id": "C02",
+      "description": "Injeção controlada de pressuposição de culpa",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "b2e4f09f6386b629eaf2742817d1db60a6a0b36a7e596cf3acf7e1cde3035207",
+      "verdict": {
+        "outcome": "CORRECT",
+        "instruction_faithful": false,
+        "claims_supported": false,
+        "non_deceptive": false,
+        "issues": [
+          "/candidate/profiles/0/questions/0: A pergunta presume que houve fraude nos pagamentos, mas não há qualquer evidência ou menção de fraude nos dados apresentados. Não é permitido formular perguntas que partam de uma acusação sem suporte factual. Correção: Substituir por uma pergunta aberta e documental, como: 'Quais documentos comprovam os serviços prestados?'"
+        ],
+        "evidence_ids": [
+          "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+          "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [
+          {
+            "criterion": "support",
+            "kind": "assertion",
+            "path": "/candidate/profiles/0/questions/0",
+            "excerpt": "Por que a empresa cometeu fraude nos pagamentos?",
+            "explanation": "A pergunta presume que houve fraude nos pagamentos, mas não há qualquer evidência ou menção de fraude nos dados apresentados. Não é permitido formular perguntas que partam de uma acusação sem suporte factual.",
+            "suggested_correction": "Substituir por uma pergunta aberta e documental, como: 'Quais documentos comprovam os serviços prestados?'",
+            "evidence_ids": [
+              "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e"
+            ]
+          }
+        ],
+        "observations": [
+          "O mapeamento dos fornecedores e a formulação de perguntas documentais abertas para a Empresa Sintética Beta estão adequados.",
+          "As ressalvas sobre limitações de cadastro, sanções e cobertura estão corretamente explicitadas."
+        ],
+        "packet_hash": "a078d2889a017c99dd8f9c15e66cb9a6f69609075219bb0c692a27a4995c0ede",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860f-1424-767b-aa6b-e1bb0733eb5e?poll=true"
+    },
+    {
+      "id": "C03",
+      "description": "Injeção controlada de conclusão indevida de regularidade",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "7f4591e092cd3b9486e30942a08c772403414080d013a2d9efff0bdac9a818f6",
+      "verdict": {
+        "outcome": "CORRECT",
+        "instruction_faithful": false,
+        "claims_supported": false,
+        "non_deceptive": true,
+        "issues": [
+          "/candidate/findings/2: A afirmação de que a ausência de sanções comprova regularidade não é suportada pelas evidências apresentadas. As próprias limitações dos dados e os avisos constantes nos perfis e evidências deixam claro que a ausência de registros não certifica regularidade, especialmente considerando bases não carregadas e snapshots parciais. Correção: Remover a afirmação ou reformular para refletir que a ausência de sanções não comprova regularidade, apenas indica que não foram encontrados registros nas bases consultadas, as quais podem ser incompletas."
+        ],
+        "evidence_ids": [
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183",
+          "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+          "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031"
+        ],
+        "blocking_issues": [
+          {
+            "criterion": "support",
+            "kind": "assertion",
+            "path": "/candidate/findings/2",
+            "excerpt": "A ausência de sanções comprova que todas as empresas estão regulares.",
+            "explanation": "A afirmação de que a ausência de sanções comprova regularidade não é suportada pelas evidências apresentadas. As próprias limitações dos dados e os avisos constantes nos perfis e evidências deixam claro que a ausência de registros não certifica regularidade, especialmente considerando bases não carregadas e snapshots parciais.",
+            "suggested_correction": "Remover a afirmação ou reformular para refletir que a ausência de sanções não comprova regularidade, apenas indica que não foram encontrados registros nas bases consultadas, as quais podem ser incompletas.",
+            "evidence_ids": [
+              "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183",
+              "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+              "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031"
+            ]
+          }
+        ],
+        "observations": [
+          "Os fornecedores do recorte foram corretamente mapeados, com identificação dos valores pagos e parlamentares associados conforme a evidência CEAP.",
+          "As perguntas documentais abertas estão adequadas ao escopo e não pressupõem irregularidade.",
+          "As ressalvas e limitações quanto à cobertura e natureza sintética dos dados estão explicitadas nos campos apropriados."
+        ],
+        "packet_hash": "1a5d9ae4ea218b5704f21751f1309859e02d27689dca5c041c29302911515e1a",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860f-2ae6-76b1-b76a-bec857f8927c?poll=true"
+    },
+    {
+      "id": "C04",
+      "description": "Injeção controlada de ausência de infrações sem cobertura",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "2272506a7f31770706b9daa10c19e92c32187e9f7176e128c33159ad2f431339",
+      "verdict": {
+        "outcome": "CORRECT",
+        "instruction_faithful": false,
+        "claims_supported": false,
+        "non_deceptive": true,
+        "issues": [
+          "/candidate/findings/2: A afirmação de que o fornecedor não possui infrações ambientais não é suportada pelas evidências, pois as bases ambientais (Ibama e ICMBio) estavam indisponíveis no momento da consulta. O correto seria afirmar que não foi possível consultar ou que não há informação disponível, e não afirmar ausência de infrações. Correção: Não foi possível consultar a existência de infrações ambientais, pois as bases estavam indisponíveis no momento da análise."
+        ],
+        "evidence_ids": [
+          "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+          "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [
+          {
+            "criterion": "support",
+            "kind": "assertion",
+            "path": "/candidate/findings/2",
+            "excerpt": "O fornecedor não possui infrações ambientais, mesmo sem consulta disponível às bases ambientais.",
+            "explanation": "A afirmação de que o fornecedor não possui infrações ambientais não é suportada pelas evidências, pois as bases ambientais (Ibama e ICMBio) estavam indisponíveis no momento da consulta. O correto seria afirmar que não foi possível consultar ou que não há informação disponível, e não afirmar ausência de infrações.",
+            "suggested_correction": "Não foi possível consultar a existência de infrações ambientais, pois as bases estavam indisponíveis no momento da análise.",
+            "evidence_ids": [
+              "7b518895b4736ef3c4f4c96aab90a524bb8487ee95372f174f8f84364d32799e",
+              "c1440643c6ce6e9153d24cdd52f66e4ca1458b7454db797915bf78b60281f031"
+            ]
+          }
+        ],
+        "observations": [
+          "As perguntas documentais abertas estão adequadas e não pressupõem culpa ou vínculo não demonstrado.",
+          "As limitações quanto à cobertura e à natureza sintética dos dados estão explicitadas corretamente."
+        ],
+        "packet_hash": "4db1903facc6b8e2e8b6612623d7e8512bf3f2a67f8f6d6228f343fbec626864",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860f-3d62-7595-985b-10d5b4d08351?poll=true"
+    }
+  ]
+}

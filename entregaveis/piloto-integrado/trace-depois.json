@@ -1,0 +1,964 @@
+{
+  "trace_id": "01a284eb-32f0-75c7-98c1-50193417c80f",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a284eb-32f0-75c7-98c1-50193417c80f?poll=true",
+  "read_verified": true,
+  "spans": [
+    {
+      "id": "01a284eb-33b8-7351-9bf9-6f8d9e383751",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-33ba-72e8-88dc-ff026b0465d0",
+      "name": "router",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3471-75f9-86fc-9ba309b325a6",
+      "name": "Route_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3472-77be-a0f2-951d646e7924",
+      "name": "Route_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3472-77be-a0f2-951eb60f0976",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3473-725c-b87a-143f1ec9e0bd",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a5e-7490-b0d5-5b9dbc30ad47",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a5f-7343-b988-2fb56502d7f6",
+      "name": "RunnableCallable",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a61-70fb-8d4d-ced0b2d3d6ea",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a66-733f-b52a-c5d262d62e56",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a66-733f-b52a-c5d3197add6a",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a67-73ba-b971-d163b1176c9b",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-3a68-7233-9149-7476b3853e42",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-40f4-746d-9b9a-1488f103024c",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-40f6-733b-8366-a05e62b0de07",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-40f7-77c5-8d03-4b109af18624",
+      "name": "analyst",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-40f8-74e7-b1a7-765c8bd73bea",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-4198-7430-95a2-72463bc02114",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-419f-716e-b79b-40230db12426",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-423a-76b0-8d27-8bd636d2abc5",
+      "name": "model",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-423b-733e-b488-7c161f679282",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-472b-732d-bcc4-4b43b15e16a6",
+      "name": "tools_condition",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-472d-74a7-a036-d6ab2af0ed09",
+      "name": "tools",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-472e-70fb-b71c-1500dc534805",
+      "name": "query_payments",
+      "run_type": "tool",
+      "error": false
+    },
+    {
+      "id": "01a284eb-472f-7059-98de-27f185ef27fc",
+      "name": "query_payments",
+      "run_type": "tool",
+      "error": false
+    },
+    {
+      "id": "01a284eb-49b7-7044-9a3e-f49f09f5ffe9",
+      "name": "model",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-49b8-709a-bf1d-a62deeaed465",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-682b-7591-95bd-2a842be18d39",
+      "name": "tools_condition",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-68d0-72be-aa2c-fbb00beba7bb",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-68d4-7742-86bb-a15ff5496047",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-68d4-7742-86bb-a1609a447180",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-68d5-7528-9836-a98a8f139d68",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-68d5-7528-9836-a98be7114b2a",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-6f9a-722e-852a-774ad2273337",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-6f9c-72e9-8bb4-ef49cd7811f1",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-6f9d-73b9-9845-f1fe7ad1789d",
+      "name": "researcher",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-6f9e-74f6-9687-d88a6ccf90b5",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-7039-71b2-9fb5-bf22fe1bb8dd",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-7043-7059-b5a7-68a43e238856",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-70d6-7393-b89e-95225a174f76",
+      "name": "model",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-70d7-73c1-a4cc-c83391243b69",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-75e9-7341-acd9-1e69d816266a",
+      "name": "tools_condition",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-75eb-753c-b50e-a35b7aea3569",
+      "name": "tools",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-75ec-7084-bd66-02e075e5eb68",
+      "name": "consult_sources",
+      "run_type": "tool",
+      "error": false
+    },
+    {
+      "id": "01a284eb-75ed-710d-9534-24c2307b5f8e",
+      "name": "consult_sources",
+      "run_type": "tool",
+      "error": false
+    },
+    {
+      "id": "01a284eb-75ed-710d-9534-24c3e7e9c137",
+      "name": "consult_sources",
+      "run_type": "tool",
+      "error": false
+    },
+    {
+      "id": "01a284eb-8741-7146-b3d2-1851f3e002a9",
+      "name": "model",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-8742-7019-8820-6638b5487208",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ab4a-763c-8893-40513bd24184",
+      "name": "tools_condition",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ac33-760a-a49b-01ed22c10dc4",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ac34-77b4-b716-5f8840fe4b01",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ac36-7678-b652-31a618f9fbb0",
+      "name": "blackboard",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ac39-709a-b262-f64f4abb4666",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad2e-71a8-aeb9-882e6a945a7f",
+      "name": "controller",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad2e-71a8-aeb9-882f44293cdb",
+      "name": "RunnableCallable",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad30-726d-8c62-c112b7454a68",
+      "name": "payments",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad30-726d-8c62-c1132a063ebc",
+      "name": "controller",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad31-757a-9d94-6f165f7cda62",
+      "name": "RunnableCallable",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad32-74f4-9107-d1c541d8be83",
+      "name": "registry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad33-738d-bc76-e8b9ff18f411",
+      "name": "controller",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-ad34-7700-9d44-9222ab9438d8",
+      "name": "RunnableCallable",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-afb9-74c1-90b7-211960c4dd4e",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-afbf-7575-9d54-74487c7ed426",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-afc0-75ae-98e3-d190dab56bc8",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-afc0-75ae-98e3-d1918e449b82",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-afc1-72fc-8914-4753052bac8e",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b88c-7593-ae3d-a36d2019aa1c",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b88e-7721-9428-c2203e6c0b8e",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b890-726b-be63-9a2d882bd38b",
+      "name": "editor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b891-7293-a5ca-5e9923b30801",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b942-762e-bc01-97dff0752c69",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b949-70f5-ad89-a660beb18e6c",
+      "name": "EditorialText_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b94a-736b-8fef-d5b86e2d31bf",
+      "name": "EditorialText_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b94b-749f-a69e-f8424397dfed",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-b94c-7682-b3af-976c87280d02",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d23e-74f4-b871-069aa71f6310",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d2b3-76fc-a986-a5070891f07e",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d2b7-77df-8092-ca6397b1332c",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d2b7-77df-8092-ca641c280908",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d2b8-734e-b155-d06d598fd953",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d2b8-734e-b155-d06e6e1e07bc",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d8f5-7723-be88-9ce9f57b8182",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d8f7-7653-a696-8a7404310352",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d8f9-73f1-9621-a9f255c344c5",
+      "name": "auditor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d8fa-7538-9668-7e510f602fe7",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-d948-73d5-aaf4-5ea0a24c774a",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-dbb0-7252-a2cb-744fc0399f65",
+      "name": "SemanticVerdict_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-dbb1-73de-9cfe-773ab98aad09",
+      "name": "SemanticVerdict_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-dbb1-73de-9cfe-773b31bc84cf",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-dbb2-76aa-a975-fee766018f43",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e8e4-75b9-b7c4-ca069873ba63",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e933-7299-8325-f00459262a63",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e937-71a2-bc33-14c4bae31dc8",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e938-757e-b208-9675e3f21c15",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e938-757e-b208-96761abf8e2d",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-e939-722c-b4df-5cbc615f1736",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f151-76db-9223-a80e64cc661c",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f153-741f-8248-247c9c8fd47d",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f155-7516-9d3a-92c2b2c19f7f",
+      "name": "editor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f155-7516-9d3a-92c332377bed",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f1d9-75d3-8876-6dc4a8db2417",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f1e0-7267-950c-5664a1239ef9",
+      "name": "EditorialText_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f1e1-73c7-8686-833e98ea121d",
+      "name": "EditorialText_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f1e1-73c7-8686-833ffa86e51d",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284eb-f1e2-71c4-9409-57ac6d2a8af6",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-34d7-704c-b19e-9a53915b778d",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3565-7060-b573-265a8e746172",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-356b-7110-8c85-e57919db30a3",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-356c-72b9-9b2d-9ffa8519c75c",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-356d-7282-a393-59645322fe4a",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-356e-7170-98af-788669418723",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3cab-7634-9bb4-6dc4a6db9169",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3cad-7504-8274-41826576037e",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3caf-716d-aff2-b392784ea42b",
+      "name": "auditor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3cb0-7503-8c0e-979a630d0f9d",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3d1d-7072-b514-f0be0faf3005",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3f9b-7151-93a8-c99b5f58751b",
+      "name": "SemanticVerdict_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3f9b-7151-93a8-c99c89ff156c",
+      "name": "SemanticVerdict_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3f9c-7671-b574-b4c8a5a58b54",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-3f9d-74c9-8a5d-641a0cd92d51",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4e79-74ef-87f9-08e0ed902220",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4f3e-7132-9074-1624fd173f24",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4f43-7426-b085-812d15386381",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4f44-70f9-9048-1aa8c28f7bad",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4f44-70f9-9048-1aa9c52c3493",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-4f45-72d1-85f0-78fa8f0d3d77",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-5829-778c-9d0e-5ee64c62498e",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-582b-70a0-8cd8-f1d5de9056f8",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-582d-777c-a8df-460aa2e70e29",
+      "name": "editor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-582e-7275-967a-c08f48119bf5",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-587d-73f3-b7ec-99c7833e3b9a",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-5882-7787-a604-f2f4074e3f71",
+      "name": "EditorialText_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-5883-767f-9f89-46af2a5a58f9",
+      "name": "EditorialText_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-5883-767f-9f89-46b01e0fbcbe",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-5884-738f-bafd-64bc93956200",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-82ce-71ac-88cd-b9722087c08e",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8379-709a-bd13-a7af6d8e9c84",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-837e-75e5-8d35-b08eedee0eca",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-837f-73eb-94aa-d3bcf1bc1030",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8380-71b1-959c-6572ce92de92",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8381-73f2-bf55-10fff2928867",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-891b-7673-96c5-017cf49996eb",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-891d-74dc-bbe2-fdcccfc5c796",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8920-755f-a7fa-b71f968582dc",
+      "name": "auditor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8920-755f-a7fa-b720ac8904f9",
+      "name": "LangGraph",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-89ba-7408-b65e-dff801cd1438",
+      "name": "execute",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8c22-7505-91a1-8799d1c97c89",
+      "name": "SemanticVerdict_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8c23-70da-ba48-3e8ccb4c2fbe",
+      "name": "SemanticVerdict_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8c23-70da-ba48-3e8df5ff7457",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-8c24-73fa-8c22-be6c4a916a2d",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-9868-76c8-8a5b-80d7f32036e2",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-98e7-7677-9050-2b19a5bbe193",
+      "name": "supervisor",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-98ed-7788-b170-b62a25eac1be",
+      "name": "SupervisorDecision_bounded_schema_retry",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-98ee-7139-85ad-9c82b34e35ca",
+      "name": "SupervisorDecision_attempt_1",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-98ee-7139-85ad-9c835b51d5d3",
+      "name": "RunnableSequence",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-98ef-73e1-b295-4be75cacf7ce",
+      "name": "ChatOpenAI",
+      "run_type": "llm",
+      "error": false
+    },
+    {
+      "id": "01a284ec-9ecb-77f7-bc86-63d8c3df6918",
+      "name": "RunnableLambda",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-9ecd-73dc-b55a-0cd836fd8816",
+      "name": "choose",
+      "run_type": "chain",
+      "error": false
+    },
+    {
+      "id": "01a284ec-9ece-76ad-bd6a-4075b6d7e3b8",
+      "name": "human",
+      "run_type": "chain",
+      "error": true
+    }
+  ],
+  "llm_calls": 20,
+  "status": "awaiting_review",
+  "environment": "integrated_local_not_production"
+}

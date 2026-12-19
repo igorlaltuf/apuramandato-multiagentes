@@ -1,0 +1,1770 @@
+{
+  "instruction": "Apure os dois maiores fornecedores de Bacelar, ID 69871, na CEAP de 2024 e 2025 somente na categoria DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 69871,
+    "cnpjs": [],
+    "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+    "limit": 2,
+    "enrich_limit": 2,
+    "version": 1
+  },
+  "route": {
+    "action": "investigate",
+    "resource": "supplier",
+    "rationale": "O pedido envolve a apuração de informações específicas sobre fornecedores, incluindo dados financeiros e de cadastro, dentro do domínio CEAP."
+  },
+  "next": "human",
+  "analysis": {
+    "operations": [
+      {
+        "purpose": "ranking",
+        "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?,?) AND category = ? AND deputy_id=? AND valid_cnpj(cnpj)=1 GROUP BY cnpj  ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+        "parameters": [
+          2024,
+          2025,
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          69871,
+          2
+        ]
+      },
+      {
+        "purpose": "ceap_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?) AND category = ?",
+        "parameters": [
+          2024,
+          2025,
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR."
+        ]
+      },
+      {
+        "purpose": "deputy_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?) AND category = ? AND deputy_id=?",
+        "parameters": [
+          2024,
+          2025,
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          69871
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND category = ? AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2024,
+          2025,
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "39227792000177"
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND category = ? AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2024,
+          2025,
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "38343508000165"
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "cnpj": "39227792000177",
+        "name": "EMIC DE SOUZA REIS",
+        "ranking_cents": 13500000,
+        "deputies": 1
+      },
+      {
+        "cnpj": "38343508000165",
+        "name": "JOY COMUNICAÇÃO GRAFICA LTDA",
+        "ranking_cents": 10804650,
+        "deputies": 1
+      }
+    ],
+    "profiles": [
+      {
+        "cnpj": "39227792000177",
+        "name": "EMIC DE SOUZA REIS",
+        "total_cents": 13500000,
+        "annual": {
+          "2024": 3500000,
+          "2025": 10000000
+        },
+        "categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+        },
+        "deputy_totals": {
+          "69871": 13500000
+        },
+        "selected_deputy_cents": 13500000,
+        "selected_annual": {
+          "2024": 3500000,
+          "2025": 10000000
+        },
+        "selected_categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+        },
+        "deputy_denominator_cents": 37827650,
+        "ceap_denominator_cents": 20220901192,
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      },
+      {
+        "cnpj": "38343508000165",
+        "name": "JOY COMUNICAÇÃO GRAFICA LTDA",
+        "total_cents": 10804650,
+        "annual": {
+          "2024": 4368150,
+          "2025": 6436500
+        },
+        "categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+        },
+        "deputy_totals": {
+          "69871": 10804650
+        },
+        "selected_deputy_cents": 10804650,
+        "selected_annual": {
+          "2024": 4368150,
+          "2025": 6436500
+        },
+        "selected_categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+        },
+        "deputy_denominator_cents": 37827650,
+        "ceap_denominator_cents": 20220901192,
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      }
+    ],
+    "payments": [
+      {
+        "deputy_id": "69871",
+        "deputy_name": "Bacelar",
+        "cnpj": "39227792000177",
+        "amount_cents": 13500000
+      },
+      {
+        "deputy_id": "69871",
+        "deputy_name": "Bacelar",
+        "cnpj": "38343508000165",
+        "amount_cents": 10804650
+      }
+    ],
+    "ceap_total_cents": 20220901192,
+    "deputy_total_cents": 37827650,
+    "coverage": {
+      "2024": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "2025": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "snapshots": [
+      "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+      "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21"
+    ],
+    "mode": "integrated",
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ]
+  },
+  "research": {
+    "39227792000177": {
+      "company": {
+        "status": "validated",
+        "cnpj": "39227792000177",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:40:07.676417+00:00",
+        "name": "39.227.792 EMIC DE SOUZA REIS",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "39227792000177",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.430595031879103
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420456001102203
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.419939765670391
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "39227792000177",
+          "consulted_at": "2026-12-17T22:40:08.054708+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:40:08.054708+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "39227792000177"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('39227792000177','39.227.792/0001-77')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "39227792000177",
+          "consulted_at": "2026-12-17T22:40:07.979567+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "39227792000177",
+          "consulted_at": "2026-12-17T22:40:07.981436+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "39227792000177"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "39227792000177"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    },
+    "38343508000165": {
+      "company": {
+        "status": "validated",
+        "cnpj": "38343508000165",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:40:09.029310+00:00",
+        "name": "JOY COMUNICACAO GRAFICA LTDA",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [
+          {
+            "name": "NOEL DA SILVA VILELA FILHO",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          }
+        ],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "38343508000165",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.430595031879103
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420456001102203
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.419939765670391
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "38343508000165",
+          "consulted_at": "2026-12-17T22:40:09.444118+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:40:09.444118+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "38343508000165"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('38343508000165','38.343.508/0001-65')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "38343508000165",
+          "consulted_at": "2026-12-17T22:40:09.365573+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "38343508000165",
+          "consulted_at": "2026-12-17T22:40:09.367473+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "38343508000165"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "38343508000165"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "evidence_ids": [
+    "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+    "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+    "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+  ],
+  "dossier": {
+    "title": "Mapa de Fornecedores da Câmara",
+    "instruction": "Apure os dois maiores fornecedores de Bacelar, ID 69871, na CEAP de 2024 e 2025 somente na categoria DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 69871,
+      "cnpjs": [],
+      "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "profiles": [
+      {
+        "cnpj": "39227792000177",
+        "name": "EMIC DE SOUZA REIS",
+        "total_cents": 13500000,
+        "annual": {
+          "2024": 3500000,
+          "2025": 10000000
+        },
+        "categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+        },
+        "selected_annual": {
+          "2024": 3500000,
+          "2025": 10000000
+        },
+        "selected_categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+        },
+        "deputy_totals": {
+          "69871": 13500000
+        },
+        "selected_deputy_cents": 13500000,
+        "deputy_denominator_cents": 37827650,
+        "ceap_denominator_cents": 20220901192,
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025?",
+          "Quem foram os responsáveis pela seleção e contratação da EMIC DE SOUZA REIS para os serviços prestados?",
+          "Qual foi o objeto contratado e como ele se relaciona com as despesas apresentadas na CEAP?",
+          "Pode detalhar a evolução dos pagamentos recebidos pela EMIC DE SOUZA REIS ao longo dos anos de 2024 e 2025?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:40:07.676417+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:40:08.054708+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:40:07.979567+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:40:07.981436+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      },
+      {
+        "cnpj": "38343508000165",
+        "name": "JOY COMUNICAÇÃO GRAFICA LTDA",
+        "total_cents": 10804650,
+        "annual": {
+          "2024": 4368150,
+          "2025": 6436500
+        },
+        "categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+        },
+        "selected_annual": {
+          "2024": 4368150,
+          "2025": 6436500
+        },
+        "selected_categories": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+        },
+        "deputy_totals": {
+          "69871": 10804650
+        },
+        "selected_deputy_cents": 10804650,
+        "deputy_denominator_cents": 37827650,
+        "ceap_denominator_cents": 20220901192,
+        "evidence_ids": [
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025?",
+          "Quem foram os responsáveis pela seleção e contratação da JOY COMUNICAÇÃO GRAFICA LTDA para os serviços prestados?",
+          "Qual foi o objeto contratado e como ele se relaciona com as despesas apresentadas na CEAP?",
+          "Pode detalhar a evolução dos pagamentos recebidos pela JOY COMUNICAÇÃO GRAFICA LTDA ao longo dos anos de 2024 e 2025?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:40:09.029310+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:40:09.444118+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:40:09.365573+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:40:09.367473+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "beedb7f756a5efb72d4f73851d43088e555a30d6f92f876158690e90e95cdd9f",
+        "source": "cnpj:39227792000177",
+        "target": "root:39227792",
+        "kind": "establishment",
+        "evidence_ids": [
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "15530d2f970f912b0141d390d66d2f51037b226e1adf6d21be688e1424322e91",
+        "source": "cnpj:38343508000165",
+        "target": "root:38343508",
+        "kind": "establishment",
+        "evidence_ids": [
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "007ebbc7732eeb07cdf64eb86b5062ab1661365d2aa4521d664b342426ef58df",
+        "source": "qsa:1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6:0",
+        "target": "cnpj:38343508000165",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "eaeba5c29ccb5009cef012b419dc8135645da967d90997ae84eb335ac7b2225c",
+        "source": "deputy:69871",
+        "target": "cnpj:39227792000177",
+        "kind": "payment",
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+        ],
+        "amount_cents": 13500000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "6794706e7d0714d474c1d9835a3a073446fd4d950e6b1a1741f0c662970b789e",
+        "source": "deputy:69871",
+        "target": "cnpj:38343508000165",
+        "kind": "payment",
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+        ],
+        "amount_cents": 10804650,
+        "label": "CEAP 2024,2025"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "cnpj:39227792000177",
+        "label": "EMIC DE SOUZA REIS",
+        "kind": "company"
+      },
+      {
+        "id": "root:39227792",
+        "label": "Raiz CNPJ 39227792",
+        "kind": "root"
+      },
+      {
+        "id": "cnpj:38343508000165",
+        "label": "JOY COMUNICAÇÃO GRAFICA LTDA",
+        "kind": "company"
+      },
+      {
+        "id": "root:38343508",
+        "label": "Raiz CNPJ 38343508",
+        "kind": "root"
+      },
+      {
+        "id": "qsa:1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6:0",
+        "label": "NOEL DA SILVA VILELA FILHO",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "deputy:69871",
+        "label": "Bacelar",
+        "kind": "deputy"
+      }
+    ],
+    "findings": [
+      "EMIC DE SOUZA REIS: R$ 135000.00 na CEAP do recorte; 1 parlamentares identificados.",
+      "JOY COMUNICAÇÃO GRAFICA LTDA: R$ 108046.50 na CEAP do recorte; 1 parlamentares identificados."
+    ],
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade.",
+      "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+    ],
+    "status": "review",
+    "revision": 1,
+    "evidence_ids": [
+      "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+      "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+      "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+    ],
+    "truncated": false
+  },
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+      "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+      "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+      "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+      "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "As limitações sobre cadastro e sanções estão explicitadas e não são usadas para afirmar regularidade.",
+      "As perguntas são abertas e não presumem irregularidade, apenas solicitam detalhamento documental e processual.",
+      "Os valores, CNPJs, evolução anual e identificação dos parlamentares pagadores estão corretamente apresentados conforme o escopo e evidências."
+    ],
+    "packet_hash": "7bc1db4da9d6dd5f835380e009de471f7b4c55a4eb9c1629699f3bdc5e013e3c",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "consensus": {
+    "summary": {
+      "profiles": [
+        {
+          "cnpj": "39227792000177",
+          "name": "EMIC DE SOUZA REIS",
+          "total_ceap_brl": "R$ 135.000,00",
+          "annual_brl": {
+            "2024": "R$ 35.000,00",
+            "2025": "R$ 100.000,00"
+          },
+          "categories_brl": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": "R$ 135.000,00"
+          },
+          "selected_deputy_brl": "R$ 135.000,00",
+          "selected_share_of_deputy_ceap": "35.69%",
+          "deputies_count": 1,
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:40:07.676417+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:40:08.054708+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:40:07.979567+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:40:07.981436+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025?",
+            "Quem foram os responsáveis pela seleção e contratação da EMIC DE SOUZA REIS para os serviços prestados?",
+            "Qual foi o objeto contratado e como ele se relaciona com as despesas apresentadas na CEAP?",
+            "Pode detalhar a evolução dos pagamentos recebidos pela EMIC DE SOUZA REIS ao longo dos anos de 2024 e 2025?"
+          ],
+          "evidence_ids": [
+            "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+            "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+          ]
+        },
+        {
+          "cnpj": "38343508000165",
+          "name": "JOY COMUNICAÇÃO GRAFICA LTDA",
+          "total_ceap_brl": "R$ 108.046,50",
+          "annual_brl": {
+            "2024": "R$ 43.681,50",
+            "2025": "R$ 64.365,00"
+          },
+          "categories_brl": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": "R$ 108.046,50"
+          },
+          "selected_deputy_brl": "R$ 108.046,50",
+          "selected_share_of_deputy_ceap": "28.56%",
+          "deputies_count": 1,
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:40:09.029310+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:40:09.444118+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:40:09.365573+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:40:09.367473+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025?",
+            "Quem foram os responsáveis pela seleção e contratação da JOY COMUNICAÇÃO GRAFICA LTDA para os serviços prestados?",
+            "Qual foi o objeto contratado e como ele se relaciona com as despesas apresentadas na CEAP?",
+            "Pode detalhar a evolução dos pagamentos recebidos pela JOY COMUNICAÇÃO GRAFICA LTDA ao longo dos anos de 2024 e 2025?"
+          ],
+          "evidence_ids": [
+            "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+            "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+          ]
+        }
+      ],
+      "evidence_ids": [
+        "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+      ]
+    },
+    "round": 1,
+    "votes": [
+      {
+        "agent": "analyst",
+        "score": 3.0,
+        "rationale": "A análise das empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA revela um montante significativo de despesas relacionadas à divulgação da atividade parlamentar, com valores expressivos em CEAP. Embora não haja registros de irregularidades nas fontes consultadas, a ausência de documentação específica sobre a execução dos serviços e a falta de clareza sobre a seleção e contratação das empresas indicam a necessidade de um aprofundamento. As perguntas levantadas sobre a execução dos serviços e a evolução dos pagamentos são pertinentes e justificam uma prioridade alta para investigação adicional.",
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+        ]
+      },
+      {
+        "agent": "researcher",
+        "score": 3.0,
+        "rationale": "A documentação e os dados cadastrais das empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA apresentam lacunas que requerem verificação adicional. Embora não haja registros negativos em fontes de sanções ou dívidas, a ausência de documentação específica que comprove a execução dos serviços e a identidade entre as empresas e seus sócios históricos é uma preocupação. As perguntas levantadas indicam a necessidade de aprofundamento para garantir a regularidade e a conformidade das despesas apresentadas na CEAP.",
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+        ]
+      },
+      {
+        "agent": "editor",
+        "score": 3.0,
+        "rationale": "A análise das despesas com as empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA revela um montante significativo destinado à divulgação da atividade parlamentar, totalizando R$ 243.046,50. A ausência de registros de infrações e a necessidade de verificar a execução dos serviços contratados indicam um interesse público elevado. Além disso, as perguntas levantadas sobre a documentação e a contratação das empresas sugerem que há espaço para um aprofundamento que pode esclarecer a relação entre os serviços prestados e as despesas apresentadas. Portanto, a prioridade de aprofundamento é alta.",
+        "evidence_ids": [
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "round": 1,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A análise das empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA revela um montante significativo de despesas relacionadas à divulgação da atividade parlamentar, com valores expressivos em CEAP. Embora não haja registros de irregularidades nas fontes consultadas, a ausência de documentação específica sobre a execução dos serviços e a falta de clareza sobre a seleção e contratação das empresas indicam a necessidade de um aprofundamento. As perguntas levantadas sobre a execução dos serviços e a evolução dos pagamentos são pertinentes e justificam uma prioridade alta para investigação adicional.",
+            "evidence_ids": [
+              "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 3.0,
+            "rationale": "A documentação e os dados cadastrais das empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA apresentam lacunas que requerem verificação adicional. Embora não haja registros negativos em fontes de sanções ou dívidas, a ausência de documentação específica que comprove a execução dos serviços e a identidade entre as empresas e seus sócios históricos é uma preocupação. As perguntas levantadas indicam a necessidade de aprofundamento para garantir a regularidade e a conformidade das despesas apresentadas na CEAP.",
+            "evidence_ids": [
+              "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "A análise das despesas com as empresas EMIC DE SOUZA REIS e JOY COMUNICAÇÃO GRAFICA LTDA revela um montante significativo destinado à divulgação da atividade parlamentar, totalizando R$ 243.046,50. A ausência de registros de infrações e a necessidade de verificar a execução dos serviços contratados indicam um interesse público elevado. Além disso, as perguntas levantadas sobre a documentação e a contratação das empresas sugerem que há espaço para um aprofundamento que pode esclarecer a relação entre os serviços prestados e as despesas apresentadas. Portanto, a prioridade de aprofundamento é alta.",
+            "evidence_ids": [
+              "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+              "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a",
+              "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 3.0,
+        "dispersion": 0.0
+      }
+    ],
+    "weights": {
+      "analyst": 0.4,
+      "researcher": 0.35,
+      "editor": 0.25
+    },
+    "mean": 3.0,
+    "dispersion": 0.0,
+    "status": "consensus",
+    "weight_provenance": {
+      "basis": "design_prior",
+      "calibrated": false
+    }
+  },
+  "board": {
+    "facts": [
+      {
+        "id": "e92de97033d6f700e7267b55cf5970c0030c89c0b328174f95cf5372cd2a2fad",
+        "kind": "payment_summary",
+        "payload": {
+          "companies": [
+            "39227792000177",
+            "38343508000165"
+          ]
+        },
+        "evidence_ids": [
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+        ],
+        "agent": "analyst",
+        "confidence": 1.0
+      },
+      {
+        "id": "3ae3da41deb28562a52341297357bf86b762f9dbf0f052f25494b1d4b879489e",
+        "kind": "registration_context",
+        "payload": {
+          "ambiguities": {}
+        },
+        "evidence_ids": [
+          "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+          "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+          "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+        ],
+        "agent": "researcher",
+        "confidence": 1.0
+      }
+    ],
+    "gaps": [],
+    "attempted": [
+      "payments",
+      "registry"
+    ],
+    "next": "__end__",
+    "round": 2,
+    "status": "resolved"
+  },
+  "correction_rounds": 0,
+  "revision": 1,
+  "human_decision": null,
+  "events": [
+    {
+      "sender": "supervisor",
+      "recipient": "analyst",
+      "task_id": "analyst:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A tarefa de apuração dos dois maiores fornecedores de Bacelar na categoria de DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR para os anos de 2024 e 2025 é complexa e requer análise detalhada de dados financeiros e contratuais. A delegação para a etapa de 'analyst' é apropriada, pois este profissional possui as habilidades necessárias para realizar a pesquisa, compilar informações sobre CNPJs, pagamentos e evolução por ano, além de investigar o cadastro e sanções dos fornecedores. O analista também poderá apresentar as fontes utilizadas, limitações encontradas durante a pesquisa e formular perguntas documentais relevantes, sem presumir irregularidades. Essa abordagem garante uma análise rigorosa e fundamentada.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:39:55.840171+00:00"
+    },
+    {
+      "sender": "analyst",
+      "recipient": "supervisor",
+      "task_id": "analyst:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "analysis"
+        ]
+      },
+      "evidence_ids": [
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+      ],
+      "timestamp": "2026-12-17T22:40:03.668898+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "researcher",
+      "task_id": "researcher:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de researcher, pois a tarefa envolve a coleta e análise de dados específicos sobre fornecedores, pagamentos e sanções, que são atividades típicas de pesquisa. O researcher é responsável por apurar informações detalhadas e fornecer uma análise precisa, respeitando as diretrizes estabelecidas.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:40:04.734761+00:00"
+    },
+    {
+      "sender": "researcher",
+      "recipient": "supervisor",
+      "task_id": "researcher:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "research"
+        ]
+      },
+      "evidence_ids": [
+        "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+      ],
+      "timestamp": "2026-12-17T22:40:14.921916+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "editor",
+      "task_id": "editor:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A tarefa de apuração dos fornecedores de Bacelar na CEAP requer uma análise detalhada e a apresentação de informações específicas, o que é mais adequado para um editor que pode compilar e organizar os dados de forma clara e precisa. O editor pode também garantir que as fontes sejam corretamente citadas e que as limitações e perguntas documentais sejam apresentadas de maneira adequada.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:40:16.496716+00:00"
+    },
+    {
+      "sender": "editor",
+      "recipient": "supervisor",
+      "task_id": "editor:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "dossier"
+        ]
+      },
+      "evidence_ids": [
+        "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+      ],
+      "timestamp": "2026-12-17T22:40:20.032592+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "auditor",
+      "task_id": "auditor:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A auditoria é a próxima etapa elegível para a apuração solicitada, pois envolve a verificação detalhada dos dados financeiros e contratuais dos fornecedores, além da análise de conformidade com as normas e regulamentos aplicáveis. O auditor será responsável por coletar e analisar as informações sobre os dois maiores fornecedores de Bacelar, ID 69871, na CEAP de 2024 e 2025, especificamente na categoria de DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR. Essa etapa é crucial para garantir a precisão e a integridade dos dados, bem como para identificar quaisquer questões que possam necessitar de investigação adicional.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:40:22.108792+00:00"
+    },
+    {
+      "sender": "auditor",
+      "recipient": "supervisor",
+      "task_id": "auditor:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "verdict",
+          "semantic_verdict"
+        ],
+        "audited_hash": "1d26f459bcd92278fa3de20edc36126861936acacff6bfa47da0181d9fd9d609"
+      },
+      "evidence_ids": [
+        "1077cb1616b1853d67bd2080c5b275b4e643b9dd781344feba6566080a7ef5e6",
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "cc454d5d4c9035b7d4c233e0ca3c465aac86ec7968355c4de50b387752a1738a"
+      ],
+      "timestamp": "2026-12-17T22:40:24.928649+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "consensus",
+      "task_id": "consensus:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é 'consensus', pois a apuração dos dois maiores fornecedores de Bacelar requer a validação e discussão dos dados coletados, além de garantir que todas as informações sejam precisas e completas antes de seguir para a análise final. A delegação para esta etapa é necessária para reunir diferentes perspectivas e garantir que todas as nuances da apuração sejam consideradas.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:40:26.550418+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "human",
+      "task_id": "human:1",
+      "scope_hash": "c9e44cea975bfce1c5f90a5b6460aa197795efe67414f9254d8ae6762cdf3fea",
+      "status": "pending",
+      "payload": {
+        "reason": "A apuração dos dados solicitados requer uma análise detalhada e interpretação de informações que são mais adequadas para um humano, especialmente para garantir a precisão e a contextualização dos dados sobre os fornecedores de Bacelar. Além disso, a pesquisa sobre cadastro e sanções, bem como a apresentação de fontes e limitações, exige um julgamento crítico que um humano pode fornecer melhor do que um sistema automatizado.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 69871,
+          "cnpjs": [],
+          "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:40:38.840649+00:00"
+    }
+  ],
+  "status": "awaiting_review",
+  "error": ""
+}

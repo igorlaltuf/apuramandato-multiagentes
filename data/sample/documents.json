@@ -1,0 +1,14 @@
+[
+  {
+    "id": "SYN-NORMA-1",
+    "text": "A CEAP é uma cota de despesas parlamentares. A apuração exige documento, período e categoria.",
+    "source": "Norma SINTÉTICA para testes, sem validade normativa",
+    "version": "demo-v1"
+  },
+  {
+    "id": "SYN-METODO-1",
+    "text": "Ausência de dados não é gasto zero. Participação na CEAP não é faturamento empresarial. Cadastro atual não prova o quadro societário no passado.",
+    "source": "Metodologia demonstrativa do projeto",
+    "version": "demo-v1"
+  }
+]

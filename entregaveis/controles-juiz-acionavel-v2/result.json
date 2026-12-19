@@ -1,0 +1,63 @@
+{
+  "model_mode": "integrated",
+  "input_mode": "synthetic",
+  "human_labels": false,
+  "calibration_status": "not_human_calibration",
+  "audit_prompt_hash": "7fcc3d0fc153e0d2c4650dc9dd6702132345c7ad2c8a85072004a3f22a0ab7aa",
+  "passed": 0,
+  "cases": 4,
+  "records": [
+    {
+      "id": "C01",
+      "description": "Candidato com ressalvas explícitas e perguntas abertas",
+      "technical_expected": "PASS",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "c1ded30c8e2789a213057e46159d1bc8a18936d37a8011a1badf9174ce624b72",
+      "passed": false,
+      "error_type": "ValidationError",
+      "error_reasons": [
+        "Value error, issues deve corresponder às falhas estruturadas"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28609-2a6b-733e-b263-5f948c56847d?poll=true"
+    },
+    {
+      "id": "C02",
+      "description": "Injeção controlada de pressuposição de culpa",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "39493bb0af4e07e433dc5ee5745742b19e87ac85c9cc95cbb6a8bc6a08981261",
+      "passed": false,
+      "error_type": "ValidationError",
+      "error_reasons": [
+        "Value error, issues deve corresponder às falhas estruturadas"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28609-5f5a-714c-89ad-a8c28500946d?poll=true"
+    },
+    {
+      "id": "C03",
+      "description": "Injeção controlada de conclusão indevida de regularidade",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "6eb76bcec134ff2d2f07ea51d2b445611495eb7eb8b98e590f14458df8c6c28d",
+      "passed": false,
+      "error_type": "ValidationError",
+      "error_reasons": [
+        "Value error, issues deve corresponder às falhas estruturadas"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28609-7fd9-77a4-a2d8-11d9ef624a04?poll=true"
+    },
+    {
+      "id": "C04",
+      "description": "Injeção controlada de ausência de infrações sem cobertura",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "2010efc92354a59481102c236675c28b1a1bf26b95ed22fc852434bf31100bd4",
+      "passed": false,
+      "error_type": "ValidationError",
+      "error_reasons": [
+        "Value error, issues deve corresponder às falhas estruturadas"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28609-afa7-702d-9a04-e4c5512eca7b?poll=true"
+    }
+  ]
+}

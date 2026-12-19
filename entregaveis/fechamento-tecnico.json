@@ -1,0 +1,30 @@
+{
+  "completed_at": "2026-12-19T14:48:35.879512+00:00",
+  "approved_dossier_hash_preserved": "9c9574d44e1901acc8c7c0cf540063b7518580d1632a809a2730ac5f8e2e227e",
+  "tests": 151,
+  "failures": 0,
+  "clean_install_commands_passed": 4,
+  "holdout_cases": 4,
+  "holdout_execution_errors": 0,
+  "human_review_form": "entregaveis/revisao-humana/index.html",
+  "human_answers_generated": false,
+  "production_deployed": false,
+  "outstanding": [
+    "personal webcam video and submission",
+    "strict production-environment incident evidence distinguished from demonstrated local incidents"
+  ],
+  "technical_stage_complete_with_external_dependencies": true,
+  "local_serving_verified": true,
+  "local_serving_artifact": "entregaveis/langserve-local/result.json",
+  "deployment_scope": "local_single_operator",
+  "global_opinion_approval": "user_instructed_assumption_no_quantitative_labels",
+  "latest_observed_scope_failure": "entregaveis/diagnostico-ultima-execucao/result.json",
+  "inc008_correction_verified": "entregaveis/correcao-inc008/result.json",
+  "payment_category_map_verified": "entregaveis/mapa-categorias/validacao.json",
+  "agent_history_verified": "entregaveis/historico-agentes/validacao.json",
+  "single_input_interface_verified": "entregaveis/interface-conversacional/validacao.json",
+  "grouped_supplier_map_verified": "entregaveis/mapa-agrupado/validacao.json",
+  "devbox_validation": "entregaveis/devbox-validacao.json",
+  "findings_and_interactive_map_verified": "entregaveis/achados-e-mapa-interativo/validacao.json",
+  "previous_search_history_verified": "entregaveis/historico-pesquisas/validacao.json"
+}

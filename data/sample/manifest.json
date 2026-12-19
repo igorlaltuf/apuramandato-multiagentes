@@ -1,0 +1,26 @@
+{
+  "source": "Fixture sintética CEAP — sem correspondência factual",
+  "mode": "dummy",
+  "reference_date": "2026-12-16",
+  "coverage": {
+    "2024": [
+      1,
+      2
+    ],
+    "2025": [
+      1,
+      2
+    ]
+  },
+  "expected": {
+    "deputy_101_cents": 66030,
+    "ceap_cents": 92030,
+    "supplier_a_cents": 53030
+  },
+  "documents": {
+    "a": "99888777000100",
+    "b": "88777666000100",
+    "branch": "99888777000282",
+    "c": "77666555000100"
+  }
+}

@@ -1,0 +1,3424 @@
+{
+  "instruction": "Apure os dois maiores fornecedores de Fausto Pinato, ID 66828, na CEAP de 2024 e 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 66828,
+    "cnpjs": [],
+    "category": null,
+    "limit": 2,
+    "enrich_limit": 2,
+    "version": 1
+  },
+  "route": {
+    "action": "investigate",
+    "resource": "supplier",
+    "rationale": "O pedido envolve a apuração de informações sobre fornecedores específicos, incluindo dados financeiros e de cadastro, dentro do contexto da CEAP."
+  },
+  "next": "human",
+  "analysis": {
+    "operations": [
+      {
+        "purpose": "ranking",
+        "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?,?) AND deputy_id=? AND valid_cnpj(cnpj)=1 GROUP BY cnpj  ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+        "parameters": [
+          2024,
+          2025,
+          66828,
+          2
+        ]
+      },
+      {
+        "purpose": "ceap_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?)",
+        "parameters": [
+          2024,
+          2025
+        ]
+      },
+      {
+        "purpose": "deputy_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?) AND deputy_id=?",
+        "parameters": [
+          2024,
+          2025,
+          66828
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2024,
+          2025,
+          "07319323000191"
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2024,
+          2025,
+          "46933438000123"
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "cnpj": "07319323000191",
+        "name": "PANTANAL VEÍCULOS LTDA.",
+        "ranking_cents": 30100000,
+        "deputies": 1
+      },
+      {
+        "cnpj": "46933438000123",
+        "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+        "ranking_cents": 13575367,
+        "deputies": 1
+      }
+    ],
+    "profiles": [
+      {
+        "cnpj": "07319323000191",
+        "name": "PANTANAL VEÍCULOS LTDA.",
+        "total_cents": 660942348,
+        "annual": {
+          "2024": 338210871,
+          "2025": 322731477
+        },
+        "categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 660942348
+        },
+        "deputy_totals": {
+          "None": 15715000,
+          "66828": 30100000,
+          "73604": 10738600,
+          "73801": 470000,
+          "74043": 9560000,
+          "74084": 11270000,
+          "74095": 4751300,
+          "74478": 5280000,
+          "98148": 2358500,
+          "98615": 4180800,
+          "107970": 550000,
+          "122974": 7270000,
+          "133439": 1065500,
+          "133810": 9120000,
+          "141398": 4320000,
+          "141470": 380000,
+          "141480": 205700,
+          "141531": 8474900,
+          "143942": 680000,
+          "150418": 6370000,
+          "157130": 4261100,
+          "160535": 5346100,
+          "160552": 5207700,
+          "160665": 1521400,
+          "160673": 7291300,
+          "161440": 450000,
+          "162332": 11760000,
+          "165470": 16240000,
+          "178829": 14860000,
+          "178854": 48000,
+          "178866": 9991200,
+          "178881": 18250000,
+          "178943": 524000,
+          "178954": 1571300,
+          "178966": 75000,
+          "198783": 1260000,
+          "204362": 228000,
+          "204376": 1880000,
+          "204378": 18014300,
+          "204379": 464000,
+          "204388": 3080000,
+          "204422": 22820667,
+          "204427": 2800000,
+          "204433": 22700,
+          "204460": 4950000,
+          "204462": 3570000,
+          "204464": 85000,
+          "204479": 800000,
+          "204507": 7231100,
+          "204511": 308000,
+          "204515": 1736000,
+          "204517": 185000,
+          "204518": 870000,
+          "204525": 7965900,
+          "204571": 30357600,
+          "204574": 317000,
+          "205550": 28930000,
+          "209189": 431700,
+          "213274": 9649500,
+          "214694": 9891500,
+          "220527": 2660000,
+          "220530": 1061500,
+          "220537": 105000,
+          "220547": 2450000,
+          "220549": 5400000,
+          "220559": 7808000,
+          "220563": 7100000,
+          "220569": 27130000,
+          "220574": 3915000,
+          "220575": 11521300,
+          "220578": 315000,
+          "220579": 19510000,
+          "220580": 1520000,
+          "220583": 896900,
+          "220593": 10410000,
+          "220601": 10040000,
+          "220606": 12052400,
+          "220608": 8650000,
+          "220616": 960000,
+          "220625": 18512700,
+          "220629": 7435000,
+          "220633": 291300,
+          "220639": 3126667,
+          "220644": 8261158,
+          "220649": 2730000,
+          "220652": 13620000,
+          "220654": 810000,
+          "220660": 1775800,
+          "220662": 1339300,
+          "220665": 1402000,
+          "220668": 283500,
+          "220682": 16950300,
+          "220695": 22975828,
+          "220700": 8432600,
+          "224333": 8061728,
+          "226837": 11280000,
+          "227275": 2550000,
+          "227660": 645000,
+          "229259": 1170000,
+          "230767": 6979000,
+          "234310": 700000
+        },
+        "selected_deputy_cents": 30100000,
+        "selected_annual": {
+          "2024": 15120000,
+          "2025": 14980000
+        },
+        "selected_categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 30100000
+        },
+        "deputy_denominator_cents": 94550855,
+        "ceap_denominator_cents": 45178454748,
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      },
+      {
+        "cnpj": "46933438000123",
+        "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+        "total_cents": 13587921,
+        "annual": {
+          "2024": 7355608,
+          "2025": 6232313
+        },
+        "categories": {
+          "COMBUSTÍVEIS E LUBRIFICANTES.": 13587921
+        },
+        "deputy_totals": {
+          "66828": 13575367,
+          "178829": 12554
+        },
+        "selected_deputy_cents": 13575367,
+        "selected_annual": {
+          "2024": 7355608,
+          "2025": 6219759
+        },
+        "selected_categories": {
+          "COMBUSTÍVEIS E LUBRIFICANTES.": 13575367
+        },
+        "deputy_denominator_cents": 94550855,
+        "ceap_denominator_cents": 45178454748,
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      }
+    ],
+    "payments": [
+      {
+        "deputy_id": "None",
+        "deputy_name": "LIDERANÇA DO PT",
+        "cnpj": "07319323000191",
+        "amount_cents": 15715000
+      },
+      {
+        "deputy_id": "66828",
+        "deputy_name": "Fausto Pinato",
+        "cnpj": "07319323000191",
+        "amount_cents": 30100000
+      },
+      {
+        "deputy_id": "73604",
+        "deputy_name": "Rui Falcão",
+        "cnpj": "07319323000191",
+        "amount_cents": 10738600
+      },
+      {
+        "deputy_id": "73801",
+        "deputy_name": "Renildo Calheiros",
+        "cnpj": "07319323000191",
+        "amount_cents": 470000
+      },
+      {
+        "deputy_id": "74043",
+        "deputy_name": "Wellington Roberto",
+        "cnpj": "07319323000191",
+        "amount_cents": 9560000
+      },
+      {
+        "deputy_id": "74084",
+        "deputy_name": "Raimundo Santos",
+        "cnpj": "07319323000191",
+        "amount_cents": 11270000
+      },
+      {
+        "deputy_id": "74095",
+        "deputy_name": "Pauderney Avelino",
+        "cnpj": "07319323000191",
+        "amount_cents": 4751300
+      },
+      {
+        "deputy_id": "74478",
+        "deputy_name": "Luciano Bivar",
+        "cnpj": "07319323000191",
+        "amount_cents": 5280000
+      },
+      {
+        "deputy_id": "98148",
+        "deputy_name": "Cobalchini",
+        "cnpj": "07319323000191",
+        "amount_cents": 2358500
+      },
+      {
+        "deputy_id": "98615",
+        "deputy_name": "Ismael",
+        "cnpj": "07319323000191",
+        "amount_cents": 4180800
+      },
+      {
+        "deputy_id": "107970",
+        "deputy_name": "Ana Paula Leão",
+        "cnpj": "07319323000191",
+        "amount_cents": 550000
+      },
+      {
+        "deputy_id": "122974",
+        "deputy_name": "Pedro Lucas Fernandes",
+        "cnpj": "07319323000191",
+        "amount_cents": 7270000
+      },
+      {
+        "deputy_id": "133439",
+        "deputy_name": "André Figueiredo",
+        "cnpj": "07319323000191",
+        "amount_cents": 1065500
+      },
+      {
+        "deputy_id": "133810",
+        "deputy_name": "Marcelo Moraes",
+        "cnpj": "07319323000191",
+        "amount_cents": 9120000
+      },
+      {
+        "deputy_id": "141398",
+        "deputy_name": "Carlos Zarattini",
+        "cnpj": "07319323000191",
+        "amount_cents": 4320000
+      },
+      {
+        "deputy_id": "141470",
+        "deputy_name": "José Guimarães",
+        "cnpj": "07319323000191",
+        "amount_cents": 380000
+      },
+      {
+        "deputy_id": "141480",
+        "deputy_name": "Lázaro Botelho",
+        "cnpj": "07319323000191",
+        "amount_cents": 205700
+      },
+      {
+        "deputy_id": "141531",
+        "deputy_name": "Rodrigo de Castro",
+        "cnpj": "07319323000191",
+        "amount_cents": 8474900
+      },
+      {
+        "deputy_id": "143942",
+        "deputy_name": "Caio Vianna",
+        "cnpj": "07319323000191",
+        "amount_cents": 680000
+      },
+      {
+        "deputy_id": "150418",
+        "deputy_name": "Márcio Marinho",
+        "cnpj": "07319323000191",
+        "amount_cents": 6370000
+      },
+      {
+        "deputy_id": "157130",
+        "deputy_name": "Túlio Gadêlha",
+        "cnpj": "07319323000191",
+        "amount_cents": 4261100
+      },
+      {
+        "deputy_id": "160535",
+        "deputy_name": "Marcon",
+        "cnpj": "07319323000191",
+        "amount_cents": 5346100
+      },
+      {
+        "deputy_id": "160552",
+        "deputy_name": "Danrlei de Deus Hinterholz",
+        "cnpj": "07319323000191",
+        "amount_cents": 5207700
+      },
+      {
+        "deputy_id": "160665",
+        "deputy_name": "Augusto Coutinho",
+        "cnpj": "07319323000191",
+        "amount_cents": 1521400
+      },
+      {
+        "deputy_id": "160673",
+        "deputy_name": "Giovani Cherini",
+        "cnpj": "07319323000191",
+        "amount_cents": 7291300
+      },
+      {
+        "deputy_id": "161440",
+        "deputy_name": "Pezenti",
+        "cnpj": "07319323000191",
+        "amount_cents": 450000
+      },
+      {
+        "deputy_id": "162332",
+        "deputy_name": "Luiz Nishimori",
+        "cnpj": "07319323000191",
+        "amount_cents": 11760000
+      },
+      {
+        "deputy_id": "165470",
+        "deputy_name": "Rodrigo Valadares",
+        "cnpj": "07319323000191",
+        "amount_cents": 16240000
+      },
+      {
+        "deputy_id": "178829",
+        "deputy_name": "Capitão Augusto",
+        "cnpj": "07319323000191",
+        "amount_cents": 14860000
+      },
+      {
+        "deputy_id": "178854",
+        "deputy_name": "Elmar Nascimento",
+        "cnpj": "07319323000191",
+        "amount_cents": 48000
+      },
+      {
+        "deputy_id": "178866",
+        "deputy_name": "Luizianne Lins",
+        "cnpj": "07319323000191",
+        "amount_cents": 9991200
+      },
+      {
+        "deputy_id": "178881",
+        "deputy_name": "Aluisio Mendes",
+        "cnpj": "07319323000191",
+        "amount_cents": 18250000
+      },
+      {
+        "deputy_id": "178943",
+        "deputy_name": "Marcos Soares",
+        "cnpj": "07319323000191",
+        "amount_cents": 524000
+      },
+      {
+        "deputy_id": "178954",
+        "deputy_name": "Lucio Mosquini",
+        "cnpj": "07319323000191",
+        "amount_cents": 1571300
+      },
+      {
+        "deputy_id": "178966",
+        "deputy_name": "Geovania de Sá",
+        "cnpj": "07319323000191",
+        "amount_cents": 75000
+      },
+      {
+        "deputy_id": "198783",
+        "deputy_name": "Emanuel Pinheiro Neto",
+        "cnpj": "07319323000191",
+        "amount_cents": 1260000
+      },
+      {
+        "deputy_id": "204362",
+        "deputy_name": "Ricardo Guidi",
+        "cnpj": "07319323000191",
+        "amount_cents": 228000
+      },
+      {
+        "deputy_id": "204376",
+        "deputy_name": "Coronel Armando",
+        "cnpj": "07319323000191",
+        "amount_cents": 1880000
+      },
+      {
+        "deputy_id": "204378",
+        "deputy_name": "Coronel Chrisóstomo",
+        "cnpj": "07319323000191",
+        "amount_cents": 18014300
+      },
+      {
+        "deputy_id": "204379",
+        "deputy_name": "Acácio Favacho",
+        "cnpj": "07319323000191",
+        "amount_cents": 464000
+      },
+      {
+        "deputy_id": "204388",
+        "deputy_name": "Bibo Nunes",
+        "cnpj": "07319323000191",
+        "amount_cents": 3080000
+      },
+      {
+        "deputy_id": "204422",
+        "deputy_name": "Ossesio Silva",
+        "cnpj": "07319323000191",
+        "amount_cents": 22820667
+      },
+      {
+        "deputy_id": "204427",
+        "deputy_name": "Fernando Rodolfo",
+        "cnpj": "07319323000191",
+        "amount_cents": 2800000
+      },
+      {
+        "deputy_id": "204433",
+        "deputy_name": "Marcelo Calero",
+        "cnpj": "07319323000191",
+        "amount_cents": 22700
+      },
+      {
+        "deputy_id": "204460",
+        "deputy_name": "Carlos Jordy",
+        "cnpj": "07319323000191",
+        "amount_cents": 4950000
+      },
+      {
+        "deputy_id": "204462",
+        "deputy_name": "Chris Tonietto",
+        "cnpj": "07319323000191",
+        "amount_cents": 3570000
+      },
+      {
+        "deputy_id": "204464",
+        "deputy_name": "Talíria Petrone",
+        "cnpj": "07319323000191",
+        "amount_cents": 85000
+      },
+      {
+        "deputy_id": "204479",
+        "deputy_name": "Nicoletti",
+        "cnpj": "07319323000191",
+        "amount_cents": 800000
+      },
+      {
+        "deputy_id": "204507",
+        "deputy_name": "Carla Zambelli",
+        "cnpj": "07319323000191",
+        "amount_cents": 7231100
+      },
+      {
+        "deputy_id": "204511",
+        "deputy_name": "David Soares",
+        "cnpj": "07319323000191",
+        "amount_cents": 308000
+      },
+      {
+        "deputy_id": "204515",
+        "deputy_name": "André Janones",
+        "cnpj": "07319323000191",
+        "amount_cents": 1736000
+      },
+      {
+        "deputy_id": "204517",
+        "deputy_name": "Zé Vitor",
+        "cnpj": "07319323000191",
+        "amount_cents": 185000
+      },
+      {
+        "deputy_id": "204518",
+        "deputy_name": "Dr. Frederico",
+        "cnpj": "07319323000191",
+        "amount_cents": 870000
+      },
+      {
+        "deputy_id": "204525",
+        "deputy_name": "Rosana Valle",
+        "cnpj": "07319323000191",
+        "amount_cents": 7965900
+      },
+      {
+        "deputy_id": "204571",
+        "deputy_name": "Alex Santana",
+        "cnpj": "07319323000191",
+        "amount_cents": 30357600
+      },
+      {
+        "deputy_id": "204574",
+        "deputy_name": "Junior Lourenço",
+        "cnpj": "07319323000191",
+        "amount_cents": 317000
+      },
+      {
+        "deputy_id": "205550",
+        "deputy_name": "Jorge Braz",
+        "cnpj": "07319323000191",
+        "amount_cents": 28930000
+      },
+      {
+        "deputy_id": "209189",
+        "deputy_name": "Joseildo Ramos",
+        "cnpj": "07319323000191",
+        "amount_cents": 431700
+      },
+      {
+        "deputy_id": "213274",
+        "deputy_name": "Ricardo Silva",
+        "cnpj": "07319323000191",
+        "amount_cents": 9649500
+      },
+      {
+        "deputy_id": "214694",
+        "deputy_name": "Jorge Goetten",
+        "cnpj": "07319323000191",
+        "amount_cents": 9891500
+      },
+      {
+        "deputy_id": "220527",
+        "deputy_name": "Jack Rocha",
+        "cnpj": "07319323000191",
+        "amount_cents": 2660000
+      },
+      {
+        "deputy_id": "220530",
+        "deputy_name": "Messias Donato",
+        "cnpj": "07319323000191",
+        "amount_cents": 1061500
+      },
+      {
+        "deputy_id": "220537",
+        "deputy_name": "Helena Lima",
+        "cnpj": "07319323000191",
+        "amount_cents": 105000
+      },
+      {
+        "deputy_id": "220547",
+        "deputy_name": "Marcos Pollon",
+        "cnpj": "07319323000191",
+        "amount_cents": 2450000
+      },
+      {
+        "deputy_id": "220549",
+        "deputy_name": "Any Ortiz",
+        "cnpj": "07319323000191",
+        "amount_cents": 5400000
+      },
+      {
+        "deputy_id": "220559",
+        "deputy_name": "Julia Zanatta",
+        "cnpj": "07319323000191",
+        "amount_cents": 7808000
+      },
+      {
+        "deputy_id": "220563",
+        "deputy_name": "Icaro de Valmir",
+        "cnpj": "07319323000191",
+        "amount_cents": 7100000
+      },
+      {
+        "deputy_id": "220569",
+        "deputy_name": "Silvye Alves",
+        "cnpj": "07319323000191",
+        "amount_cents": 27130000
+      },
+      {
+        "deputy_id": "220574",
+        "deputy_name": "Cabo Gilberto Silva",
+        "cnpj": "07319323000191",
+        "amount_cents": 3915000
+      },
+      {
+        "deputy_id": "220575",
+        "deputy_name": "Sonize Barbosa",
+        "cnpj": "07319323000191",
+        "amount_cents": 11521300
+      },
+      {
+        "deputy_id": "220578",
+        "deputy_name": "Josenildo",
+        "cnpj": "07319323000191",
+        "amount_cents": 315000
+      },
+      {
+        "deputy_id": "220579",
+        "deputy_name": "Silvia Waiãpi",
+        "cnpj": "07319323000191",
+        "amount_cents": 19510000
+      },
+      {
+        "deputy_id": "220580",
+        "deputy_name": "Professora Goreth",
+        "cnpj": "07319323000191",
+        "amount_cents": 1520000
+      },
+      {
+        "deputy_id": "220583",
+        "deputy_name": "Delegado Fabio Costa",
+        "cnpj": "07319323000191",
+        "amount_cents": 896900
+      },
+      {
+        "deputy_id": "220593",
+        "deputy_name": "Abilio Brunini",
+        "cnpj": "07319323000191",
+        "amount_cents": 10410000
+      },
+      {
+        "deputy_id": "220601",
+        "deputy_name": "Washington Quaquá",
+        "cnpj": "07319323000191",
+        "amount_cents": 10040000
+      },
+      {
+        "deputy_id": "220606",
+        "deputy_name": "Reimont",
+        "cnpj": "07319323000191",
+        "amount_cents": 12052400
+      },
+      {
+        "deputy_id": "220608",
+        "deputy_name": "Cristiane Lopes",
+        "cnpj": "07319323000191",
+        "amount_cents": 8650000
+      },
+      {
+        "deputy_id": "220616",
+        "deputy_name": "Luciano Vieira",
+        "cnpj": "07319323000191",
+        "amount_cents": 960000
+      },
+      {
+        "deputy_id": "220625",
+        "deputy_name": "Delegada Ione",
+        "cnpj": "07319323000191",
+        "amount_cents": 18512700
+      },
+      {
+        "deputy_id": "220629",
+        "deputy_name": "Dandara",
+        "cnpj": "07319323000191",
+        "amount_cents": 7435000
+      },
+      {
+        "deputy_id": "220633",
+        "deputy_name": "Ricardo Salles",
+        "cnpj": "07319323000191",
+        "amount_cents": 291300
+      },
+      {
+        "deputy_id": "220639",
+        "deputy_name": "Guilherme Boulos",
+        "cnpj": "07319323000191",
+        "amount_cents": 3126667
+      },
+      {
+        "deputy_id": "220644",
+        "deputy_name": "Rosangela Moro",
+        "cnpj": "07319323000191",
+        "amount_cents": 8261158
+      },
+      {
+        "deputy_id": "220649",
+        "deputy_name": "Delegado da Cunha",
+        "cnpj": "07319323000191",
+        "amount_cents": 2730000
+      },
+      {
+        "deputy_id": "220652",
+        "deputy_name": "Delegado Palumbo",
+        "cnpj": "07319323000191",
+        "amount_cents": 13620000
+      },
+      {
+        "deputy_id": "220654",
+        "deputy_name": "Delegado Paulo Bilynskyj",
+        "cnpj": "07319323000191",
+        "amount_cents": 810000
+      },
+      {
+        "deputy_id": "220660",
+        "deputy_name": "Yury do Paredão",
+        "cnpj": "07319323000191",
+        "amount_cents": 1775800
+      },
+      {
+        "deputy_id": "220662",
+        "deputy_name": "Lucas Ramos",
+        "cnpj": "07319323000191",
+        "amount_cents": 1339300
+      },
+      {
+        "deputy_id": "220665",
+        "deputy_name": "Clarissa Tércio",
+        "cnpj": "07319323000191",
+        "amount_cents": 1402000
+      },
+      {
+        "deputy_id": "220668",
+        "deputy_name": "Maria Arraes",
+        "cnpj": "07319323000191",
+        "amount_cents": 283500
+      },
+      {
+        "deputy_id": "220682",
+        "deputy_name": "Tadeu Veneri",
+        "cnpj": "07319323000191",
+        "amount_cents": 16950300
+      },
+      {
+        "deputy_id": "220695",
+        "deputy_name": "Rogéria Santos",
+        "cnpj": "07319323000191",
+        "amount_cents": 22975828
+      },
+      {
+        "deputy_id": "220700",
+        "deputy_name": "Florentino Neto",
+        "cnpj": "07319323000191",
+        "amount_cents": 8432600
+      },
+      {
+        "deputy_id": "224333",
+        "deputy_name": "Welter",
+        "cnpj": "07319323000191",
+        "amount_cents": 8061728
+      },
+      {
+        "deputy_id": "226837",
+        "deputy_name": "Saulo Pedroso",
+        "cnpj": "07319323000191",
+        "amount_cents": 11280000
+      },
+      {
+        "deputy_id": "227275",
+        "deputy_name": "Mariana Carvalho",
+        "cnpj": "07319323000191",
+        "amount_cents": 2550000
+      },
+      {
+        "deputy_id": "227660",
+        "deputy_name": "Nitinho",
+        "cnpj": "07319323000191",
+        "amount_cents": 645000
+      },
+      {
+        "deputy_id": "229259",
+        "deputy_name": "Pedro Tourinho",
+        "cnpj": "07319323000191",
+        "amount_cents": 1170000
+      },
+      {
+        "deputy_id": "230767",
+        "deputy_name": "Rodrigo da Zaeli",
+        "cnpj": "07319323000191",
+        "amount_cents": 6979000
+      },
+      {
+        "deputy_id": "234310",
+        "deputy_name": "Ricardo Galvão",
+        "cnpj": "07319323000191",
+        "amount_cents": 700000
+      },
+      {
+        "deputy_id": "66828",
+        "deputy_name": "Fausto Pinato",
+        "cnpj": "46933438000123",
+        "amount_cents": 13575367
+      },
+      {
+        "deputy_id": "178829",
+        "deputy_name": "Capitão Augusto",
+        "cnpj": "46933438000123",
+        "amount_cents": 12554
+      }
+    ],
+    "ceap_total_cents": 45178454748,
+    "deputy_total_cents": 94550855,
+    "coverage": {
+      "2024": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "2025": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "snapshots": [
+      "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+      "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21"
+    ],
+    "mode": "integrated",
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ]
+  },
+  "research": {
+    "07319323000191": {
+      "company": {
+        "status": "validated",
+        "cnpj": "07319323000191",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:29:38.070963+00:00",
+        "name": "PANTANAL-VEICULOS LTDA",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [
+          {
+            "name": "MARCIA DIAS YOSHIZAKI SILVA",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          },
+          {
+            "name": "NILSON OLIVEIRA SILVA",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          }
+        ],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "07319323000191",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.43060495082212
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420477714152634
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.419994006485409
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "07319323000191",
+          "consulted_at": "2026-12-17T22:29:40.035835+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:29:40.035835+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "07319323000191"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('07319323000191','07.319.323/0001-91')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "07319323000191",
+          "consulted_at": "2026-12-17T22:29:39.791415+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "07319323000191",
+          "consulted_at": "2026-12-17T22:29:39.803433+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "07319323000191"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "07319323000191"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    },
+    "46933438000123": {
+      "company": {
+        "status": "validated",
+        "cnpj": "46933438000123",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:29:41.355596+00:00",
+        "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [
+          {
+            "name": "MARA LIGIA ZAMPIER MANTELLI",
+            "role": "Sócio",
+            "identity_confirmed": false
+          },
+          {
+            "name": "WILSON CARLOS MANTELLI",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          }
+        ],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "46933438000123",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.43060495082212
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420477714152634
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.419994006485409
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "46933438000123",
+          "consulted_at": "2026-12-17T22:29:42.617192+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:29:42.617192+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "46933438000123"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('46933438000123','46.933.438/0001-23')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "46933438000123",
+          "consulted_at": "2026-12-17T22:29:42.360990+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "46933438000123",
+          "consulted_at": "2026-12-17T22:29:42.377862+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "46933438000123"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "46933438000123"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "evidence_ids": [
+    "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+    "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+    "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+  ],
+  "dossier": {
+    "title": "Mapa de Fornecedores da Câmara",
+    "instruction": "Apure os dois maiores fornecedores de Fausto Pinato, ID 66828, na CEAP de 2024 e 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 66828,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "profiles": [
+      {
+        "cnpj": "07319323000191",
+        "name": "PANTANAL VEÍCULOS LTDA.",
+        "total_cents": 660942348,
+        "annual": {
+          "2024": 338210871,
+          "2025": 322731477
+        },
+        "categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 660942348
+        },
+        "selected_annual": {
+          "2024": 15120000,
+          "2025": 14980000
+        },
+        "selected_categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 30100000
+        },
+        "deputy_totals": {
+          "None": 15715000,
+          "66828": 30100000,
+          "73604": 10738600,
+          "73801": 470000,
+          "74043": 9560000,
+          "74084": 11270000,
+          "74095": 4751300,
+          "74478": 5280000,
+          "98148": 2358500,
+          "98615": 4180800,
+          "107970": 550000,
+          "122974": 7270000,
+          "133439": 1065500,
+          "133810": 9120000,
+          "141398": 4320000,
+          "141470": 380000,
+          "141480": 205700,
+          "141531": 8474900,
+          "143942": 680000,
+          "150418": 6370000,
+          "157130": 4261100,
+          "160535": 5346100,
+          "160552": 5207700,
+          "160665": 1521400,
+          "160673": 7291300,
+          "161440": 450000,
+          "162332": 11760000,
+          "165470": 16240000,
+          "178829": 14860000,
+          "178854": 48000,
+          "178866": 9991200,
+          "178881": 18250000,
+          "178943": 524000,
+          "178954": 1571300,
+          "178966": 75000,
+          "198783": 1260000,
+          "204362": 228000,
+          "204376": 1880000,
+          "204378": 18014300,
+          "204379": 464000,
+          "204388": 3080000,
+          "204422": 22820667,
+          "204427": 2800000,
+          "204433": 22700,
+          "204460": 4950000,
+          "204462": 3570000,
+          "204464": 85000,
+          "204479": 800000,
+          "204507": 7231100,
+          "204511": 308000,
+          "204515": 1736000,
+          "204517": 185000,
+          "204518": 870000,
+          "204525": 7965900,
+          "204571": 30357600,
+          "204574": 317000,
+          "205550": 28930000,
+          "209189": 431700,
+          "213274": 9649500,
+          "214694": 9891500,
+          "220527": 2660000,
+          "220530": 1061500,
+          "220537": 105000,
+          "220547": 2450000,
+          "220549": 5400000,
+          "220559": 7808000,
+          "220563": 7100000,
+          "220569": 27130000,
+          "220574": 3915000,
+          "220575": 11521300,
+          "220578": 315000,
+          "220579": 19510000,
+          "220580": 1520000,
+          "220583": 896900,
+          "220593": 10410000,
+          "220601": 10040000,
+          "220606": 12052400,
+          "220608": 8650000,
+          "220616": 960000,
+          "220625": 18512700,
+          "220629": 7435000,
+          "220633": 291300,
+          "220639": 3126667,
+          "220644": 8261158,
+          "220649": 2730000,
+          "220652": 13620000,
+          "220654": 810000,
+          "220660": 1775800,
+          "220662": 1339300,
+          "220665": 1402000,
+          "220668": 283500,
+          "220682": 16950300,
+          "220695": 22975828,
+          "220700": 8432600,
+          "224333": 8061728,
+          "226837": 11280000,
+          "227275": 2550000,
+          "227660": 645000,
+          "229259": 1170000,
+          "230767": 6979000,
+          "234310": 700000
+        },
+        "selected_deputy_cents": 30100000,
+        "deputy_denominator_cents": 94550855,
+        "ceap_denominator_cents": 45178454748,
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de locação ou fretamento de veículos automotores nos anos de 2024 e 2025?",
+          "Quem foram os responsáveis pela seleção e contratação da PANTANAL VEÍCULOS LTDA. para os serviços prestados?",
+          "Qual foi o objeto contratado com a PANTANAL VEÍCULOS LTDA. e como ele se relaciona com os pagamentos realizados?",
+          "Pode detalhar a evolução dos pagamentos feitos à PANTANAL VEÍCULOS LTDA. nos anos de 2024 e 2025, incluindo as categorias e valores?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:29:38.070963+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:29:40.035835+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:29:39.791415+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:29:39.803433+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      },
+      {
+        "cnpj": "46933438000123",
+        "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+        "total_cents": 13587921,
+        "annual": {
+          "2024": 7355608,
+          "2025": 6232313
+        },
+        "categories": {
+          "COMBUSTÍVEIS E LUBRIFICANTES.": 13587921
+        },
+        "selected_annual": {
+          "2024": 7355608,
+          "2025": 6219759
+        },
+        "selected_categories": {
+          "COMBUSTÍVEIS E LUBRIFICANTES.": 13575367
+        },
+        "deputy_totals": {
+          "66828": 13575367,
+          "178829": 12554
+        },
+        "selected_deputy_cents": 13575367,
+        "deputy_denominator_cents": 94550855,
+        "ceap_denominator_cents": 45178454748,
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de combustíveis e lubrificantes nos anos de 2024 e 2025?",
+          "Quem foram os responsáveis pela seleção e contratação do AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA para os serviços prestados?",
+          "Qual foi o objeto contratado com o AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA e como ele se relaciona com os pagamentos realizados?",
+          "Pode detalhar a evolução dos pagamentos feitos ao AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA nos anos de 2024 e 2025, incluindo as categorias e valores?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:29:41.355596+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:29:42.617192+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:29:42.360990+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:29:42.377862+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "2ee202d3b95ca5ba4702e9684dd281261581b7586ca35af9266dfe5bf2ed0e24",
+        "source": "cnpj:07319323000191",
+        "target": "root:07319323",
+        "kind": "establishment",
+        "evidence_ids": [
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "cb22b7986647cceedfac75c0c1b386da2f5abfb9945d21d5ca634a6934a8680e",
+        "source": "qsa:fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9:0",
+        "target": "cnpj:07319323000191",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "417035f7633cef1cb1de38e8454c8230d6ce77be12c98bb76c6ce97172b89339",
+        "source": "qsa:fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9:1",
+        "target": "cnpj:07319323000191",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "a37e59fc29b779c8423dff68bd93a02fb4c2ae2731b9256977d6d3c44d47dc17",
+        "source": "cnpj:46933438000123",
+        "target": "root:46933438",
+        "kind": "establishment",
+        "evidence_ids": [
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "32e0d7a5b640c453718021c44828c0b8a0eca1f0f332a03ef3baec46b24680cf",
+        "source": "qsa:562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac:0",
+        "target": "cnpj:46933438000123",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "5d7ca268b828869287315926f502c49e05e454d9f545a3527f174bbeb9951803",
+        "source": "qsa:562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac:1",
+        "target": "cnpj:46933438000123",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "3c0d5a33e4aee9514052a54e07908c510e158b77524c0304395d79e04d98be51",
+        "source": "deputy:None",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 15715000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "c11606e293486faec21f57f76c576873745d88f35739b11f73bbb01c3df3852c",
+        "source": "deputy:66828",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 30100000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "09503695079398de4a23e239fcf1922ea3b3ed6be3fe4c0f79cae3fb36628a99",
+        "source": "deputy:73604",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 10738600,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "3fee9261f443ceb9d0918e557861ff4053153ea00e4e22104be5e1ce41a01ceb",
+        "source": "deputy:73801",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 470000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "680c7d17813ef482ea39e7f7ba40838afa8e3296edb5a0fdbb815873b30dc3a9",
+        "source": "deputy:74043",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 9560000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "4594d831e11e7f2be9fefeaf5934659db90318c88ef61b64339e91b625a081c2",
+        "source": "deputy:74084",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 11270000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "d720156bb0c96d91c473afe3f58d573179d4c4cc926d7322e57d8cfa77ad57e3",
+        "source": "deputy:74095",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 4751300,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "f8b927a0642eaebdd50f7223a02f69728c97d2087250a8c9bd668950749c8ac2",
+        "source": "deputy:74478",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 5280000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "304ee9b799650cfd1679078719e4e8d2aa2fbb5aa9ffaa77ffc93c0541aaea38",
+        "source": "deputy:98148",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 2358500,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "f026e66c4a79f17ab584f66ca5597732aebbed2adf3833c8b33c02f0721b1215",
+        "source": "deputy:98615",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 4180800,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "0e798436100269d9e6d0581f47c4a806c55e9dd0fc484ae5517ceeb16ea769e3",
+        "source": "deputy:107970",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 550000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "1946aeea927b5affd0244e7720ced6af4a215750c8f23edfee70470870da28f2",
+        "source": "deputy:122974",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 7270000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "04baf18f246fc2ddd2722931ab5162beffb3bf9385d7c0c18ba3a5279e7bfa9a",
+        "source": "deputy:133439",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 1065500,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "1b2e60dd532a4dba449a9da67150a4b7f6b4a7b5cc7230b588e13aa948fd3d7a",
+        "source": "deputy:133810",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 9120000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "f2bcb6b2e6f333370547871edb64658b69d82b1f9a034992f4dba30865b8ba3c",
+        "source": "deputy:141398",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 4320000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "39153ae184b6668f0e6d8af83665c49734f2047ab120e7526af8f0afe42bac6e",
+        "source": "deputy:141470",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 380000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "d601b735f581a114d5f9707ad3245e9930850494a2105a6da39fac3a7fa173a3",
+        "source": "deputy:141480",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 205700,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "8a2478068a7a8457e78809a6c78aef90047837bec2c16f18e73050277ca03d6e",
+        "source": "deputy:141531",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 8474900,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "78eccbf9c07a992e59922eabcef9978d78bb5606101a6d6eca0c0edc626faadc",
+        "source": "deputy:143942",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 680000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "c0a613628df14925a9a132c22f7a2806dcc84e591fdec10cdc8e5432a64c7129",
+        "source": "deputy:150418",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 6370000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "6895c697bb9d054adf5bff50e6c1d8862cc5678095208ef85462b97722a586f5",
+        "source": "deputy:157130",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 4261100,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "8eb8bb667fc5001d502ba2f67b11aaa987ff915f50db21ea4aa7a7d74c208ba5",
+        "source": "deputy:160535",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 5346100,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "6baba38a19b1415ca743a96c7645699bb91d9bbed0bee3de1b9d21d2c25e48e8",
+        "source": "deputy:160552",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 5207700,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "10f13ce691c0480c8b0ca552862105fd09e9105a2b63afc600d0e41e67d0f450",
+        "source": "deputy:160665",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 1521400,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "2ed7dafa6e118c0c7a49558c855a566bc8daeccce62b454e65fcf5c0c1d7cbf5",
+        "source": "deputy:160673",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 7291300,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "d0b2de552a294d26c937d66bc81a41c1c255a85b4b817bab22ee2a72ae045015",
+        "source": "deputy:161440",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 450000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "3dddacd0f99535ad2193e3f045589737b7ae303275197319caa9b3c61032e2cb",
+        "source": "deputy:162332",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 11760000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "3c964bdec4829a7be1b51c939f39c476b3c26381201a98ae36c89b3f5d3c6253",
+        "source": "deputy:165470",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 16240000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "86f73f0768507e912e733f9d20a2d849a581a5a3a90ae620bfcdd02ef83c7eae",
+        "source": "deputy:178829",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 14860000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "3827bce22e476c426ac4efacd3e733557b3eccb9d784eb3490a5a8bf8da07581",
+        "source": "deputy:178854",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 48000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "47ad6a5af852afe8d0eca5ba0885b23ca691d7b98945bedc19ffacc346d27a7a",
+        "source": "deputy:178866",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 9991200,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "a8763da23ba641439575b0bd3b34447415b1e00167de4920c8ee118736c17f9a",
+        "source": "deputy:178881",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 18250000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "eba538e837402829bf5b02d59c740ec4687ef1a116af22da4204cf16ce257a57",
+        "source": "deputy:178943",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 524000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "9f4956ce7f6ec7c20770c7723ed8ae9c21e64cb2c74d61804f4f3e13c0c25757",
+        "source": "deputy:178954",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 1571300,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "aed83c0d86d49ea8e8ec15182d1f64d0451560590bd070d7d31f7e0de5b5ee59",
+        "source": "deputy:178966",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 75000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "d70f4876d2af4db5732d4080aabcd414b27974b2bb84329e609035ff567da439",
+        "source": "deputy:198783",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 1260000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "ec6ce69ac9a2cd8c988cf87a475824c64133ac9a86357240732f0bcae3c5edf9",
+        "source": "deputy:204362",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 228000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "630a487a6174118a487d32cde9de953ba8d21829c47226e0495002eb7eca304c",
+        "source": "deputy:204376",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 1880000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "336fd293b2e67d3c44683ba653653cf954bf4263c763c578866acefa19be3f8d",
+        "source": "deputy:204378",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 18014300,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "aeaa0e843685fd6471ae278ec3e5662663b600cac9bdd5ff24b953ab5a396ea4",
+        "source": "deputy:204379",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 464000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "c93cb507606add778fbceae06b9ae5d721729b48a82481bf3386c39b762fde80",
+        "source": "deputy:204388",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 3080000,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "8548aaa5923fff24a1699952da368e53c3cf322bf02d28b7f007c5f0b332a50e",
+        "source": "deputy:204422",
+        "target": "cnpj:07319323000191",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 22820667,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "1485d653787f90107aa7bddcd2060bbb1512ce285a32b2375088ca3a1e3d8754",
+        "source": "deputy:66828",
+        "target": "cnpj:46933438000123",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 13575367,
+        "label": "CEAP 2024,2025"
+      },
+      {
+        "id": "258e238c706a4e24c5670af622a92c89b89c259d584219024120fcae20ca9664",
+        "source": "deputy:178829",
+        "target": "cnpj:46933438000123",
+        "kind": "payment",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+        ],
+        "amount_cents": 12554,
+        "label": "CEAP 2024,2025"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "cnpj:07319323000191",
+        "label": "PANTANAL VEÍCULOS LTDA.",
+        "kind": "company"
+      },
+      {
+        "id": "root:07319323",
+        "label": "Raiz CNPJ 07319323",
+        "kind": "root"
+      },
+      {
+        "id": "qsa:fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9:0",
+        "label": "MARCIA DIAS YOSHIZAKI SILVA",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "qsa:fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9:1",
+        "label": "NILSON OLIVEIRA SILVA",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "cnpj:46933438000123",
+        "label": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+        "kind": "company"
+      },
+      {
+        "id": "root:46933438",
+        "label": "Raiz CNPJ 46933438",
+        "kind": "root"
+      },
+      {
+        "id": "qsa:562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac:0",
+        "label": "MARA LIGIA ZAMPIER MANTELLI",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "qsa:562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac:1",
+        "label": "WILSON CARLOS MANTELLI",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "deputy:None",
+        "label": "LIDERANÇA DO PT",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:66828",
+        "label": "Fausto Pinato",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:73604",
+        "label": "Rui Falcão",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:73801",
+        "label": "Renildo Calheiros",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:74043",
+        "label": "Wellington Roberto",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:74084",
+        "label": "Raimundo Santos",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:74095",
+        "label": "Pauderney Avelino",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:74478",
+        "label": "Luciano Bivar",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:98148",
+        "label": "Cobalchini",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:98615",
+        "label": "Ismael",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:107970",
+        "label": "Ana Paula Leão",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:122974",
+        "label": "Pedro Lucas Fernandes",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:133439",
+        "label": "André Figueiredo",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:133810",
+        "label": "Marcelo Moraes",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:141398",
+        "label": "Carlos Zarattini",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:141470",
+        "label": "José Guimarães",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:141480",
+        "label": "Lázaro Botelho",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:141531",
+        "label": "Rodrigo de Castro",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:143942",
+        "label": "Caio Vianna",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:150418",
+        "label": "Márcio Marinho",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:157130",
+        "label": "Túlio Gadêlha",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:160535",
+        "label": "Marcon",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:160552",
+        "label": "Danrlei de Deus Hinterholz",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:160665",
+        "label": "Augusto Coutinho",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:160673",
+        "label": "Giovani Cherini",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:161440",
+        "label": "Pezenti",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:162332",
+        "label": "Luiz Nishimori",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:165470",
+        "label": "Rodrigo Valadares",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178829",
+        "label": "Capitão Augusto",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178854",
+        "label": "Elmar Nascimento",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178866",
+        "label": "Luizianne Lins",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178881",
+        "label": "Aluisio Mendes",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178943",
+        "label": "Marcos Soares",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178954",
+        "label": "Lucio Mosquini",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:178966",
+        "label": "Geovania de Sá",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:198783",
+        "label": "Emanuel Pinheiro Neto",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204362",
+        "label": "Ricardo Guidi",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204376",
+        "label": "Coronel Armando",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204378",
+        "label": "Coronel Chrisóstomo",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204379",
+        "label": "Acácio Favacho",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204388",
+        "label": "Bibo Nunes",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:204422",
+        "label": "Ossesio Silva",
+        "kind": "deputy"
+      }
+    ],
+    "findings": [
+      "PANTANAL VEÍCULOS LTDA.: R$ 6609423.48 na CEAP do recorte; 101 parlamentares identificados.",
+      "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA: R$ 135879.21 na CEAP do recorte; 2 parlamentares identificados."
+    ],
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade.",
+      "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+    ],
+    "status": "review",
+    "revision": 1,
+    "evidence_ids": [
+      "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+      "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+      "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+    ],
+    "truncated": true
+  },
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9",
+      "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+      "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+      "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+      "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "O candidato apresenta corretamente os CNPJs, valores pagos, evolução anual, categorias e valores recebidos de outros deputados, conforme os dados estruturados e evidências fornecidas.",
+      "As limitações sobre cadastro, sanções e cobertura das fontes são explicitadas e não são usadas para afirmar regularidade ou irregularidade.",
+      "As perguntas documentais são abertas e não pressupõem irregularidade, estando alinhadas ao escopo do pedido.",
+      "A distinção entre participação na CEAP e faturamento total da empresa é explicitada, evitando inferências indevidas."
+    ],
+    "packet_hash": "6d9fb295b8ecc040f5c4c9db7680cb052f0d5b902ad2e925ba780b311db82272",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "consensus": {
+    "summary": {
+      "profiles": [
+        {
+          "cnpj": "07319323000191",
+          "name": "PANTANAL VEÍCULOS LTDA.",
+          "total_cents": 660942348,
+          "annual": {
+            "2024": 338210871,
+            "2025": 322731477
+          },
+          "categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 660942348
+          },
+          "selected_annual": {
+            "2024": 15120000,
+            "2025": 14980000
+          },
+          "selected_categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 30100000
+          },
+          "deputy_totals": {
+            "None": 15715000,
+            "66828": 30100000,
+            "73604": 10738600,
+            "73801": 470000,
+            "74043": 9560000,
+            "74084": 11270000,
+            "74095": 4751300,
+            "74478": 5280000,
+            "98148": 2358500,
+            "98615": 4180800,
+            "107970": 550000,
+            "122974": 7270000,
+            "133439": 1065500,
+            "133810": 9120000,
+            "141398": 4320000,
+            "141470": 380000,
+            "141480": 205700,
+            "141531": 8474900,
+            "143942": 680000,
+            "150418": 6370000,
+            "157130": 4261100,
+            "160535": 5346100,
+            "160552": 5207700,
+            "160665": 1521400,
+            "160673": 7291300,
+            "161440": 450000,
+            "162332": 11760000,
+            "165470": 16240000,
+            "178829": 14860000,
+            "178854": 48000,
+            "178866": 9991200,
+            "178881": 18250000,
+            "178943": 524000,
+            "178954": 1571300,
+            "178966": 75000,
+            "198783": 1260000,
+            "204362": 228000,
+            "204376": 1880000,
+            "204378": 18014300,
+            "204379": 464000,
+            "204388": 3080000,
+            "204422": 22820667,
+            "204427": 2800000,
+            "204433": 22700,
+            "204460": 4950000,
+            "204462": 3570000,
+            "204464": 85000,
+            "204479": 800000,
+            "204507": 7231100,
+            "204511": 308000,
+            "204515": 1736000,
+            "204517": 185000,
+            "204518": 870000,
+            "204525": 7965900,
+            "204571": 30357600,
+            "204574": 317000,
+            "205550": 28930000,
+            "209189": 431700,
+            "213274": 9649500,
+            "214694": 9891500,
+            "220527": 2660000,
+            "220530": 1061500,
+            "220537": 105000,
+            "220547": 2450000,
+            "220549": 5400000,
+            "220559": 7808000,
+            "220563": 7100000,
+            "220569": 27130000,
+            "220574": 3915000,
+            "220575": 11521300,
+            "220578": 315000,
+            "220579": 19510000,
+            "220580": 1520000,
+            "220583": 896900,
+            "220593": 10410000,
+            "220601": 10040000,
+            "220606": 12052400,
+            "220608": 8650000,
+            "220616": 960000,
+            "220625": 18512700,
+            "220629": 7435000,
+            "220633": 291300,
+            "220639": 3126667,
+            "220644": 8261158,
+            "220649": 2730000,
+            "220652": 13620000,
+            "220654": 810000,
+            "220660": 1775800,
+            "220662": 1339300,
+            "220665": 1402000,
+            "220668": 283500,
+            "220682": 16950300,
+            "220695": 22975828,
+            "220700": 8432600,
+            "224333": 8061728,
+            "226837": 11280000,
+            "227275": 2550000,
+            "227660": 645000,
+            "229259": 1170000,
+            "230767": 6979000,
+            "234310": 700000
+          },
+          "selected_deputy_cents": 30100000,
+          "deputy_denominator_cents": 94550855,
+          "ceap_denominator_cents": 45178454748,
+          "evidence_ids": [
+            "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+            "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de locação ou fretamento de veículos automotores nos anos de 2024 e 2025?",
+            "Quem foram os responsáveis pela seleção e contratação da PANTANAL VEÍCULOS LTDA. para os serviços prestados?",
+            "Qual foi o objeto contratado com a PANTANAL VEÍCULOS LTDA. e como ele se relaciona com os pagamentos realizados?",
+            "Pode detalhar a evolução dos pagamentos feitos à PANTANAL VEÍCULOS LTDA. nos anos de 2024 e 2025, incluindo as categorias e valores?"
+          ],
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:29:38.070963+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:29:40.035835+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:29:39.791415+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:29:39.803433+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ]
+        },
+        {
+          "cnpj": "46933438000123",
+          "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+          "total_cents": 13587921,
+          "annual": {
+            "2024": 7355608,
+            "2025": 6232313
+          },
+          "categories": {
+            "COMBUSTÍVEIS E LUBRIFICANTES.": 13587921
+          },
+          "selected_annual": {
+            "2024": 7355608,
+            "2025": 6219759
+          },
+          "selected_categories": {
+            "COMBUSTÍVEIS E LUBRIFICANTES.": 13575367
+          },
+          "deputy_totals": {
+            "66828": 13575367,
+            "178829": 12554
+          },
+          "selected_deputy_cents": 13575367,
+          "deputy_denominator_cents": 94550855,
+          "ceap_denominator_cents": 45178454748,
+          "evidence_ids": [
+            "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+            "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de combustíveis e lubrificantes nos anos de 2024 e 2025?",
+            "Quem foram os responsáveis pela seleção e contratação do AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA para os serviços prestados?",
+            "Qual foi o objeto contratado com o AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA e como ele se relaciona com os pagamentos realizados?",
+            "Pode detalhar a evolução dos pagamentos feitos ao AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA nos anos de 2024 e 2025, incluindo as categorias e valores?"
+          ],
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:29:41.355596+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:29:42.617192+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:29:42.360990+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:29:42.377862+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ]
+        }
+      ],
+      "evidence_ids": [
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+      ]
+    },
+    "round": 1,
+    "votes": [
+      {
+        "agent": "analyst",
+        "score": 3.0,
+        "rationale": "A PANTANAL VEÍCULOS LTDA. apresenta um total de pagamentos significativos, especialmente em locação de veículos, com um total de 660.942.348 cents. A análise dos pagamentos e a evolução dos mesmos nos anos de 2024 e 2025 são cruciais para entender a relação com os serviços prestados. A AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA, embora com um total menor de 13.587.921 cents, também requer atenção, especialmente considerando a natureza dos serviços de combustíveis e lubrificantes. A concentração de pagamentos e a necessidade de verificar a regularidade e a execução dos serviços são fatores que justificam uma prioridade alta de aprofundamento.",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ]
+      },
+      {
+        "agent": "researcher",
+        "score": 3.0,
+        "rationale": "A análise das lacunas documentais e dados cadastrais por confirmar revela a necessidade de um aprofundamento significativo, especialmente em relação aos contratos e pagamentos realizados com as empresas mencionadas. As perguntas levantadas indicam a busca por informações específicas que são cruciais para validar a execução dos serviços e a regularidade das despesas. A ausência de registros em várias fontes, como autos de infração e dívidas ativas, sugere que há um risco potencial que deve ser investigado mais a fundo. Portanto, a prioridade de aprofundamento é alta, mas não máxima, pois algumas informações já foram coletadas.",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ]
+      },
+      {
+        "agent": "editor",
+        "score": 3.0,
+        "rationale": "A PANTANAL VEÍCULOS LTDA. apresenta um volume significativo de pagamentos relacionados à locação de veículos, o que pode indicar um interesse público relevante, especialmente em relação à transparência e à correta execução dos serviços contratados. As perguntas levantadas sobre a documentação e a evolução dos pagamentos sugerem a necessidade de um aprofundamento para garantir que os recursos públicos estão sendo utilizados de forma adequada. Além disso, a ausência de registros de infrações e a participação em processos de contratação pública reforçam a importância de investigar a relação entre a empresa e os órgãos públicos.",
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "round": 1,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A PANTANAL VEÍCULOS LTDA. apresenta um total de pagamentos significativos, especialmente em locação de veículos, com um total de 660.942.348 cents. A análise dos pagamentos e a evolução dos mesmos nos anos de 2024 e 2025 são cruciais para entender a relação com os serviços prestados. A AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA, embora com um total menor de 13.587.921 cents, também requer atenção, especialmente considerando a natureza dos serviços de combustíveis e lubrificantes. A concentração de pagamentos e a necessidade de verificar a regularidade e a execução dos serviços são fatores que justificam uma prioridade alta de aprofundamento.",
+            "evidence_ids": [
+              "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 3.0,
+            "rationale": "A análise das lacunas documentais e dados cadastrais por confirmar revela a necessidade de um aprofundamento significativo, especialmente em relação aos contratos e pagamentos realizados com as empresas mencionadas. As perguntas levantadas indicam a busca por informações específicas que são cruciais para validar a execução dos serviços e a regularidade das despesas. A ausência de registros em várias fontes, como autos de infração e dívidas ativas, sugere que há um risco potencial que deve ser investigado mais a fundo. Portanto, a prioridade de aprofundamento é alta, mas não máxima, pois algumas informações já foram coletadas.",
+            "evidence_ids": [
+              "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+              "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "A PANTANAL VEÍCULOS LTDA. apresenta um volume significativo de pagamentos relacionados à locação de veículos, o que pode indicar um interesse público relevante, especialmente em relação à transparência e à correta execução dos serviços contratados. As perguntas levantadas sobre a documentação e a evolução dos pagamentos sugerem a necessidade de um aprofundamento para garantir que os recursos públicos estão sendo utilizados de forma adequada. Além disso, a ausência de registros de infrações e a participação em processos de contratação pública reforçam a importância de investigar a relação entre a empresa e os órgãos públicos.",
+            "evidence_ids": [
+              "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+              "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 3.0,
+        "dispersion": 0.0
+      }
+    ],
+    "weights": {
+      "analyst": 0.4,
+      "researcher": 0.35,
+      "editor": 0.25
+    },
+    "mean": 3.0,
+    "dispersion": 0.0,
+    "status": "consensus",
+    "weight_provenance": {
+      "basis": "design_prior",
+      "calibrated": false
+    }
+  },
+  "board": {
+    "facts": [
+      {
+        "id": "dc5a5876662285f08601338d6c587320671a3485c512e3f34952a590b8ccea2b",
+        "kind": "payment_summary",
+        "payload": {
+          "companies": [
+            "07319323000191",
+            "46933438000123"
+          ]
+        },
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "agent": "analyst",
+        "confidence": 1.0
+      },
+      {
+        "id": "3ddad1f573b3325b567044fa4ef0791d5aa56d90d82692bb96d3b4ef0a04112f",
+        "kind": "registration_context",
+        "payload": {
+          "ambiguities": {}
+        },
+        "evidence_ids": [
+          "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+          "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+          "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+        ],
+        "agent": "researcher",
+        "confidence": 1.0
+      }
+    ],
+    "gaps": [],
+    "attempted": [
+      "payments",
+      "registry"
+    ],
+    "next": "__end__",
+    "round": 2,
+    "status": "resolved"
+  },
+  "correction_rounds": 0,
+  "revision": 1,
+  "human_decision": null,
+  "events": [
+    {
+      "sender": "supervisor",
+      "recipient": "analyst",
+      "task_id": "analyst:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A tarefa envolve a coleta e análise de dados financeiros e de fornecedores, que é uma função adequada para um analista. O analista pode investigar os pagamentos, categorias e valores recebidos, além de realizar a pesquisa de cadastro e sanções dos fornecedores. Essa etapa é crucial para garantir que a informação seja precisa e bem documentada antes de passar para a próxima fase.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:03.674230+00:00"
+    },
+    {
+      "sender": "analyst",
+      "recipient": "supervisor",
+      "task_id": "analyst:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "analysis"
+        ]
+      },
+      "evidence_ids": [
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+      ],
+      "timestamp": "2026-12-17T22:34:11.303457+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "researcher",
+      "task_id": "researcher:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de 'researcher', pois a tarefa envolve a coleta e análise de dados específicos sobre fornecedores, pagamentos e informações adicionais relacionadas a Fausto Pinato. O papel do researcher é fundamental para realizar essa apuração detalhada, garantindo que todas as informações sejam verificadas e apresentadas de forma clara e precisa.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:12.649486+00:00"
+    },
+    {
+      "sender": "researcher",
+      "recipient": "supervisor",
+      "task_id": "researcher:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "research"
+        ]
+      },
+      "evidence_ids": [
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+      ],
+      "timestamp": "2026-12-17T22:34:18.335445+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "editor",
+      "task_id": "editor:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A tarefa envolve a coleta e análise de dados financeiros e contratuais, que são mais adequadamente tratados por um editor, que pode organizar e apresentar as informações de forma clara e concisa. O editor também pode garantir que as fontes sejam devidamente citadas e que as limitações e perguntas documentais sejam apresentadas de maneira apropriada.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:19.847285+00:00"
+    },
+    {
+      "sender": "editor",
+      "recipient": "supervisor",
+      "task_id": "editor:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "dossier"
+        ]
+      },
+      "evidence_ids": [
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+      ],
+      "timestamp": "2026-12-17T22:34:23.435474+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "auditor",
+      "task_id": "auditor:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A auditoria é a próxima etapa elegível para a apuração solicitada, pois envolve a verificação detalhada dos dados financeiros e contratuais dos fornecedores de Fausto Pinato. O auditor será responsável por coletar e analisar informações sobre os dois maiores fornecedores, incluindo CNPJs, pagamentos, evolução por ano, categorias e valores recebidos de outros deputados. Além disso, o auditor deve investigar o cadastro e possíveis sanções dos fornecedores, apresentando fontes e limitações da pesquisa, assim como formular perguntas documentais relevantes. Essa abordagem garante uma análise rigorosa e imparcial, respeitando a necessidade de não presumir irregularidades.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:25.696698+00:00"
+    },
+    {
+      "sender": "auditor",
+      "recipient": "supervisor",
+      "task_id": "auditor:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "verdict",
+          "semantic_verdict"
+        ],
+        "audited_hash": "b63f85a54525f17bad7760a212a375f89f80c362b7376c15195b3e348f639243"
+      },
+      "evidence_ids": [
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9"
+      ],
+      "timestamp": "2026-12-17T22:34:30.363804+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "consensus",
+      "task_id": "consensus:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é 'consensus', pois a apuração dos dois maiores fornecedores de Fausto Pinato requer a validação e discussão dos dados coletados entre os membros da equipe. Essa etapa é crucial para garantir que todas as informações sejam analisadas de forma colaborativa, permitindo uma visão mais abrangente e precisa sobre os fornecedores, pagamentos e possíveis sanções.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:32.009054+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "human",
+      "task_id": "human:1",
+      "scope_hash": "be7fa8c1aa175791421753ad231ff9de870a8d49393f9e2c83d2f1e3ecfa8220",
+      "status": "pending",
+      "payload": {
+        "reason": "A apuração dos fornecedores de Fausto Pinato requer uma análise detalhada que envolve a coleta de dados financeiros e de cadastro, além da verificação de sanções. Essa tarefa é complexa e demanda um nível de interpretação e análise que é mais adequado para um humano, que pode lidar com nuances e contextos que um sistema automatizado pode não captar. Portanto, a próxima etapa elegível é delegar a tarefa a um humano.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 66828,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:34:43.617332+00:00"
+    }
+  ],
+  "status": "awaiting_review",
+  "error": ""
+}

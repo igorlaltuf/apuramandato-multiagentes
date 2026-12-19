@@ -1,0 +1,104 @@
+{
+  "thread": "real-pilot-20261217-180247",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os três primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade. Consulte também autos de infração do Ibama e do ICMBio e dívida ativa da União na PGFN para os fornecedores enriquecidos. Mostre fontes, datas, situações e cobertura, sem tratar registros como condenação definitiva ou irregularidade na despesa parlamentar.",
+  "trace_id": "01a2852b-c47c-739b-b84c-efdbc45eb87f",
+  "status": "awaiting_review",
+  "verdict": {
+    "outcome": "CORRECT",
+    "issues": [
+      "Fornecedor fora do limite de enriquecimento não foi consultado em sanções, cadastro e documentos."
+    ],
+    "evidence_ids": [
+      "04147104bda6561e8cdc3047a5be3da1c73748bf21f8ce4c2e7e8d8c15e1e146",
+      "b2594ffbc06cd555650e7672e9363938db267c8658ba7e75aaf2117a7d43facf",
+      "fd2984f6cb5af224c58e0ae2e97077415c6b6dbc9c1bcce7f994a71fb9bc7c79",
+      "3b15fec396ef03472ccdc9fb88cf774668f1b9e5fc32a637d02e2121a7838459"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "CORRECT",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [
+      "Fornecedor fora do limite de enriquecimento não foi consultado em sanções, cadastro e documentos."
+    ],
+    "evidence_ids": [
+      "04147104bda6561e8cdc3047a5be3da1c73748bf21f8ce4c2e7e8d8c15e1e146",
+      "3b15fec396ef03472ccdc9fb88cf774668f1b9e5fc32a637d02e2121a7838459",
+      "b2594ffbc06cd555650e7672e9363938db267c8658ba7e75aaf2117a7d43facf",
+      "fd2984f6cb5af224c58e0ae2e97077415c6b6dbc9c1bcce7f994a71fb9bc7c79"
+    ],
+    "packet_hash": "41c74dbfe58fbde5d1ee6244ea5ad255285203878c72f29aa275d9130d652fe6",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "dc7d93d55615cf981778204838209f90aef062a4818c3e777db91fe308192e83"
+  },
+  "error": "",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 1,
+    "trajectory": 1,
+    "issues": [],
+    "trajectory_issues": []
+  },
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    }
+  },
+  "dossier_hash": "5b9151f7cb4c2a76cb8ce2572d50bde4959506648b2ccc9e06a2ba5925a24e23",
+  "profiles": 5,
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2852b-c47c-739b-b84c-efdbc45eb87f?poll=true",
+  "elapsed_seconds": 106.45332304696785,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "__interrupt__"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

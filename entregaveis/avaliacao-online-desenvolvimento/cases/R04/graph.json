@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "cnpj:32731094000165",
+      "label": "ASHLLEY KAROLYNE SANTANA DE MELO",
+      "kind": "company"
+    },
+    {
+      "id": "root:32731094",
+      "label": "Raiz CNPJ 32731094",
+      "kind": "root"
+    },
+    {
+      "id": "federal_debt:d3b72565fbdd223a585ae2bdf87efd01ae64ad2dffe52402f4b45f63feaa5782",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 4062600955453",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:47bd466dbac517728b285306aa478eeae268d77191e4639573d7ce638f8b882f",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 4022600665006",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:f8407ad1e126ff58c1c2c6baf45da24193b45fa9d6c8c8c3053590df66addb4c",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 4062600955534",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:6a4e42f2c03abdfeeb76d0dcb78215991bc7586305007ca7f2f4f7d6d5c4e8ef",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 4042207696389",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:9c054a4b780dd6741a61a06222f2c002d1136aa93c4e4abc13e06807ebb60ce9",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 4042401953782",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "deputy:204534",
+      "label": "Tabata Amaral",
+      "kind": "deputy"
+    }
+  ],
+  "edges": [
+    {
+      "id": "688d6870ec156421fc1847455c8c04a8882977fd5a99603a2e34d744be5c2bda",
+      "source": "cnpj:32731094000165",
+      "target": "root:32731094",
+      "kind": "establishment",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "64bdc47aba59b12cf050c31c5a63b898249b77e56aba8e2558e9b5a7045d6b13",
+      "source": "cnpj:32731094000165",
+      "target": "federal_debt:d3b72565fbdd223a585ae2bdf87efd01ae64ad2dffe52402f4b45f63feaa5782",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "3db85a1a10db0764f0e9b07361577a0e00d1cd027fdb68d31e2c2fd8f929a2bd",
+      "source": "cnpj:32731094000165",
+      "target": "federal_debt:47bd466dbac517728b285306aa478eeae268d77191e4639573d7ce638f8b882f",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "af4246a83c6523dda8644d2f10c17caaa58b23cf3c06da042e9eda7358530426",
+      "source": "cnpj:32731094000165",
+      "target": "federal_debt:f8407ad1e126ff58c1c2c6baf45da24193b45fa9d6c8c8c3053590df66addb4c",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "d77eb32e6c55551937fd617c85baf51f82f8de2f293f1cdd6ce47afcb348d83b",
+      "source": "cnpj:32731094000165",
+      "target": "federal_debt:6a4e42f2c03abdfeeb76d0dcb78215991bc7586305007ca7f2f4f7d6d5c4e8ef",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "907bfc4cc80cb331d2507b11baee10fc06749613e9f15f21dc0b24eac33f9bfd",
+      "source": "cnpj:32731094000165",
+      "target": "federal_debt:9c054a4b780dd6741a61a06222f2c002d1136aa93c4e4abc13e06807ebb60ce9",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "2ce779ab1628352fe51534d64aa491be73df481657eb8c27268dc23da169f3bc"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "4a5d4f63c5cabb167236e0c4728f19e48100ef9bd60751a033dcfdc3877038fd",
+      "source": "deputy:204534",
+      "target": "cnpj:32731094000165",
+      "kind": "payment",
+      "evidence_ids": [
+        "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+      ],
+      "amount_cents": 6140000,
+      "label": "CEAP 2024,2025"
+    }
+  ]
+}

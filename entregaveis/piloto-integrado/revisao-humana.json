@@ -1,0 +1,35 @@
+{
+  "thread": "real-pilot-20261217-165215",
+  "decision": {
+    "action": "approve",
+    "reviewer": "Usuário desta conversa",
+    "dossier_hash": "a7482001a35eaca51eea4227f6df3d4e93295749853a716e0b2f50e0daf2e8b0",
+    "comment": "o dossie está ok",
+    "edited_findings": null,
+    "edited_questions": null,
+    "timestamp": "2026-12-17T17:31:23.602693+00:00"
+  },
+  "source": "Mensagem explícita do usuário nesta conversa",
+  "human_decision_recorded": true,
+  "workflow_approval_applied": false,
+  "status": "human_approved_workflow_blocked",
+  "block_reason": "Auditoria bloqueante: corrija o dossiê antes de aprovar",
+  "automated_verdict": {
+    "outcome": "CORRECT",
+    "issues": [
+      "Cadastro atual não comprova quadro societário no período da despesa para algumas empresas.",
+      "Participação refere-se à CEAP, não ao faturamento da empresa."
+    ],
+    "evidence_ids": [
+      "3b15fec396ef03472ccdc9fb88cf774668f1b9e5fc32a637d02e2121a7838459",
+      "babcac5aba1dd6fae5245fa2ebefe81d3cfd33e93e1341d09dc6e38d08b0ced0",
+      "561561dbbecbcf8fbc1afb95a59b48d4944c1055dbd17929c7f991bc2b75622e",
+      "b09e1768852b11ecb0b650cfd5977c3aa9b66635797ed3eb839a1a5c619a2d8e"
+    ]
+  },
+  "checkpoint_next": [
+    "human"
+  ],
+  "consensus_executed": false,
+  "verification": "Hash do checkpoint igual ao dossiê exportado; retomada recusada pelo runtime sem alterar o parecer ou concluir o fluxo."
+}

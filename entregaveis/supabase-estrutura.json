@@ -1,0 +1,11 @@
+{
+  "http_status": 201,
+  "checks": [
+    {
+      "documents": 28,
+      "row_level_security": true,
+      "rpc_service_only": true,
+      "embedding_type": "vector(1536)"
+    }
+  ]
+}

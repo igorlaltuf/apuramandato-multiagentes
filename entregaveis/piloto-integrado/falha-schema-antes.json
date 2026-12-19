@@ -1,0 +1,70 @@
+{
+  "thread": "real-pilot-20261217-164726",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os três primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade.",
+  "trace_id": "01a284e6-c6ed-73bb-a2f3-b923bac365a8",
+  "status": "failed",
+  "verdict": null,
+  "semantic_verdict": null,
+  "error": "Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 0,
+    "trajectory": 0,
+    "issues": [
+      "Evento fora do contrato Envelope",
+      "Evento fora do contrato Envelope",
+      "Delegação especializada sem retorno final"
+    ],
+    "trajectory_issues": [
+      "Especialista obrigatório ausente",
+      "Consenso não executado"
+    ]
+  },
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    }
+  },
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a284e6-c6ed-73bb-a2f3-b923bac365a8?poll=true",
+  "elapsed_seconds": 40.74180164298741,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "failed"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

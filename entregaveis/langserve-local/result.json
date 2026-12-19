@@ -1,0 +1,91 @@
+{
+  "environment": "local_single_operator",
+  "serving": "langserve",
+  "subscription_purchased": false,
+  "production_claim": false,
+  "thread_id": "serving-local-42dd0bd5b017",
+  "checked_at": "2026-12-19T02:08:36.662763+00:00",
+  "scope": {
+    "years": [
+      2024
+    ],
+    "deputy_id": 62881,
+    "limit": 2,
+    "enrich_limit": 2
+  },
+  "human_approval_generated": false,
+  "existing_execution_reused": true,
+  "health": {
+    "status": "ok",
+    "serving": "langserve",
+    "mode": "integrated",
+    "deployment_scope": "local_single_operator"
+  },
+  "unauthenticated_rejected": true,
+  "input_schema_available": true,
+  "status": "awaiting_review",
+  "nodes": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "consensus",
+    "supervisor"
+  ],
+  "dossier_hash": "f3896e835f6aaa377e5af8bab353d975a2bd1b8185766c89daf1716c8014e5a5",
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "ede94d1003847d6f93010fcb123785b9a3fdd88a26fd72c88d1e0dc53bb43b48",
+      "90fc04bcc0ecc5b6bd38b0d391753517d7970e00d9a2d4a074d9062b682707b6",
+      "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+      "90fc04bcc0ecc5b6bd38b0d391753517d7970e00d9a2d4a074d9062b682707b6",
+      "ede94d1003847d6f93010fcb123785b9a3fdd88a26fd72c88d1e0dc53bb43b48"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "As perguntas sobre documentos, responsáveis e objeto contratado são abertas e não pressupõem irregularidade.",
+      "As limitações sobre cadastro, sanções, autos ambientais e dívida ativa estão explicitadas e não são usadas para afirmar regularidade.",
+      "Os valores, categorias e parlamentares identificados nos pagamentos CEAP estão corretamente apresentados conforme a evidência.",
+      "A infração ambiental e as inscrições em dívida ativa da LOCALIZA FLEET SA são relatadas com ressalvas adequadas quanto ao seu significado e cobertura."
+    ],
+    "packet_hash": "33509fb3d2b493201b4722f47d6efee494c78cdf599b5a60218ad9e37b575f36",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "stale_decision_rejected": true,
+  "process_restart_preserved_checkpoint": true,
+  "original_approval_preserved": true,
+  "trace_urls": [
+    "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/bd79d49f-63a1-4db4-b641-9459a93dc438/r/01a28c09-d179-7772-a8eb-52442886c064?poll=true"
+  ],
+  "remote_trace_verified": true,
+  "trace_span_counts": {
+    "chain": 85,
+    "llm": 13,
+    "tool": 2
+  },
+  "elapsed_seconds": 11.609477742982563,
+  "trace_spans_observed_limit": 100,
+  "trace_counts_exhaustive": false
+}

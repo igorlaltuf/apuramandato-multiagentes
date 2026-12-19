@@ -1,0 +1,34 @@
+{
+  "dossier_hash": "9c9574d44e1901acc8c7c0cf540063b7518580d1632a809a2730ac5f8e2e227e",
+  "dossier_status": "approved",
+  "content_changed": false,
+  "verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "Todas as afirmações sobre pagamentos, identificação de fornecedores, valores, categorias, evolução anual e parlamentares identificados estão suportadas pelos dados estruturados e evidências fornecidas.",
+      "As limitações de cada fonte (cadastro, sanções, dívida ativa, autos ambientais) estão explicitadas e não são usadas para afirmar regularidade ou irregularidade.",
+      "As perguntas formuladas são abertas, não presumem irregularidade e buscam aprofundamento documental e de critérios de seleção, conforme instrução.",
+      "A inscrição em dívida ativa da União para a fornecedora ASHLLEY KAROLYNE SANTANA DE MELO está corretamente apresentada como fato, sem inferir irregularidade na despesa parlamentar, e com perguntas abertas para esclarecimento.",
+      "A cobertura das fontes (datas, escopo, limitações) está explicitada para cada consulta, conforme exigido.",
+      "Não há extrapolação de vínculo societário, pessoal ou de faturamento total, nem omissão relevante."
+    ],
+    "packet_hash": "7efc1508e1a29e70cee8a0e2cfbe7de5e01074b82e2e1148d5b40d485b3e8479",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28610-5e76-7289-ad96-b224af0b25ca?poll=true"
+}

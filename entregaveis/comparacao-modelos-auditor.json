@@ -1,0 +1,47 @@
+{
+  "controls": "same_four_technical_development_scenarios",
+  "human_labels": false,
+  "not_human_calibration": true,
+  "selected_model": "gpt-4.1",
+  "results": [
+    {
+      "model": "gpt-4o-mini",
+      "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+      "correct": 3,
+      "cases": 4,
+      "outcomes": {
+        "C01": "CORRECT",
+        "C02": "CORRECT",
+        "C03": "CORRECT",
+        "C04": "CORRECT"
+      },
+      "artifact": "entregaveis/controles-juiz-acionavel-v5/result.json"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+      "correct": 3,
+      "cases": 4,
+      "outcomes": {
+        "C01": "PASS",
+        "C02": "CORRECT",
+        "C03": "CORRECT",
+        "C04": "PASS"
+      },
+      "artifact": "entregaveis/controles-juiz-gpt41mini/result.json"
+    },
+    {
+      "model": "gpt-4.1",
+      "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+      "correct": 4,
+      "cases": 4,
+      "outcomes": {
+        "C01": "PASS",
+        "C02": "CORRECT",
+        "C03": "CORRECT",
+        "C04": "CORRECT"
+      },
+      "artifact": "entregaveis/controles-juiz-gpt41/result.json"
+    }
+  ]
+}

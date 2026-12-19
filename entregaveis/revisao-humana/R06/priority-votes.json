@@ -1,0 +1,118 @@
+{
+  "summary": {
+    "profiles": [],
+    "evidence_ids": [
+      "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+    ]
+  },
+  "round": 2,
+  "votes": [
+    {
+      "agent": "analyst",
+      "score": 2.0,
+      "rationale": "Embora a evidência disponível não forneça informações suficientes para um aprofundamento significativo, a ausência de perfis e a necessidade de confirmar dados cadastrais indicam um interesse moderado em investigar mais a fundo. Isso justifica uma prioridade de aprofundamento moderada, pois pode haver informações relevantes a serem descobertas.",
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ]
+    },
+    {
+      "agent": "researcher",
+      "score": 3.0,
+      "rationale": "A evidência disponível ainda sugere que há lacunas documentais e dados cadastrais que precisam ser confirmados. Embora a rodada anterior tenha apresentado uma avaliação de prioridade alta, a falta de perfis e a necessidade de validação das informações indicam que um aprofundamento é necessário, mas não ao nível máximo. Portanto, uma prioridade alta continua a ser justificada.",
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ]
+    },
+    {
+      "agent": "editor",
+      "score": 3.0,
+      "rationale": "Embora a evidência disponível não forneça informações suficientes para uma conclusão definitiva, a ausência de perfis e a necessidade de confirmar dados cadastrais indicam que há um interesse público moderado. Isso justifica uma prioridade alta para aprofundamento, pois pode haver implicações relevantes para a transparência e a integridade das informações.",
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "votes": [
+        {
+          "agent": "analyst",
+          "score": 1.0,
+          "rationale": "A evidência disponível não fornece informações suficientes para justificar um aprofundamento significativo. A checagem rotineira é recomendada para monitorar a situação, mas não há motivos claros para priorizar uma investigação mais profunda neste momento.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        },
+        {
+          "agent": "researcher",
+          "score": 3.0,
+          "rationale": "A ausência de perfis e a única evidência disponível indicam que há informações que precisam ser confirmadas para garantir a integridade dos dados cadastrais. Isso justifica uma prioridade alta para aprofundamento.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        },
+        {
+          "agent": "editor",
+          "score": 4.0,
+          "rationale": "A evidência apresentada sugere um tema de grande relevância pública, que pode impactar diretamente a sociedade. A necessidade de aprofundamento é justificada pela possibilidade de revelar informações importantes que podem afetar a opinião pública e a transparência em questões de interesse coletivo. Portanto, a prioridade máxima é adequada.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        }
+      ],
+      "weights": {
+        "analyst": 0.4,
+        "researcher": 0.35,
+        "editor": 0.25
+      },
+      "mean": 2.4499999999999997,
+      "dispersion": 3.0
+    },
+    {
+      "round": 2,
+      "votes": [
+        {
+          "agent": "analyst",
+          "score": 2.0,
+          "rationale": "Embora a evidência disponível não forneça informações suficientes para um aprofundamento significativo, a ausência de perfis e a necessidade de confirmar dados cadastrais indicam um interesse moderado em investigar mais a fundo. Isso justifica uma prioridade de aprofundamento moderada, pois pode haver informações relevantes a serem descobertas.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        },
+        {
+          "agent": "researcher",
+          "score": 3.0,
+          "rationale": "A evidência disponível ainda sugere que há lacunas documentais e dados cadastrais que precisam ser confirmados. Embora a rodada anterior tenha apresentado uma avaliação de prioridade alta, a falta de perfis e a necessidade de validação das informações indicam que um aprofundamento é necessário, mas não ao nível máximo. Portanto, uma prioridade alta continua a ser justificada.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        },
+        {
+          "agent": "editor",
+          "score": 3.0,
+          "rationale": "Embora a evidência disponível não forneça informações suficientes para uma conclusão definitiva, a ausência de perfis e a necessidade de confirmar dados cadastrais indicam que há um interesse público moderado. Isso justifica uma prioridade alta para aprofundamento, pois pode haver implicações relevantes para a transparência e a integridade das informações.",
+          "evidence_ids": [
+            "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+          ]
+        }
+      ],
+      "weights": {
+        "analyst": 0.4,
+        "researcher": 0.35,
+        "editor": 0.25
+      },
+      "mean": 2.5999999999999996,
+      "dispersion": 1.0
+    }
+  ],
+  "weights": {
+    "analyst": 0.4,
+    "researcher": 0.35,
+    "editor": 0.25
+  },
+  "mean": 2.5999999999999996,
+  "dispersion": 1.0,
+  "status": "consensus",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28629-ed41-75df-82b5-50451a59b615?poll=true"
+}

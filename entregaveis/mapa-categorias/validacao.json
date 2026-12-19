@@ -1,0 +1,13 @@
+{
+  "url": "http://localhost:8501/?thread=inc008-fixed-e1e458daa4e3",
+  "payment_edges": 5,
+  "labels": [
+    "deputy:204534->cnpj:33927528000160 R$ 125.317,90 (MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR)",
+    "deputy:204534->cnpj:29813266000135 R$ 103.000,00 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR)",
+    "deputy:204534->cnpj:10951191000120 R$ 94.333,55 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR)",
+    "deputy:204534->cnpj:32731094000165 R$ 61.400,00 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR)",
+    "deputy:204534->cnpj:56935958000129 R$ 53.205,00 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR)"
+  ],
+  "categories_follow_each_deputy_supplier_and_scope": true,
+  "dossier_content_changed": false
+}

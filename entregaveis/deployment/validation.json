@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-12-17T22:40:25.720346+00:00",
+  "status": "static_validation_passed_runtime_blocked",
+  "static_checks": [
+    {
+      "command": [
+        "data/runtime/deployment/linux-amd64/helm",
+        "lint",
+        "data/runtime/deployment/langgraph-cloud-0.4.1.tgz",
+        "-f",
+        "deployment/values.yaml"
+      ],
+      "exit_code": 0,
+      "message": ""
+    },
+    {
+      "command": [
+        "data/runtime/deployment/linux-amd64/helm",
+        "template",
+        "mapa",
+        "data/runtime/deployment/langgraph-cloud-0.4.1.tgz",
+        "-f",
+        "deployment/values.yaml",
+        "--post-renderer",
+        "/home/laltuf/repositorios/projeto-multi-agentes/.venv/bin/python",
+        "--post-renderer-args",
+        "/home/laltuf/repositorios/projeto-multi-agentes/deployment/post_render.py"
+      ],
+      "exit_code": 0,
+      "message": ""
+    }
+  ],
+  "resources": [
+    {
+      "kind": "ServiceAccount",
+      "name": "mapa-fornecedores-api-server"
+    },
+    {
+      "kind": "ServiceAccount",
+      "name": "mapa-fornecedores-queue"
+    },
+    {
+      "kind": "Service",
+      "name": "mapa-fornecedores-api-server"
+    },
+    {
+      "kind": "Deployment",
+      "name": "mapa-fornecedores-api-server"
+    }
+  ],
+  "docker_exit": 1,
+  "docker_error": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+  "cloud_preflight": [
+    {
+      "command": [
+        "deploy",
+        "list",
+        "--json"
+      ],
+      "exit_code": 1,
+      "message": " Error: LangSmith Agent Server hosting is not enabled for this organization. Enable it at https://smith.langchain.com/host/deployments (ensure this matches the organization for your API key)."
+    },
+    {
+      "command": [
+        "deploy",
+        "listeners",
+        "list",
+        "--json"
+      ],
+      "exit_code": 1,
+      "message": " Error: LangSmith Agent Server hosting is not enabled for this organization. Enable it at https://smith.langchain.com/host/deployments (ensure this matches the organization for your API key)."
+    }
+  ],
+  "placeholders_remaining": [
+    "image registry/tag",
+    "workspace ID",
+    "existing Secrets",
+    "PVC data restore"
+  ],
+  "production_deployed": false,
+  "production_incident_observed": false
+}

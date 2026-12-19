@@ -1,0 +1,15 @@
+{
+  "origin": "/home/laltuf/Infnet/projeto-agentes-langchain",
+  "artifact": "docs/baseline-langchain.zip",
+  "sha256": "d7cd41f7c3aa0dcc51c9ee22834ce7771b0f969b730c672c7b101fca8c2eab9e",
+  "files": 106,
+  "excluded": [
+    ".env",
+    "runtime databases",
+    "caches",
+    "notebook outputs"
+  ],
+  "status": "code_snapshot_reexecuted_online",
+  "execution_artifact": "entregaveis/comparacao-online-v0/result.json",
+  "source_code_changed": false
+}

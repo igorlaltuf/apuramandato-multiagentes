@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-12-17T16:45:33.607277+00:00",
+  "backend": "supabase_pgvector",
+  "mode": "integrated",
+  "expected_documents": 28,
+  "verified_documents": 28,
+  "contents_and_provenance_match": true,
+  "queries": [
+    {
+      "query": "Quais despesas podem ser ressarcidas pela cota parlamentar?",
+      "status": "validated",
+      "valid_references": true,
+      "documents": [
+        {
+          "id": "ecee049ac379babd94e1a1fc2eec885705f7b400ccd16d87c64e58dd37268e84",
+          "content": "m outra unidade da federação e próximo à residência do parlamentar. (Parágrafo acrescido pelo Ato da Mesa nº 270, de 19/1/2023, em vigor em 1º/2/2023)\n\n§ 4° A parlamentar poderá realizar as despesas estabelecidas no inciso I em benefício de seus descendentes na primeira infância - entre zero e seis anos completos, tendo como destino/origem o Distrito Federal e como destino/origem o respectivo estado de representação ou, desde que autorizado pela Terceira-Secretaria, aeródromo situado em outra unidade da federação e próximo à residência da parlamentar. (Parágrafo acrescido pelo Ato da Mesa nº 67, de 24/5/2023)\n\n§ 5º O disposto na alínea “b” inciso VIII enseja reembolso mensal e inacumulável de até 50% do valor permitido, nos termos do § 3º deste artigo. (Parágrafo acrescido pelo Ato da Mesa nº 246, de 2/3/2026)\n\nArt. 3º A utilização da Cota se dará das seguintes formas:\n\nI - por meio de serviços disponibilizados pela Câmara dos Deputados;\n\nII - mediante reembolso, inclusive em caso de despesas realizadas por meio eletrônico.\n\nArt. 4º A solicitação de reembolso será efetuada mediante requerimento padrão, assinado pelo parlamentar, que, nesse ato, declarará assumir inteira responsabilidade pela liquidação da despesa, atestando que:\n\nI - o material foi recebido ou o serviço, prestado;\n\nII - o objeto do gasto obedece aos limites estabelecidos na legislação;\n\nIII - a documentação apresentada é autêntica e legítima.\n\n§ 1º Os reembolsos relativos à Cota para o Exercício da Atividade Parlamentar são de caráter indenizatório.",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.769719643483346
+        },
+        {
+          "id": "7b5c3f6848b4b6601b2c541ad18c96ead98a7e8928177502e55190cbbd4ef55d",
+          "content": "m passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.\n\n§ 15. A cobertura de demais despesas eventuais decorrentes do parágrafo anterior, mediante utilização da Cota, desde que admitidas no art. 2º deste Ato, dependerá de aprovação do Presidente da Câmara dos Deputados.\n\n§ 16. (Revogado pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 17. (Revogado pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 18. Para fins de ressarcimento da despesa de que trata o inciso XIII do art. 2º deste Ato, deverá ser observado o seguinte: (Parágrafo acrescido pelo Ato da Mesa nº 45, de 16/7/2012, com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\nI - o parlamentar não poderá faltar às sessões e reuniões mencionadas no art. 226 do Regimento Interno durante o período de realização da atividade, o que se comprovará mediante certidão emitida pelo órgão legislativo competente; (Inciso acrescido pelo Ato da Mesa nº 48, de 3/9/2015)\n\nII - em caso de falta às sessões e reuniões, será efetuada a glosa proporcional ao período de ausência; (Inciso acrescido pelo Ato da Mesa nº 48, de 3/9/2015)\n\nIII - é vedado o reembolso de gastos com a participação em cursos de educação básica, graduação e pós-graduação; (Inciso acrescido pelo Ato da Mesa nº 48, de 3/9/2015)",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.759622516338106
+        },
+        {
+          "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+          "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.724161921138933
+        }
+      ]
+    },
+    {
+      "query": "Quais são as regras para despesas de combustíveis e lubrificantes?",
+      "status": "validated",
+      "valid_references": true,
+      "documents": [
+        {
+          "id": "20aa8aa643310e16a2844419b7e9bc4643571cbb80f9cf6ab1dd246fc4b20854",
+          "content": "ho, na modalidade coworking, incluindo os serviços indispensáveis ao funcionamento da unidade. (Alínea acrescida pelo Ato da Mesa nº 50, de 17/4/2019)\n\nk) serviços de limpeza e higienização prestado por empresa especializada, incluído o fornecimento dos insumos necessários à execução desses serviços. (Alínea acrescida pelo Ato da Mesa nº 196, de 27/5/2025)\n\nV - assinatura de publicações;\n\nVI - fornecimento de alimentação do parlamentar;\n\nVII - hospedagem, exceto do parlamentar no Distrito Federal;\n\nVIII - outras despesas com locomoção, contemplando:\n\na) locação ou fretamento de aeronaves;\n\nb) locação ou fretamento de veículos automotores, até o limite inacumulável de R$ 12.713,00 (doze mil, setecentos e treze reais) mensais; (Alínea com redação dada pelo Ato da Mesa nº 183, de 16/5/2017)\n\nc) locação ou fretamento de embarcações;\n\nd) serviços de táxi, pedágio e estacionamento, até o limite global inacumulável de R$ 2.700,00 (dois mil e setecentos reais) mensais; (Alínea com redação dada pelo Ato da Mesa nº 4, de 25/2/2015, publicado no DCD, Supl., em 26/2/2015, produzindo efeitos financeiros a partir de 1º/4/2015)\n\ne) passagens terrestres, marítimas ou fluviais. (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIX - combustíveis e lubrificantes, até o limite inacumulável de R$ 9.392,00 (nove mil trezentos e noventa e dois reais) mensais; (Inciso com redação dada pelo Ato da Mesa nº 270, de 19/1/2023, em vigor em 1º/2/2023)",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.521285385185843
+        },
+        {
+          "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+          "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.513187984100257
+        },
+        {
+          "id": "228839a0d4c0a39880d5d2016f1ba2e9ff68db6af82081794b83147259a06512",
+          "content": "o inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;\n\nc) prestação de serviços de táxi, devendo o documento conter a identificação do beneficiário do pagamento, a especificação da data e do trecho percorrido, bem como a indicação do número da permissão para a exploração do serviço. (Inciso acrescido pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 4º Será admitido o pagamento de despesas referentes a contas de água e esgoto, de telefone e de energia elétrica, bem como recibos de condomínio e IPTU, em nome do proprietário do imóvel mencionado na alinea \"a\" do inciso IV do art. 2º, desde que o endereço constante do documento coincida com o do imóvel cadastrado na forma do art. 9º.\n\n§ 5º Nas hipóteses previstas nos §§ 1º e 2º do art. 2º, admite-se o comprovante de despesa emitido em nome do beneficiário do serviço. (Parágrafo com redação dada pelo Ato da Mesa nº 5, de 25/2/2015)\n\n§ 6º Admite-se a comprovação da despesa por meio de cupom fiscal ou nota fiscal simplificada quitada, mesmo que o documento não contenha o campo próprio destinado ao nome do beneficiário do produto ou serviço.\n\n§ 7º O gabinete inserirá, em sistema informatizado próprio: (“Caput” do parágrafo com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.493095919785072
+        }
+      ]
+    },
+    {
+      "query": "Quais documentos fiscais comprovam as despesas da cota parlamentar?",
+      "status": "validated",
+      "valid_references": true,
+      "documents": [
+        {
+          "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+          "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.703576918111059
+        },
+        {
+          "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+          "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.69521019270596
+        },
+        {
+          "id": "8f72117df9f7b59af318922a52d11c277a67b0e7fe72ad0301f6d80fd8cf2903",
+          "content": "isos seguintes:\n\nI - quando se tratar da utilização de serviços de transporte aéreo: nome do passageiro, data de emissão do bilhete, percurso e valor.\n\nII - nos demais casos: tipo de gasto, nome e CNPJ do fornecedor, número da nota fiscal e valor reembolsado.\n\nParágrafo único. Em todas as hipóteses previstas no caput, serão publicadas no Portal da Câmara dos Deputados as imagens digitalizadas dos documentos comprobatórios da despesa indenizada, ressalvadas as hipóteses legais de sigilo. (Parágrafo único acrescido pelo Ato da Mesa nº 45, de 16/7/2012, e com nova redação dada pelo Ato da Mesa nº 143, de 28/5/2014)\n\nArt. 19. A Mesa Diretora da Câmara dos Deputados disporá sobre providências dos órgãos responsáveis, visando à contenção de despesas no orçamento desta Casa no corrente exercício.\n\nArt. 20. Revogam-se os Atos da Mesa nº 42, de 2000, nº 62, de 2001, e nº 72, de 2005, e suas alterações posteriores.\n\nArt. 21. Este Ato entra em vigor em 1º de julho de 2009.\n\nSala das Reuniões, em 21 de maio de 2009.\n\nDeputado MICHEL TEMER,\n\nPresidente da Câmara dos Deputados.\n\nCÂMARA DOS DEPUTADOS\n\nANEXO ÚNICO\n\n(Anexo com redação dada pelo Anexo ao Ato da Mesa nº 270, de 19/1/2023, em vigor em 1º/2/2023)\n\nCOTA PARA O EXERCÍCIO DA ATIVIDADE PARLAMENTAR - CEAP\n\nLIMITES MENSAIS POR DEPUTADO\n\nTabela de limites mensais por unidade da federação (Anexo único, redação do Ato da Mesa nº 270, de 19/1/2023, em vigor em 1º/2/2023):\n\nLimite mensal da cota para deputado de AC: R$ 50.426,26\n\nLimite mensal da cota para deputado de AL: R$ 46.737,90\n\nLimite mensal da cota para deputado de AM: R$ 49.363,92",
+          "metadata": {
+            "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+            "version": "snapshot-2026-11-07",
+            "approved": true,
+            "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+            "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+          },
+          "similarity": 0.690503969936267
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "limitation": "Verifica integração e proveniência; não mede relevância semântica nem vigência histórica."
+}

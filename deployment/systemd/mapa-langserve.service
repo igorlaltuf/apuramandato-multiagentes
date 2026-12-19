@@ -1,0 +1,21 @@
+[Unit]
+Description=ApuraMandato LangServe — serviço local de um operador
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@PROJECT_ROOT@
+EnvironmentFile=%h/.config/mapa-fornecedores/serve.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart="@PROJECT_ROOT@/.venv/bin/uvicorn" mapa_fornecedores.serving:create_app --factory --host 127.0.0.1 --port 8123 --workers 1 --timeout-graceful-shutdown 180
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=190
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=@PROJECT_ROOT@/data
+
+[Install]
+WantedBy=default.target

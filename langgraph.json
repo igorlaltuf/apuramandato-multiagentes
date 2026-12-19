@@ -1,0 +1,5 @@
+{
+  "python_version": "3.12",
+  "dependencies": ["."],
+  "graphs": {"mapa_fornecedores": "./src/mapa_fornecedores/graphs/platform.py:graph"}
+}

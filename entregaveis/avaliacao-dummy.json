@@ -1,0 +1,1771 @@
+{
+  "mode": "dummy",
+  "cases": 30,
+  "scores": {
+    "response": 1.0,
+    "step": 1.0,
+    "trajectory": 1.0
+  },
+  "records": [
+    {
+      "id": "M01",
+      "mode": "dummy",
+      "question": "Mapeie fornecedores no biênio",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "88777666000100": 20000,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 66030
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.07142368698259816,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M02",
+      "mode": "dummy",
+      "question": "Mapeie fornecedores em 2024",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030,
+          "88777666000100": 7500
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 31530
+      },
+      "actual": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06438784301280975,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M03",
+      "mode": "dummy",
+      "question": "Mapeie fornecedores em 2025",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 30000,
+          "88777666000100": 12500,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": 34500
+      },
+      "actual": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.12674355000490323,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M04",
+      "mode": "dummy",
+      "question": "Mapeie fornecedores de outro parlamentar",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 202,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "77666555000100": 6000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 26000
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "77666555000100": 6000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.062393256986979395,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M05",
+      "mode": "dummy",
+      "question": "Empresas pagas por vários deputados",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 53030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05861879698932171,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M06",
+      "mode": "dummy",
+      "question": "Concentração sem truncar denominador",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 1,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 66030
+      },
+      "actual": {
+        "99888777000100": 53030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06263038300676271,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M07",
+      "mode": "dummy",
+      "question": "Fornecedores em combustíveis",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": "COMBUSTÍVEIS",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "88777666000100": 20000
+        },
+        "ceap_total_cents": 20000,
+        "deputy_total_cents": 20000
+      },
+      "actual": {
+        "88777666000100": 20000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06316565698944032,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M08",
+      "mode": "dummy",
+      "question": "Parlamentar sem registros no recorte",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 999,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {},
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 0
+      },
+      "actual": {},
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.0587429300067015,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M09",
+      "mode": "dummy",
+      "question": "Outro parlamentar em 2024",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 202,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 8000
+      },
+      "actual": {
+        "99888777000100": 23030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05962973699206486,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M10",
+      "mode": "dummy",
+      "question": "Outro parlamentar em 2025",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 202,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 30000,
+          "77666555000100": 6000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": 18000
+      },
+      "actual": {
+        "99888777000100": 30000,
+        "77666555000100": 6000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06271685496903956,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M11",
+      "mode": "dummy",
+      "question": "Fornecedores compartilhados em 2024",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 23030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05927381705259904,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M12",
+      "mode": "dummy",
+      "question": "Fornecedores compartilhados em 2025",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 30000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 30000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05983911902876571,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M13",
+      "mode": "dummy",
+      "question": "Compartilhamento em divulgação",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": "DIVULGAÇÃO",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030
+        },
+        "ceap_total_cents": 57030,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 53030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05982047400902957,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M14",
+      "mode": "dummy",
+      "question": "Combustíveis sem fornecedor compartilhado",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": "COMBUSTÍVEIS",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {},
+        "ceap_total_cents": 20000,
+        "deputy_total_cents": null
+      },
+      "actual": {},
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05588294903282076,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M15",
+      "mode": "dummy",
+      "question": "Perfil de empresa explícita",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "99888777000100"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 53030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05934954999247566,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M16",
+      "mode": "dummy",
+      "question": "Empresa sem compartilhamento em 2024",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "88777666000100"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "88777666000100": 7500
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "88777666000100": 7500
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05982946103904396,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M17",
+      "mode": "dummy",
+      "question": "Perfil de filial",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "99888777000282"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.061006721982266754,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M18",
+      "mode": "dummy",
+      "question": "Empresa sem QSA",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "77666555000100"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "77666555000100": 6000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "77666555000100": 6000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06498859100975096,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M19",
+      "mode": "dummy",
+      "question": "CNPJ e deputado explícitos em 2024",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 202,
+        "cnpjs": [
+          "99888777000100"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 8000
+      },
+      "actual": {
+        "99888777000100": 23030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05954229302005842,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M20",
+      "mode": "dummy",
+      "question": "Outro recorte por CNPJ e deputado",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 101,
+        "cnpjs": [
+          "99888777000100"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 31530
+      },
+      "actual": {
+        "99888777000100": 23030
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.059475818008650094,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M21",
+      "mode": "dummy",
+      "question": "Ranking limitado a duas empresas",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "88777666000100": 20000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 66030
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "88777666000100": 20000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06345197500195354,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M22",
+      "mode": "dummy",
+      "question": "Ranking e estornos em ano isolado",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 3,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 30000,
+          "88777666000100": 12500,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 52500,
+        "deputy_total_cents": 34500
+      },
+      "actual": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.0627015660284087,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M23",
+      "mode": "dummy",
+      "question": "Ranking com denominador pessoa física",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030,
+          "88777666000100": 7500
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 31530
+      },
+      "actual": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06430304399691522,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M24",
+      "mode": "dummy",
+      "question": "Categoria somente pessoa física",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": "CONSULTORIA",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {},
+        "ceap_total_cents": 9000,
+        "deputy_total_cents": 9000
+      },
+      "actual": {},
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05935027200030163,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M25",
+      "mode": "dummy",
+      "question": "Telefonia sem compartilhamento",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [],
+        "category": "TELEFONIA",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {},
+        "ceap_total_cents": 6000,
+        "deputy_total_cents": null
+      },
+      "actual": {},
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.058644094970077276,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M26",
+      "mode": "dummy",
+      "question": "Eventos de valor igual preservados",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "77666555000100"
+        ],
+        "category": "TELEFONIA",
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "77666555000100": 6000
+        },
+        "ceap_total_cents": 6000,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "77666555000100": 6000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.05982135602971539,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M27",
+      "mode": "dummy",
+      "question": "Anos repetidos normalizados",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 23030,
+          "88777666000100": 7500
+        },
+        "ceap_total_cents": 39530,
+        "deputy_total_cents": 31530
+      },
+      "actual": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.0645534839713946,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M28",
+      "mode": "dummy",
+      "question": "Enriquecimento limitado a uma empresa",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 1,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "88777666000100": 20000,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 66030
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.059709486027713865,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M29",
+      "mode": "dummy",
+      "question": "Enriquecimento limitado a duas empresas",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 101,
+        "cnpjs": [],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "88777666000100": 20000,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": 66030
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.141832708963193,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    },
+    {
+      "id": "M30",
+      "mode": "dummy",
+      "question": "Matriz e filial sem fusão de estabelecimentos",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": null,
+        "cnpjs": [
+          "99888777000100",
+          "99888777000282"
+        ],
+        "category": null,
+        "limit": 5,
+        "enrich_limit": 3,
+        "version": 1
+      },
+      "reference": {
+        "companies": {
+          "99888777000100": 53030,
+          "99888777000282": 4000
+        },
+        "ceap_total_cents": 92030,
+        "deputy_total_cents": null
+      },
+      "actual": {
+        "99888777000100": 53030,
+        "99888777000282": 4000
+      },
+      "scores": {
+        "response": 1,
+        "step": 1,
+        "trajectory": 1
+      },
+      "latency_seconds": 0.06446717196376994,
+      "events": [
+        "router",
+        "supervisor",
+        "analyst",
+        "supervisor",
+        "researcher",
+        "supervisor",
+        "blackboard",
+        "supervisor",
+        "editor",
+        "supervisor",
+        "auditor",
+        "supervisor",
+        "consensus",
+        "supervisor",
+        "__interrupt__"
+      ],
+      "coordination_audit": {
+        "step": 1,
+        "trajectory": 1,
+        "issues": [],
+        "trajectory_issues": []
+      },
+      "trace_url": null,
+      "limitation": "Modelo e votos roteirizados; não mede qualidade de LLM online."
+    }
+  ],
+  "online_status": "pending_valid_credentials",
+  "human_decision_status": "not_exercised_by_this_script"
+}

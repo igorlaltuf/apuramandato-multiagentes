@@ -1,0 +1,94 @@
+{
+  "dataset": "mapa-fornecedores-real-c84f611295",
+  "experiment": "mapa-online-375d22ca",
+  "status": "executed",
+  "cases": 4,
+  "records": [
+    {
+      "id": "H04",
+      "run_id": "01a2862f-9f44-7fdb-abab-9f96e4db9dea",
+      "status": "awaiting_review",
+      "error": false,
+      "scores": {
+        "response_contract": 1,
+        "step_protocol": 1,
+        "trajectory_dependencies": 1,
+        "semantic_uncalibrated": 1
+      },
+      "semantic_outcome": "PASS",
+      "consensus_status": "consensus",
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/e57df6cc-d28f-4488-9c10-aa8b5988a993/r/01a2862f-9f44-7fdb-abab-9f96e4db9dea?poll=true"
+    },
+    {
+      "id": "H03",
+      "run_id": "01a28630-5ee1-75bf-b2a9-363e3a7a1103",
+      "status": "awaiting_review",
+      "error": false,
+      "scores": {
+        "response_contract": 1,
+        "step_protocol": 1,
+        "trajectory_dependencies": 1,
+        "semantic_uncalibrated": 1
+      },
+      "semantic_outcome": "PASS",
+      "consensus_status": "consensus",
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/e57df6cc-d28f-4488-9c10-aa8b5988a993/r/01a28630-5ee1-75bf-b2a9-363e3a7a1103?poll=true"
+    },
+    {
+      "id": "H02",
+      "run_id": "01a28631-0dfd-7609-9d4c-197c80ff11c4",
+      "status": "awaiting_review",
+      "error": false,
+      "scores": {
+        "response_contract": 1,
+        "step_protocol": 1,
+        "trajectory_dependencies": 1,
+        "semantic_uncalibrated": 1
+      },
+      "semantic_outcome": "PASS",
+      "consensus_status": "consensus",
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/e57df6cc-d28f-4488-9c10-aa8b5988a993/r/01a28631-0dfd-7609-9d4c-197c80ff11c4?poll=true"
+    },
+    {
+      "id": "H01",
+      "run_id": "01a28631-b4e1-731b-a9ff-ab3e96355464",
+      "status": "awaiting_review",
+      "error": false,
+      "scores": {
+        "response_contract": 1,
+        "step_protocol": 1,
+        "trajectory_dependencies": 1,
+        "semantic_uncalibrated": 1
+      },
+      "semantic_outcome": "PASS",
+      "consensus_status": "consensus",
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/e57df6cc-d28f-4488-9c10-aa8b5988a993/r/01a28631-b4e1-731b-a9ff-ab3e96355464?poll=true"
+    }
+  ],
+  "scores": {
+    "response_contract": {
+      "evaluated": 4,
+      "mean": 1.0
+    },
+    "semantic_uncalibrated": {
+      "evaluated": 4,
+      "mean": 1.0
+    },
+    "step_protocol": {
+      "evaluated": 4,
+      "mean": 1.0
+    },
+    "trajectory_dependencies": {
+      "evaluated": 4,
+      "mean": 1.0
+    }
+  },
+  "execution_errors": 0,
+  "audit_prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+  "auditor_model": "gpt-4.1",
+  "human_labels": false,
+  "split": [
+    "test"
+  ],
+  "limitation": "Juiz semântico calibrado e revisão humana são avaliações adicionais."
+}

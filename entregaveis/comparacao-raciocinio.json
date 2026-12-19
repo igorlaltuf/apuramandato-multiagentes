@@ -1,0 +1,407 @@
+{
+  "records": [
+    {
+      "case": "M01",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.01406202104408294,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "d4a9b5473eafbcc75a4f6c1929b71b6e1b5c200482392e034073b0337b2a9bfb",
+          "dbbad893c82336af1fb578f57667890f816e372db9500e655010fb0b9297eb3a",
+          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+          "d2c44f237f27acfe2c8b8dc3768da9504d87b2d16b1b40a2fe9d46ea8a319ede"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M01",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.016038375964853913,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "e3728d32b8888568ddf87cc0931f5c9c6f7dd9fd99322332b1a899d17eb93e14",
+          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+          "fe7299ba4cdd19d9be11291f245b7b9b6b8cf15e354e8a3c59f67f45d578ccf7",
+          "5b26a21e6bb4297e390d926f5f7eca7d718670202e1c093cee51e51bf2133e4f"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M02",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.009682570002041757,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183",
+          "43cf693e5d639ff6402db8be7a367d6de87823c2f806cb2142cad5ed24d8642a",
+          "df3aa045d81584b6c3948b9f285166cd9ace06cf24d74b16241701e6f8105184"
+        ]
+      },
+      "totals": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M02",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.015390487969852984,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183",
+          "60f4238e10575470bddf108d47c2e52db6c5be05d996c93f54e8b0f1c04cdb52",
+          "2353045af5b457f5ce2dfb039d00f934a43f6cca534a6fc3b7a1154853ce8af3"
+        ]
+      },
+      "totals": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M03",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.010479097021743655,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "51e46bc6b6b86484fe0636c7a2baf95f6218dd4aa9e578ff5690dd14d98c312e",
+          "f1fb23da76e1e08408b14621d096e10dd726ef7f1d32c5606f680e8bcd9bf52b",
+          "276e7b30d0e480f6f1964f917cc3b9dc35a57c910cc164176e150959ee4128ca",
+          "82cb9f3a8b3d7269d200174d938a5cdb2f56bc83cf32b52eeba9818de7e63a83"
+        ]
+      },
+      "totals": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M03",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.015460099966730922,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "14cb5f271a5a5fc138ae99050d323322844970a2dc5bb18653ad952e36eff315",
+          "51e46bc6b6b86484fe0636c7a2baf95f6218dd4aa9e578ff5690dd14d98c312e",
+          "e057388e699ca57864d136bc25b817af8ba5994ec81553ca384c10fd4f13e27e",
+          "bb77bf2a668dc20415efe4e32f26214a739484c18b9a25f99c2d8a4dafb92a16"
+        ]
+      },
+      "totals": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M04",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.009332812973298132,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "ddb5343ce09212fe611e9ddaa229f57345dcda333e9ff548e7c8e6d08344b29f",
+          "9da671ce1744222485b222e3377c40f8947a3f9089f5c1067dc4471462b7ae94",
+          "53f27ac84b3a72eb8c27e5da9f9caf4879f506b5d7d1967459967b67a4306937"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030,
+        "77666555000100": 6000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M04",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.014197727025020868,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "2e6791ed62d2b654182f5f4c551718194ce170e26e9d3cf3ae08b0f77f911c25",
+          "9da671ce1744222485b222e3377c40f8947a3f9089f5c1067dc4471462b7ae94",
+          "dfd81ebbdb850831692374d8a86a2d37ed990db6119db0e1d60373d96e55a075"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030,
+        "77666555000100": 6000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M05",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.009203177993185818,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "c8be1d1cbe5ab1a922c537425738e2b4bc51e6d890e88467a97d21be662a92ca",
+          "6e57c331ea07ce6639c45464c52ebd12fb7010160ad57eaacd3b47dc70d2cd23"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M05",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.012743161991238594,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "b560322da1f9f6ebccac83715a4120e363b6b5b8b9c282d117dcb2a5fe0cb7d4",
+          "c8be1d1cbe5ab1a922c537425738e2b4bc51e6d890e88467a97d21be662a92ca"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M06",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.007987193996086717,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "802aa31fd5a9d4f0cc0f844a9406877e47b7ac0c2b21215c37e1bf8c10f87012",
+          "888887559152df18c387d6a76701a292afc35fbedbbcfcf6cdba6b152357969f"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M06",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.013182548980694264,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "bc546f022c74aeb3857afb780c203a1c798fdffab07992337754a2e20d69b830",
+          "802aa31fd5a9d4f0cc0f844a9406877e47b7ac0c2b21215c37e1bf8c10f87012"
+        ]
+      },
+      "totals": {
+        "99888777000100": 53030
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M07",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.008338413026649505,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "4d39dcfd00d7f3381a3fa4ca40894f90c3b09a5e62d5da78ffb81832f3671fa3",
+          "535ba96b32ee4a8e611473241edd8a9a4c9684f329b3b8be65104efffb72d4da"
+        ]
+      },
+      "totals": {
+        "88777666000100": 20000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M07",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.07425488298758864,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "af70c0a4c891d7668b78988e72f7118649524cccd774167e5728aada6fa3b989",
+          "4d39dcfd00d7f3381a3fa4ca40894f90c3b09a5e62d5da78ffb81832f3671fa3"
+        ]
+      },
+      "totals": {
+        "88777666000100": 20000
+      },
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M08",
+      "architecture": "react",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.006810440972913057,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "2b1a2ec2a53d4c3a34d739f1433c08c4369d91555325d24704b2f450888fd1b8"
+        ]
+      },
+      "totals": {},
+      "tokens": null,
+      "cost": null
+    },
+    {
+      "case": "M08",
+      "architecture": "plan_execute",
+      "mode": "dummy",
+      "tools": [
+        "query_payments",
+        "research_sources"
+      ],
+      "elapsed_seconds": 0.011215241043828428,
+      "finish_reason": "completed",
+      "verdict": {
+        "outcome": "PASS",
+        "issues": [],
+        "evidence_ids": [
+          "2b1a2ec2a53d4c3a34d739f1433c08c4369d91555325d24704b2f450888fd1b8"
+        ]
+      },
+      "totals": {},
+      "tokens": null,
+      "cost": null
+    }
+  ],
+  "limitation": "Modelos roteirizados; valida equivalência funcional e não superioridade cognitiva online."
+}

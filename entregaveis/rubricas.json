@@ -1,0 +1,319 @@
+{
+  "scope": "Implementation traceability; not a claim of full academic completion",
+  "goal_complete": false,
+  "rubrics": [
+    {
+      "rubric": "1.1",
+      "criterion": "StateGraph individual",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/react.py",
+        "notebooks/01_stategraph.ipynb"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "1.2",
+      "criterion": "Persistência e threads",
+      "artifacts": [
+        "tests/test_workflow.py",
+        "src/mapa_fornecedores/runtime.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "1.3",
+      "criterion": "Histórico",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/react.py",
+        "tests/test_patterns.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "1.4",
+      "criterion": "LLM Call / Chain / Router",
+      "artifacts": [
+        "docs/arquitetura.md"
+      ],
+      "missing_files": [],
+      "status": "documented"
+    },
+    {
+      "rubric": "1.5",
+      "criterion": "ReAct explícito",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/react.py",
+        "notebooks/02_raciocinio.ipynb"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "1.6",
+      "criterion": "Arquitetura alternativa e comparação",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/plan_execute.py",
+        "entregaveis/comparacao-online-reasoning/result.json",
+        "docs/comparacoes.md"
+      ],
+      "missing_files": [],
+      "status": "real_models_paired_cases_evaluated_limited_sample"
+    },
+    {
+      "rubric": "2.1",
+      "criterion": "Supervisor e subgraphs",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/workflow.py",
+        "notebooks/03_supervisor.ipynb"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "2.2",
+      "criterion": "Workflow híbrido",
+      "artifacts": [
+        "docs/arquitetura.md",
+        "src/mapa_fornecedores/graphs/workflow.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "2.3",
+      "criterion": "Comparação de orquestrador",
+      "artifacts": [
+        "comparisons/agents_sdk/component.py",
+        "entregaveis/comparacao-online-frameworks/result.json",
+        "docs/comparacoes.md"
+      ],
+      "missing_files": [],
+      "status": "real_models_two_frameworks_evaluated_sdk_failure_preserved"
+    },
+    {
+      "rubric": "2.4",
+      "criterion": "Cooperação e memória",
+      "artifacts": [
+        "docs/protocolo.md",
+        "src/mapa_fornecedores/contracts.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "2.5",
+      "criterion": "Coordenação muda resultado",
+      "artifacts": [
+        "entregaveis/correcao-controlada.json",
+        "entregaveis/correcao-controlada-trace.jsonl",
+        "tests/test_advanced.py"
+      ],
+      "missing_files": [],
+      "status": "controlled_execution_verified"
+    },
+    {
+      "rubric": "3.1",
+      "criterion": "A2A",
+      "artifacts": [
+        "src/mapa_fornecedores/interop/server.py",
+        "src/mapa_fornecedores/interop/client.py",
+        "tests/test_a2a.py"
+      ],
+      "missing_files": [],
+      "status": "http_verified"
+    },
+    {
+      "rubric": "3.2",
+      "criterion": "Avaliação ACP",
+      "artifacts": [
+        "docs/protocolo.md"
+      ],
+      "missing_files": [],
+      "status": "documented"
+    },
+    {
+      "rubric": "3.3",
+      "criterion": "Estrutura e streaming",
+      "artifacts": [
+        "src/mapa_fornecedores/contracts.py",
+        "src/mapa_fornecedores/presentation/app.py",
+        "entregaveis/agent-server-local.json"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "3.4",
+      "criterion": "Checkpoint humano real",
+      "artifacts": [
+        "src/mapa_fornecedores/runtime.py",
+        "entregaveis/piloto-auditor-acionavel/revisao-humana.json"
+      ],
+      "missing_files": [],
+      "status": "real_human_approval_recorded"
+    },
+    {
+      "rubric": "3.5",
+      "criterion": "Double-texting",
+      "artifacts": [
+        "tests/test_workflow.py",
+        "docs/protocolo.md"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "3.6",
+      "criterion": "Guardrails e riscos",
+      "artifacts": [
+        "docs/riscos.md",
+        "src/mapa_fornecedores/domain/guardrails.py",
+        "tests/test_advanced.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified_online_review_pending"
+    },
+    {
+      "rubric": "4.1",
+      "criterion": "Deployment",
+      "artifacts": [
+        "src/mapa_fornecedores/serving.py",
+        "deployment/systemd/mapa-langserve.service",
+        "entregaveis/langserve-local/result.json",
+        "deployment/local-serving.md"
+      ],
+      "missing_files": [],
+      "status": "langserve_local_http_auth_streaming_and_restart_verified_external_not_claimed"
+    },
+    {
+      "rubric": "4.2",
+      "criterion": "LangSmith",
+      "artifacts": [
+        "scripts/evaluate_online.py",
+        "entregaveis/avaliacao-online-auditor-final/result.json"
+      ],
+      "missing_files": [],
+      "status": "real_dataset_experiments_and_traces_verified_production_pending"
+    },
+    {
+      "rubric": "4.3",
+      "criterion": "Supabase/PGVector",
+      "artifacts": [
+        "migrations/001_pgvector.sql",
+        "scripts/ingest_documents.py",
+        "data/corpus/normas.json",
+        "entregaveis/supabase-validacao.json",
+        "entregaveis/supabase-estrutura.json"
+      ],
+      "missing_files": [],
+      "status": "remote_pgvector_ingestion_and_retrieval_verified"
+    },
+    {
+      "rubric": "4.4",
+      "criterion": "Dataset e avaliadores",
+      "artifacts": [
+        "entregaveis/dataset-real-desenvolvimento.json",
+        "entregaveis/holdout/cases.json",
+        "scripts/evaluate_online.py"
+      ],
+      "missing_files": [],
+      "status": "development_and_first_pass_heldout_evaluated_human_calibration_pending"
+    },
+    {
+      "rubric": "4.5",
+      "criterion": "Resposta, passo e trajetória",
+      "artifacts": [
+        "entregaveis/avaliacao-holdout/result.json",
+        "scripts/evaluate_online.py"
+      ],
+      "missing_files": [],
+      "status": "real_response_step_trajectory_heldout_first_pass_recorded"
+    },
+    {
+      "rubric": "4.6",
+      "criterion": "Erro real com trace produção",
+      "artifacts": [
+        "docs/incidentes/INC-005.md",
+        "docs/incidentes/INC-006.md"
+      ],
+      "missing_files": [],
+      "status": "local_errors_fixed_production_trace_pending"
+    },
+    {
+      "rubric": "5.1",
+      "criterion": "Nomear padrões",
+      "artifacts": [
+        "docs/padroes.md"
+      ],
+      "missing_files": [],
+      "status": "documented"
+    },
+    {
+      "rubric": "5.2",
+      "criterion": "Reconstruir mecanismo",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/blackboard.py",
+        "tests/test_patterns.py",
+        "tests/test_advanced.py"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "5.3",
+      "criterion": "Consenso em divergência real",
+      "artifacts": [
+        "src/mapa_fornecedores/graphs/consensus.py",
+        "entregaveis/debate-real-politica-final/result.json"
+      ],
+      "missing_files": [],
+      "status": "genuine_priority_boundary_debate_recorded_human_weights_pending"
+    },
+    {
+      "rubric": "5.4",
+      "criterion": "Auditor de fidelidade",
+      "artifacts": [
+        "src/mapa_fornecedores/evaluation/semantic.py",
+        "entregaveis/controles-juiz-gpt41/result.json",
+        "docs/incidentes/INC-008.md"
+      ],
+      "missing_files": [],
+      "status": "request_scope_and_coverage_veto_regression_and_real_rerun_verified"
+    },
+    {
+      "rubric": "5.5",
+      "criterion": "Hierarquia AgentTool",
+      "artifacts": [
+        "src/mapa_fornecedores/agents/agent_tool.py",
+        "tests/test_patterns.py",
+        "docs/padroes.md"
+      ],
+      "missing_files": [],
+      "status": "local_verified"
+    },
+    {
+      "rubric": "5.6",
+      "criterion": "Componente em dois frameworks",
+      "artifacts": [
+        "comparisons/agents_sdk/component.py",
+        "entregaveis/comparacao-online-frameworks/result.json",
+        "docs/comparacoes.md"
+      ],
+      "missing_files": [],
+      "status": "two_runtimes_real_models_evaluated_with_failure_preserved"
+    }
+  ],
+  "outstanding": [
+    "strict production-environment incident evidence remains distinguished from demonstrated local incidents",
+    "personal webcam video"
+  ],
+  "validation_limits": [
+    "Global approval of opinions recorded as user-declared assumption; no per-case priority labels or quantitative calibration invented.",
+    "Human calibration is additional validation; not a separately mandated paid service or new minimum from the course.",
+    "Local serving is for one trusted operator; multi-user isolation and A2A operational recovery remain unvalidated for external use.",
+    "Paid LangSmith hosting is optional; ready-to-deploy wording is preserved without claiming external execution."
+  ]
+}

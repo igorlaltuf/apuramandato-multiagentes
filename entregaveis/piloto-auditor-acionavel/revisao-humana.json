@@ -1,0 +1,19 @@
+{
+  "thread": "real-pilot-20261217-180511",
+  "decision": {
+    "action": "approve",
+    "reviewer": "Usuário desta conversa",
+    "dossier_hash": "9c9574d44e1901acc8c7c0cf540063b7518580d1632a809a2730ac5f8e2e227e",
+    "comment": "Aprovo esta versão final do dossiê",
+    "edited_findings": null,
+    "edited_questions": null,
+    "timestamp": "2026-12-17T22:09:09.599274+00:00"
+  },
+  "source": "Resposta explícita do usuário à pergunta sobre esta versão final",
+  "status": "approved",
+  "human_decision_recorded": true,
+  "workflow_approval_applied": true,
+  "checkpoint_next": [],
+  "consensus_status": "consensus",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860d-51e1-7255-8abc-70828a357eca?poll=true"
+}

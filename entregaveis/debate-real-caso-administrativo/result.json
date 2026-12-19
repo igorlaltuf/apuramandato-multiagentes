@@ -1,0 +1,191 @@
+{
+  "mode": "integrated",
+  "human_calibrated": false,
+  "genuine_debate_observed": false,
+  "records": [
+    {
+      "case_id": "D07",
+      "split": "development",
+      "vote_mode": "integrated",
+      "summary_hash": "b63172cc8b57ba62ec10c12d2d5fc26523ff7536f81b80d52f231cfff92cd5fc",
+      "summary": {
+        "profiles": [
+          {
+            "cnpj": "00530352000159",
+            "name": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
+            "total_ceap_brl": "R$ -1.873.925,98",
+            "annual_brl": {
+              "2025": "R$ -1.873.925,98"
+            },
+            "categories_brl": {
+              "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA": "R$ -1.811.993,18",
+              "PASSAGEM AÉREA - MISSÃO OFICIAL": "R$ -61.932,80"
+            },
+            "selected_deputy_brl": null,
+            "selected_share_of_deputy_ceap": null,
+            "deputies_count": 85,
+            "source_checks": [],
+            "caveats": [
+              "Participação refere-se à CEAP, não ao faturamento da empresa.",
+              "Cadastro não enriquecido nesta execução: limite explícito de empresas."
+            ],
+            "questions": [
+              "Quais documentos comprovam os serviços prestados?"
+            ],
+            "evidence_ids": [
+              "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+        ],
+        "scope_note": "A fonte nomeia esta rubrica COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA; saldo negativo preservado. Verificar natureza administrativa antes de tratar como fornecedor.",
+        "editorial_brief": "Decidir se esta pauta merece uma semana de apuração adicional, diante de recursos limitados. Escala comum: 0=sem motivo verificável para aprofundar; 1=checagem rotineira; 2=interesse moderado; 3=prioridade alta; 4=prioridade máxima. Lacuna de dados pode justificar checagem, mas não é indício de culpa. Justifique a prioridade pelo seu papel e pelos fatos; não tente produzir divergência ou unanimidade."
+      },
+      "result": {
+        "summary": {
+          "profiles": [
+            {
+              "cnpj": "00530352000159",
+              "name": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
+              "total_ceap_brl": "R$ -1.873.925,98",
+              "annual_brl": {
+                "2025": "R$ -1.873.925,98"
+              },
+              "categories_brl": {
+                "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA": "R$ -1.811.993,18",
+                "PASSAGEM AÉREA - MISSÃO OFICIAL": "R$ -61.932,80"
+              },
+              "selected_deputy_brl": null,
+              "selected_share_of_deputy_ceap": null,
+              "deputies_count": 85,
+              "source_checks": [],
+              "caveats": [
+                "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                "Cadastro não enriquecido nesta execução: limite explícito de empresas."
+              ],
+              "questions": [
+                "Quais documentos comprovam os serviços prestados?"
+              ],
+              "evidence_ids": [
+                "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+              ]
+            }
+          ],
+          "evidence_ids": [
+            "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+          ],
+          "scope_note": "A fonte nomeia esta rubrica COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA; saldo negativo preservado. Verificar natureza administrativa antes de tratar como fornecedor.",
+          "editorial_brief": "Decidir se esta pauta merece uma semana de apuração adicional, diante de recursos limitados. Escala comum: 0=sem motivo verificável para aprofundar; 1=checagem rotineira; 2=interesse moderado; 3=prioridade alta; 4=prioridade máxima. Lacuna de dados pode justificar checagem, mas não é indício de culpa. Justifique a prioridade pelo seu papel e pelos fatos; não tente produzir divergência ou unanimidade."
+        },
+        "round": 1,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 2.0,
+            "rationale": "A análise da situação financeira da entidade mostra um saldo negativo significativo, o que pode indicar problemas de gestão ou irregularidades. A falta de documentação que comprove os serviços prestados e a ausência de checagens de fontes aumentam a necessidade de um aprofundamento moderado. Embora não haja indícios claros de irregularidade, a lacuna de dados e as questões levantadas justificam um interesse moderado em investigar mais a fundo.",
+            "evidence_ids": [
+              "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 3.0,
+            "rationale": "A ausência de documentação que comprove os serviços prestados e a falta de enriquecimento do cadastro indicam uma lacuna significativa que pode impactar a compreensão da regularidade e da natureza administrativa da entidade. A participação na CEAP e o saldo negativo também levantam questões sobre a gestão financeira e a utilização dos recursos. Portanto, é necessário um aprofundamento para esclarecer essas questões e garantir a transparência e a conformidade.",
+            "evidence_ids": [
+              "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "A pauta apresenta um saldo negativo significativo relacionado à 'COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA', o que levanta questões sobre a natureza dos serviços prestados e a regularidade da execução. A ausência de documentação comprobatória e a necessidade de verificar a natureza administrativa da rubrica indicam um potencial interesse público elevado, especialmente considerando a quantidade de deputados envolvidos e o valor expressivo. A falta de informações claras e a possibilidade de irregularidades justificam uma apuração mais aprofundada.",
+            "evidence_ids": [
+              "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+            ]
+          }
+        ],
+        "history": [
+          {
+            "round": 1,
+            "votes": [
+              {
+                "agent": "analyst",
+                "score": 2.0,
+                "rationale": "A análise da situação financeira da entidade mostra um saldo negativo significativo, o que pode indicar problemas de gestão ou irregularidades. A falta de documentação que comprove os serviços prestados e a ausência de checagens de fontes aumentam a necessidade de um aprofundamento moderado. Embora não haja indícios claros de irregularidade, a lacuna de dados e as questões levantadas justificam um interesse moderado em investigar mais a fundo.",
+                "evidence_ids": [
+                  "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+                ]
+              },
+              {
+                "agent": "researcher",
+                "score": 3.0,
+                "rationale": "A ausência de documentação que comprove os serviços prestados e a falta de enriquecimento do cadastro indicam uma lacuna significativa que pode impactar a compreensão da regularidade e da natureza administrativa da entidade. A participação na CEAP e o saldo negativo também levantam questões sobre a gestão financeira e a utilização dos recursos. Portanto, é necessário um aprofundamento para esclarecer essas questões e garantir a transparência e a conformidade.",
+                "evidence_ids": [
+                  "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+                ]
+              },
+              {
+                "agent": "editor",
+                "score": 3.0,
+                "rationale": "A pauta apresenta um saldo negativo significativo relacionado à 'COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA', o que levanta questões sobre a natureza dos serviços prestados e a regularidade da execução. A ausência de documentação comprobatória e a necessidade de verificar a natureza administrativa da rubrica indicam um potencial interesse público elevado, especialmente considerando a quantidade de deputados envolvidos e o valor expressivo. A falta de informações claras e a possibilidade de irregularidades justificam uma apuração mais aprofundada.",
+                "evidence_ids": [
+                  "0a87a1dbd9203aa5bab83303327fdac9b5b32458576b4aa9b2cf5ccab34604c6"
+                ]
+              }
+            ],
+            "weights": {
+              "analyst": 0.4,
+              "researcher": 0.35,
+              "editor": 0.25
+            },
+            "mean": 2.5999999999999996,
+            "dispersion": 1.0,
+            "equal_weight_mean": 2.6666666666666665
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 2.5999999999999996,
+        "dispersion": 1.0,
+        "status": "consensus"
+      },
+      "usage": {
+        "model_calls_with_usage": 3,
+        "input_tokens": 2110,
+        "output_tokens": 443,
+        "tool_calls": [],
+        "calls": [
+          {
+            "input_tokens": 701,
+            "output_tokens": 144,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 705,
+            "output_tokens": 142,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 704,
+            "output_tokens": 157,
+            "source": "langchain_callback"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "created_at": "2026-12-17T22:41:37.983945+00:00",
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2862a-f1ae-773b-be36-d42dba0210e4?poll=true"
+    }
+  ],
+  "limits": [
+    "Casos de desenvolvimento escolhidos por contraste editorial; não estimam taxa de divergência.",
+    "Escala explícita neste ensaio; prompt do fluxo congelado de teste não foi alterado.",
+    "Pesos de design e iguais são comparados; não há pesos calibrados sem pareceres humanos."
+  ]
+}

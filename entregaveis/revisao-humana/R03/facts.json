@@ -1,0 +1,253 @@
+[
+  {
+    "id": "11d402271eaaa672284b7ef4487047148031a6d9cbccff28f80e41a990733335",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "07f71855c38f05cb695ed5648a7c6596a205636d012c93b3f244d3bad569df08",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "10951191000120",
+      "name": "HUEVOS PRODUCAO E ASSESSORIA S/S LTDA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "3648f8b6160ea5ddaac10ece27e1064112ba79ae8a7fffd50d51d4d94c3330e8",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "07f71855c38f05cb695ed5648a7c6596a205636d012c93b3f244d3bad569df08",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "62570543000100",
+      "name": "62.570.543 ASHLLEY KAROLYNE SANTANA DE MELO",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "62c569788959fb4fb77ba2423a4dc86141162ed84093b017a3d7585d910d250a",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "07f71855c38f05cb695ed5648a7c6596a205636d012c93b3f244d3bad569df08",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "33927528000160",
+      "name": "SJR IMOVEIS LTDA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058",
+    "source": "CEAP — snapshots declarados",
+    "status": "validated",
+    "scope_hash": "07f71855c38f05cb695ed5648a7c6596a205636d012c93b3f244d3bad569df08",
+    "limitations": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "facts": {
+      "profiles": [
+        {
+          "cnpj": "33927528000160",
+          "name": "SJR IMOVEIS LTDA",
+          "total_cents": 12531790,
+          "annual": {
+            "2025": 12531790
+          },
+          "categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_totals": {
+            "204534": 12531790
+          },
+          "selected_deputy_cents": 12531790,
+          "selected_annual": {
+            "2025": 12531790
+          },
+          "selected_categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_denominator_cents": 50499408,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        },
+        {
+          "cnpj": "10951191000120",
+          "name": "HUEVOS PRODUCAO E ASSESSORIA LTDA",
+          "total_cents": 9433355,
+          "annual": {
+            "2025": 9433355
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          },
+          "deputy_totals": {
+            "204534": 9433355
+          },
+          "selected_deputy_cents": 9433355,
+          "selected_annual": {
+            "2025": 9433355
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          },
+          "deputy_denominator_cents": 50499408,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        },
+        {
+          "cnpj": "62570543000100",
+          "name": "ASHLLEY KAROLYNE SANTANA DE MELO",
+          "total_cents": 3440000,
+          "annual": {
+            "2025": 3440000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+          },
+          "deputy_totals": {
+            "204534": 3440000
+          },
+          "selected_deputy_cents": 3440000,
+          "selected_annual": {
+            "2025": 3440000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+          },
+          "deputy_denominator_cents": 50499408,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        }
+      ],
+      "coverage": {
+        "2025": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "thread": "real-pilot-20261217-180511",
+  "revision_before": 1,
+  "revision_after": 3,
+  "hash_before": "27778a4407d3d50b0258200c2cfe32adb66fdc5eefaa77e801bd7bb3c519e083",
+  "hash_after": "9c9574d44e1901acc8c7c0cf540063b7518580d1632a809a2730ac5f8e2e227e",
+  "analytical_data_and_evidence_unchanged": true,
+  "audit_prompt_unchanged": true,
+  "added_general_caveats": [
+    "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+  ],
+  "edited_profiles": [
+    "33927528000160",
+    "29813266000135",
+    "10951191000120",
+    "32731094000165",
+    "56935958000129"
+  ],
+  "human_decision_recorded": false,
+  "approval_applied": false,
+  "deterministic_verdict": "PASS",
+  "semantic_verdict": "CORRECT",
+  "remaining_issues": [
+    "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores, mas não há alegação de irregularidade por parte do candidato.",
+    "As perguntas formuladas são abertas e não pressupõem culpa, permitindo um aprofundamento nas informações solicitadas."
+  ],
+  "checkpoint_next": [
+    "human"
+  ],
+  "tests_passed": 93,
+  "ruff": "passed",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a285bf-a217-7302-8a55-6fb214a28d54?poll=true"
+}

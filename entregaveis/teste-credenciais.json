@@ -1,0 +1,26 @@
+{
+  "openai": {
+    "model": {
+      "ok": true,
+      "model": "gpt-4o-mini",
+      "total_tokens": 15
+    },
+    "embeddings": {
+      "ok": true,
+      "dimensions": 1536
+    }
+  },
+  "langsmith": {
+    "ok": true,
+    "projects_read": true,
+    "datasets_read": true
+  },
+  "supabase": {
+    "ok": true,
+    "http_status": 200,
+    "documents_table_available": false,
+    "match_documents_available": false,
+    "documents_query_http_status": 404
+  },
+  "scope": "Credential/API smoke test; no credential values recorded"
+}

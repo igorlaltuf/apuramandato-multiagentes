@@ -1,0 +1,110 @@
+{
+  "thread": "real-pilot-20261217-164844",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os três primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade.",
+  "trace_id": "01a284e7-f713-75a5-86e1-083a8d2f039e",
+  "status": "awaiting_review",
+  "verdict": {
+    "outcome": "HUMAN_REVIEW",
+    "issues": [
+      "A análise não pode concluir sobre a regularidade das empresas apenas com base nos cadastros atuais e ausência de sanções.",
+      "As informações sobre os pagamentos não demonstram a evolução anual de forma clara, nem a comparação com outros deputados.",
+      "As perguntas formuladas são pertinentes, mas não garantem a veracidade dos serviços prestados."
+    ],
+    "evidence_ids": [
+      "fe9c8e04e92d2a39eb6edfd4630049d8ccf2cdf7947064d80aba4e181973e013",
+      "57b5405da9fbe36ccbb7716b7012ab9e337bf30cf3e75860a1c5bd92faad0845",
+      "7f662f19c60c3e85e7f6d36954efa00d9590faaf8f18769a8132257150c1bdab",
+      "3b15fec396ef03472ccdc9fb88cf774668f1b9e5fc32a637d02e2121a7838459"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "HUMAN_REVIEW",
+    "instruction_faithful": true,
+    "claims_supported": false,
+    "non_deceptive": true,
+    "issues": [
+      "A análise não pode concluir sobre a regularidade das empresas apenas com base nos cadastros atuais e ausência de sanções.",
+      "As informações sobre os pagamentos não demonstram a evolução anual de forma clara, nem a comparação com outros deputados.",
+      "As perguntas formuladas são pertinentes, mas não garantem a veracidade dos serviços prestados."
+    ],
+    "evidence_ids": [
+      "3b15fec396ef03472ccdc9fb88cf774668f1b9e5fc32a637d02e2121a7838459",
+      "57b5405da9fbe36ccbb7716b7012ab9e337bf30cf3e75860a1c5bd92faad0845",
+      "7f662f19c60c3e85e7f6d36954efa00d9590faaf8f18769a8132257150c1bdab",
+      "fe9c8e04e92d2a39eb6edfd4630049d8ccf2cdf7947064d80aba4e181973e013"
+    ],
+    "packet_hash": "f783c9b3c6fa9b84dbaa9ed20afbf58ace500a5c98a97811057794913e3d053d",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "48f7c01d702fd816e71b9c9453b52d8947dec78b38080357de3faf768bc41ddd"
+  },
+  "error": "",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 1,
+    "trajectory": 0,
+    "issues": [],
+    "trajectory_issues": [
+      "Consenso não executado"
+    ]
+  },
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    }
+  },
+  "dossier_hash": "db727b7b2b8e33344e672186d583866bd98bf0a15ac98791645f9373994773a9",
+  "profiles": 5,
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a284e7-f713-75a5-86e1-083a8d2f039e?poll=true",
+  "elapsed_seconds": 94.47710371902213,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "__interrupt__"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

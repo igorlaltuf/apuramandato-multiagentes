@@ -1,0 +1,213 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: mapa-fornecedores-api-server
+  namespace: default
+  labels:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+  annotations:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+automountServiceAccountToken: true
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: mapa-fornecedores-queue
+  namespace: default
+  labels:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+  annotations:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+automountServiceAccountToken: true
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mapa-fornecedores-api-server
+  namespace: default
+  labels:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+  annotations:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+spec:
+  type: ClusterIP
+  ports:
+  - name: http
+    port: 80
+    targetPort: api-server
+    protocol: TCP
+  - name: https
+    port: 443
+    targetPort: api-server
+    protocol: TCP
+  selector:
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/component: mapa-fornecedores-api-server
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mapa-fornecedores-api-server
+  namespace: default
+  labels:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+  annotations:
+    helm.sh/chart: langgraph-cloud-0.4.1
+    app.kubernetes.io/name: langgraph-cloud
+    app.kubernetes.io/instance: mapa
+    app.kubernetes.io/version: 0.2.3
+    app.kubernetes.io/managed-by: Helm
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: langgraph-cloud
+      app.kubernetes.io/instance: mapa
+      app.kubernetes.io/component: mapa-fornecedores-api-server
+  template:
+    metadata:
+      labels:
+        helm.sh/chart: langgraph-cloud-0.4.1
+        app.kubernetes.io/name: langgraph-cloud
+        app.kubernetes.io/instance: mapa
+        app.kubernetes.io/version: 0.2.3
+        app.kubernetes.io/managed-by: Helm
+        app.kubernetes.io/component: mapa-fornecedores-api-server
+    spec:
+      serviceAccountName: mapa-fornecedores-api-server
+      automountServiceAccountToken: true
+      dnsConfig:
+        options:
+        - name: ndots
+          value: '4'
+      terminationGracePeriodSeconds: 180
+      securityContext: {}
+      containers:
+      - name: api-server
+        env:
+        - name: PORT
+          value: '8000'
+        - name: POSTGRES_URI
+          valueFrom:
+            secretKeyRef:
+              name: mapa-postgres
+              key: postgres_connection_url
+        - name: REDIS_URI
+          valueFrom:
+            secretKeyRef:
+              name: mapa-redis
+              key: redis_connection_url
+        - name: LANGGRAPH_CLOUD_LICENSE_KEY
+          valueFrom:
+            secretKeyRef:
+              name: mapa-platform
+              key: langgraph_cloud_license_key
+              optional: true
+        - name: LANGSMITH_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: mapa-platform
+              key: api_key
+              optional: true
+        - name: N_JOBS_PER_WORKER
+          value: '1'
+        - name: LANGGRAPH_AUTH_TYPE
+          value: langsmith
+        - name: LANGSMITH_AUTH_ENDPOINT
+          value: https://api.smith.langchain.com
+        - name: LANGSMITH_TENANT_ID
+          value: REPLACE_WITH_WORKSPACE_ID
+        - name: MAPA_MODE
+          value: integrated
+        - name: MAPA_DATA_DIR
+          value: /var/lib/mapa
+        - name: MAPA_MODEL
+          value: gpt-4o-mini
+        - name: MAPA_AUDITOR_MODEL
+          value: gpt-4.1
+        - name: LANGSMITH_TRACING
+          value: 'true'
+        - name: LANGSMITH_PROJECT
+          value: mapa-production
+        envFrom:
+        - secretRef:
+            name: mapa-application
+        image: registry.example.invalid/mapa-fornecedores:replace-with-verified-build
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: api-server
+          containerPort: 8000
+          protocol: TCP
+        startupProbe:
+          exec:
+            command:
+            - /bin/sh
+            - -c
+            - exec python /api/healthcheck.py
+          failureThreshold: 6
+          periodSeconds: 10
+          timeoutSeconds: 1
+        readinessProbe:
+          exec:
+            command:
+            - /bin/sh
+            - -c
+            - exec python /api/healthcheck.py
+          failureThreshold: 6
+          periodSeconds: 10
+          timeoutSeconds: 1
+        livenessProbe:
+          exec:
+            command:
+            - /bin/sh
+            - -c
+            - exec python /api/healthcheck.py
+          failureThreshold: 6
+          periodSeconds: 10
+          timeoutSeconds: 1
+        resources:
+          limits:
+            cpu: 2000m
+            memory: 4Gi
+          requests:
+            cpu: 1000m
+            memory: 2Gi
+        securityContext: {}
+        volumeMounts:
+        - mountPath: /var/lib/mapa
+          name: evidence
+      volumes:
+      - name: evidence
+        persistentVolumeClaim:
+          claimName: mapa-evidence
+  strategy:
+    type: Recreate

@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-12-19T02:04:46.872339+00:00",
+  "source": "mensagem explícita do usuário nesta conversa",
+  "statement": "considere que a revisao humana aprovou todos os pareceres e agora?",
+  "mode": "user_instructed_assumption",
+  "scope": "aprovação global dos pareceres para prosseguir",
+  "per_case_human_outcomes_generated": false,
+  "priority_scores_generated": false,
+  "quantitative_calibration_computed": false,
+  "note": "Declaração preservada; não equivale a seis notas individuais nem a métricas de concordância humana."
+}

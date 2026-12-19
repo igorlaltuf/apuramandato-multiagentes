@@ -1,0 +1,259 @@
+{
+  "title": "Mapa de Fornecedores da Câmara",
+  "instruction": "Apure os pagamentos de 2025 ao CNPJ informado, o objeto classificado na CEAP, cadastro, sanções, autos ambientais e PGFN. Apresente fontes e perguntas abertas.",
+  "scope": {
+    "years": [
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [
+      "33927528000160"
+    ],
+    "category": null,
+    "limit": 1,
+    "enrich_limit": 1,
+    "version": 1
+  },
+  "profiles": [
+    {
+      "cnpj": "33927528000160",
+      "name": "SJR IMOVEIS LTDA",
+      "total_cents": 12531790,
+      "annual": {
+        "2025": 12531790
+      },
+      "categories": {
+        "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+      },
+      "selected_annual": {
+        "2025": 12531790
+      },
+      "selected_categories": {
+        "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+      },
+      "deputy_totals": {
+        "204534": 12531790
+      },
+      "selected_deputy_cents": 12531790,
+      "deputy_denominator_cents": 50499408,
+      "ceap_denominator_cents": 24034747845,
+      "evidence_ids": [
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f",
+        "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de manutenção de escritório de apoio à atividade parlamentar no ano de 2025?",
+        "Quem foram os responsáveis pela seleção e contratação da SJR IMOVEIS LTDA para os serviços prestados em 2025?",
+        "Qual foi o objeto contratado com a SJR IMOVEIS LTDA e como ele se relaciona com as atividades parlamentares do deputado Tabata Amaral?",
+        "Pode detalhar o período exato em que os serviços foram prestados e como isso se reflete nos pagamentos realizados?",
+        "Como a SJR IMOVEIS LTDA classifica a despesa na CEAP e quais critérios foram utilizados para essa classificação?",
+        "Houve algum tipo de auditoria ou avaliação dos serviços prestados pela SJR IMOVEIS LTDA em 2025? Se sim, quais foram os resultados?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:02:25.361102+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:02:25.834730+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:02:25.633314+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:02:25.640090+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "b902208c99b3030ea669229cdfb157a2fc269804a33ac8d25cac7721cdeff9d2",
+      "source": "cnpj:33927528000160",
+      "target": "root:33927528",
+      "kind": "establishment",
+      "evidence_ids": [
+        "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "27ff480ea0a3db063dd930b52cf1f0c20e1cc837a6f6c5b8337072cff5d669bc",
+      "source": "qsa:dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2:0",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "d42125d3dd81fbc3787735586b1b2b263fef5a997b054a979a13bea8de8b60ce",
+      "source": "qsa:dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2:1",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "f12b72e0fea195d8f29281a3a1da9500b1ca980c559fa8e5c79b41640816d419",
+      "source": "deputy:204534",
+      "target": "cnpj:33927528000160",
+      "kind": "payment",
+      "evidence_ids": [
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+      ],
+      "amount_cents": 12531790,
+      "label": "CEAP 2025"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnpj:33927528000160",
+      "label": "SJR IMOVEIS LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:33927528",
+      "label": "Raiz CNPJ 33927528",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2:0",
+      "label": "MONICA ROSANE FERNANDES PINHEIRO DE LIMA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2:1",
+      "label": "ROGER HILAOKI MACEDO NAGATANI",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "deputy:204534",
+      "label": "Tabata Amaral",
+      "kind": "deputy"
+    }
+  ],
+  "findings": [
+    "SJR IMOVEIS LTDA: R$ 125317.90 na CEAP do recorte; 1 parlamentares identificados."
+  ],
+  "caveats": [
+    "Sanções e cadastros não demonstram, por si, irregularidade.",
+    "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+  ],
+  "status": "review",
+  "revision": 1,
+  "evidence_ids": [
+    "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f",
+    "dfb1498761da90aea38107d03f31eafb80a52f6b4870363fc8d7215f5229a2d2"
+  ],
+  "truncated": false
+}

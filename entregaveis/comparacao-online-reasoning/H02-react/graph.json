@@ -1,0 +1,262 @@
+{
+  "nodes": [
+    {
+      "id": "cnpj:10667670000110",
+      "label": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+      "kind": "company"
+    },
+    {
+      "id": "root:10667670",
+      "label": "Raiz CNPJ 10667670",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a:0",
+      "label": "ALEX ANDRADE LOPES",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:21088004000143",
+      "label": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:21088004",
+      "label": "Raiz CNPJ 21088004",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:0",
+      "label": "DANIELA ROBERTA DUARTE DA CUNHA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:1",
+      "label": "SERVFAZ SERVICOS DE MAO DE OBRA LTDA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "federal_debt:308d39932a515005d132558af0aef40681bc4ec8bdc04efde356b6250163a3ab",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3261700152491",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:761797ee2c428bac38a572312438993c34eab32711d7ecaa4eb4ad3be6f6c1ce",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3221700013506",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:4f1c6d91ab77b2767186b7362cc57b8ec8eb5085db099634e7110531cd43c33e",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300037408",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:f153368136d9902d4daf19108c36297ab0821286d8084ab29521ee53ef53128b",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300039109",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:c85b671123cb4f60cf6abcf1c534a502bb4e974ac2950af0e8aaaba321a1d4d8",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300037319",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:039ac4d4aa6d63e3cf39dfd2b2d96ad5395182a5d3d9e7f7d7a71bc196e03eba",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300429403",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "deputy:66385",
+      "label": "Julio Arcoverde",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:234406",
+      "label": "Elmano Férrer",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220688",
+      "label": "Dr. Francisco",
+      "kind": "deputy"
+    }
+  ],
+  "edges": [
+    {
+      "id": "88d7c9ade37e9969ff7c6a10b1269586480a6be03465209287780d59f0f386af",
+      "source": "cnpj:10667670000110",
+      "target": "root:10667670",
+      "kind": "establishment",
+      "evidence_ids": [
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "1ac1bd6c7f430a564eaa55657ea7874889e023ecad2e3c37bf0a474b2f7b684b",
+      "source": "qsa:c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a:0",
+      "target": "cnpj:10667670000110",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "997fe17a652025f4055844f019c66bb3250290abf670941563a19f6760eb6964",
+      "source": "cnpj:21088004000143",
+      "target": "root:21088004",
+      "kind": "establishment",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "ed3cdc4b4ec6f984133f2206ac252dcef25ea01da8a71d763abffa65752c06e3",
+      "source": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:0",
+      "target": "cnpj:21088004000143",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "009abf4b3b969db834a2f62ddd28b4dd30b894a15380e2fe13f708566aa7b3ee",
+      "source": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:1",
+      "target": "cnpj:21088004000143",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "b6da31114bda657fd46c6744211de0df2b3335b1ab0c36587f3f42c14a58d35d",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:308d39932a515005d132558af0aef40681bc4ec8bdc04efde356b6250163a3ab",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "c8d94be84770ee607b802c7651af4c2a261b8af256026b4c4a2b581cc117c66e",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:761797ee2c428bac38a572312438993c34eab32711d7ecaa4eb4ad3be6f6c1ce",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "671988656a8783c1eabbb6e22f868c7548657828e02e716d6cd7200bd37d1d43",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:4f1c6d91ab77b2767186b7362cc57b8ec8eb5085db099634e7110531cd43c33e",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "da8ccf4173ffc3df284ccbc11badbb6e6cbb4cabfa78b70c5e811055f09b7c5d",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:f153368136d9902d4daf19108c36297ab0821286d8084ab29521ee53ef53128b",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "0238f9ea71bfe728cdd9040443a2974d23a2137e60d2633b327afd6cc9ef8441",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:c85b671123cb4f60cf6abcf1c534a502bb4e974ac2950af0e8aaaba321a1d4d8",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "8ddefab0eb6633a34f029294c461a8ed8e2197bdf71f68cba183f9af6301f486",
+      "source": "cnpj:21088004000143",
+      "target": "federal_debt:039ac4d4aa6d63e3cf39dfd2b2d96ad5395182a5d3d9e7f7d7a71bc196e03eba",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "4bf8d2d56d545be8dad6f86d09a6b8732f202c6f016dd4e89151e9394c52c47c",
+      "source": "deputy:66385",
+      "target": "cnpj:10667670000110",
+      "kind": "payment",
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "amount_cents": 12630000,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "c76a7d8541ca03c4d68fda0d17311906f2c1830306cdf4abdc7e54a614ee0f9b",
+      "source": "deputy:234406",
+      "target": "cnpj:10667670000110",
+      "kind": "payment",
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "amount_cents": 2540000,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "ea8b3f824ec110b79578849de59f42a879af8bbcdfa771a710939cd2644f98df",
+      "source": "deputy:66385",
+      "target": "cnpj:21088004000143",
+      "kind": "payment",
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "amount_cents": 8700000,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "0eb6a34babd582daa5e5a226c92493981d49445e4ff62b46ca97e093350cd440",
+      "source": "deputy:220688",
+      "target": "cnpj:21088004000143",
+      "kind": "payment",
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "amount_cents": 10440000,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "3f4269948c92a4cc8eba2c4e86829575cdff47ab95cef625fec08e1c1d67634c",
+      "source": "deputy:234406",
+      "target": "cnpj:21088004000143",
+      "kind": "payment",
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "amount_cents": 1653000,
+      "label": "CEAP 2025"
+    }
+  ]
+}

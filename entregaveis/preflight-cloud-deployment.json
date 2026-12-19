@@ -1,0 +1,21 @@
+[
+  {
+    "command": [
+      "deploy",
+      "list",
+      "--json"
+    ],
+    "exit_code": 1,
+    "message": " Error: LangSmith Agent Server hosting is not enabled for this organization. Enable it at https://smith.langchain.com/host/deployments (ensure this matches the organization for your API key)."
+  },
+  {
+    "command": [
+      "deploy",
+      "listeners",
+      "list",
+      "--json"
+    ],
+    "exit_code": 1,
+    "message": " Error: LangSmith Agent Server hosting is not enabled for this organization. Enable it at https://smith.langchain.com/host/deployments (ensure this matches the organization for your API key)."
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "thread": "human-review-001",
+  "status": "awaiting_real_human_decision",
+  "dossier_hash": "f7be3467cff736991437db06e43e13522e9ac6f4b7f76eb3c97775340f1d2cf0",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 101,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "profiles": [
+    {
+      "cnpj": "99888777000100",
+      "name": "Empresa Sintética Alfa",
+      "total_cents": 53030,
+      "selected_deputy_cents": 33030,
+      "selected_annual": {
+        "2024": 15030,
+        "2025": 18000
+      }
+    },
+    {
+      "cnpj": "88777666000100",
+      "name": "Empresa Sintética Beta",
+      "total_cents": 20000,
+      "selected_deputy_cents": 20000,
+      "selected_annual": {
+        "2024": 7500,
+        "2025": 12500
+      }
+    },
+    {
+      "cnpj": "99888777000282",
+      "name": "Empresa Sintética Alfa Filial",
+      "total_cents": 4000,
+      "selected_deputy_cents": 4000,
+      "selected_annual": {
+        "2025": 4000
+      }
+    }
+  ],
+  "limitation": "Ainda não há aprovação/rejeição/edição humana registrada."
+}

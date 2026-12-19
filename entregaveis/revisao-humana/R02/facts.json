@@ -1,0 +1,329 @@
+[
+  {
+    "id": "1004430af556d849bd73808abc39f9464c161783fa2e028db5d765d73efb381d",
+    "source": "CEAP — snapshots declarados",
+    "status": "validated",
+    "scope_hash": "7a80146b6e5cbee6a6e5fb72cd60b5ee6fa7deb18852e805a70ccb518f7453d0",
+    "limitations": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "facts": {
+      "profiles": [
+        {
+          "cnpj": "29813266000135",
+          "name": "FAROL CONSULTORIA EM PUBLICIDADE LTDA",
+          "total_cents": 7900000,
+          "annual": {
+            "2024": 7900000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7900000
+          },
+          "deputy_totals": {
+            "204534": 7900000
+          },
+          "selected_deputy_cents": 7900000,
+          "selected_annual": {
+            "2024": 7900000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7900000
+          },
+          "deputy_denominator_cents": 47148601,
+          "ceap_denominator_cents": 21143706903,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        },
+        {
+          "cnpj": "56935958000129",
+          "name": "LFMB SERVIÇOS DE COMUNICAÇÃO LTDA",
+          "total_cents": 5320500,
+          "annual": {
+            "2024": 5320500
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          },
+          "deputy_totals": {
+            "204534": 5320500
+          },
+          "selected_deputy_cents": 5320500,
+          "selected_annual": {
+            "2024": 5320500
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          },
+          "deputy_denominator_cents": 47148601,
+          "ceap_denominator_cents": 21143706903,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        },
+        {
+          "cnpj": "32731094000165",
+          "name": "ASHLLEY KAROLYNE SANTANA DE MELO",
+          "total_cents": 3680000,
+          "annual": {
+            "2024": 3680000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3680000
+          },
+          "deputy_totals": {
+            "204534": 3680000
+          },
+          "selected_deputy_cents": 3680000,
+          "selected_annual": {
+            "2024": 3680000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3680000
+          },
+          "deputy_denominator_cents": 47148601,
+          "ceap_denominator_cents": 21143706903,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        }
+      ],
+      "coverage": {
+        "2024": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  },
+  {
+    "id": "585a80a9954740e8c3be61ab1e2a64434257b323f421bb28ba6ea414f8e9ef8c",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "7a80146b6e5cbee6a6e5fb72cd60b5ee6fa7deb18852e805a70ccb518f7453d0",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "29813266000135",
+      "name": "FAROL CONSULTORIA EM PUBLICIDADE LTDA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "59427f7b81832be833a80ce40e1d9316fd48ba7c197a49002730e76aeb2003b4",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "7a80146b6e5cbee6a6e5fb72cd60b5ee6fa7deb18852e805a70ccb518f7453d0",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "56935958000129",
+      "name": "LFMB SERVICOS DE COMUNICACAO LTDA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "682caed20a1427d848e7141391168c063a6733bfd1908038decb003bcb4c52ab",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "7a80146b6e5cbee6a6e5fb72cd60b5ee6fa7deb18852e805a70ccb518f7453d0",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "32731094000165",
+      "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 5,
+          "records": [
+            {
+              "record_id": "4062600955453",
+              "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+              "date": "18/05/2026",
+              "status": "ATIVA EM COBRANCA",
+              "status_type": "Em cobrança",
+              "uf": "PE",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - CSLL",
+              "sued": "NAO",
+              "amount_cents": 36494,
+              "cnpj": "32731094000165",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_5_202609.csv"
+            },
+            {
+              "record_id": "4022600665006",
+              "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+              "date": "18/05/2026",
+              "status": "ATIVA EM COBRANCA",
+              "status_type": "Em cobrança",
+              "uf": "PE",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - IRPJ",
+              "sued": "NAO",
+              "amount_cents": 60825,
+              "cnpj": "32731094000165",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_5_202609.csv"
+            },
+            {
+              "record_id": "4062600955534",
+              "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+              "date": "18/05/2026",
+              "status": "ATIVA EM COBRANCA",
+              "status_type": "Em cobrança",
+              "uf": "PE",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - COFINS",
+              "sued": "NAO",
+              "amount_cents": 38016,
+              "cnpj": "32731094000165",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_5_202609.csv"
+            },
+            {
+              "record_id": "4042207696389",
+              "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+              "date": "19/12/2022",
+              "status": "ATIVA A SER AJUIZADA",
+              "status_type": "Em cobrança",
+              "uf": "PE",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "R D ATIVA - SIMP NAC - MEI",
+              "sued": "NAO",
+              "amount_cents": 306548,
+              "cnpj": "32731094000165",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_5_202609.csv"
+            },
+            {
+              "record_id": "4042401953782",
+              "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+              "date": "19/02/2024",
+              "status": "ATIVA A SER AJUIZADA",
+              "status_type": "Em cobrança",
+              "uf": "PE",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "R D ATIVA - SIMP NAC - MEI",
+              "sued": "NAO",
+              "amount_cents": 145222,
+              "cnpj": "32731094000165",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_5_202609.csv"
+            }
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  }
+]

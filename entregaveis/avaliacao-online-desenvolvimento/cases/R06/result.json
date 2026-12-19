@@ -1,0 +1,563 @@
+{
+  "instruction": "Consulte os fornecedores do identificador parlamentar informado em 2024 e 2025. Se não houver registros no recorte, declare o resultado e a cobertura sem inventar fornecedores.",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 999999,
+    "cnpjs": [],
+    "category": null,
+    "limit": 3,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "route": {
+    "action": "investigate",
+    "resource": "supplier",
+    "rationale": "O pedido solicita a consulta de fornecedores relacionados a um identificador parlamentar específico para os anos de 2024 e 2025, o que está dentro do domínio de investigação de fornecedores."
+  },
+  "next": "human",
+  "analysis": {
+    "operations": [
+      {
+        "purpose": "ranking",
+        "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?,?) AND deputy_id=? AND valid_cnpj(cnpj)=1 GROUP BY cnpj  ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+        "parameters": [
+          2024,
+          2025,
+          999999,
+          3
+        ]
+      },
+      {
+        "purpose": "ceap_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?)",
+        "parameters": [
+          2024,
+          2025
+        ]
+      },
+      {
+        "purpose": "deputy_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?) AND deputy_id=?",
+        "parameters": [
+          2024,
+          2025,
+          999999
+        ]
+      }
+    ],
+    "ranking": [],
+    "profiles": [],
+    "payments": [],
+    "ceap_total_cents": 45178454748,
+    "deputy_total_cents": 0,
+    "coverage": {
+      "2024": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "2025": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "snapshots": [
+      "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+      "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21"
+    ],
+    "mode": "integrated",
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ]
+  },
+  "research": {},
+  "evidence_ids": [
+    "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+  ],
+  "dossier": {
+    "title": "Mapa de Fornecedores da Câmara",
+    "instruction": "Consulte os fornecedores do identificador parlamentar informado em 2024 e 2025. Se não houver registros no recorte, declare o resultado e a cobertura sem inventar fornecedores.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 999999,
+      "cnpjs": [],
+      "category": null,
+      "limit": 3,
+      "enrich_limit": 3,
+      "version": 1
+    },
+    "profiles": [],
+    "relations": [],
+    "nodes": [],
+    "findings": [],
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "status": "review",
+    "revision": 1,
+    "evidence_ids": [
+      "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+    ],
+    "truncated": false
+  },
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "packet_hash": "d07c6a6d8cc796fedaa061772db48556899b3a5acfeba786e1ba2a51c22ac3f2",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "45e7acbe30163a124d1df61ea0b1294365d6a3f4e356848dbb0df2fb7d5c092c"
+  },
+  "consensus": {
+    "summary": {
+      "profiles": [],
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ]
+    },
+    "round": 3,
+    "votes": [
+      {
+        "agent": "analyst",
+        "score": 3.0,
+        "rationale": "A evidência indica que a concentração, mudanças e alcance dos pagamentos são aspectos que requerem atenção e investigação. A ausência de perfis e informações adicionais sugere que a situação é complexa, o que justifica uma prioridade de 3 para um aprofundamento adequado sem atribuir culpa.",
+        "evidence_ids": [
+          "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+        ]
+      },
+      {
+        "agent": "researcher",
+        "score": 2.0,
+        "rationale": "A evidência sugere que há aspectos relevantes a serem investigados, como a concentração e mudanças nos pagamentos, mas a ausência de perfis e dados adicionais limita a profundidade da análise. Uma prioridade de 2 reflete a necessidade de um exame mais detalhado, sem atribuir culpa, mas reconhecendo que há lacunas que podem ser exploradas.",
+        "evidence_ids": [
+          "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+        ]
+      },
+      {
+        "agent": "editor",
+        "score": 3.0,
+        "rationale": "A evidência sugere que a concentração, mudanças e alcance dos pagamentos são aspectos que merecem investigação, o que é relevante para o interesse público. A ausência de perfis e informações adicionais indica que a situação é complexa e requer uma análise mais aprofundada. Portanto, uma prioridade de 3 reflete a necessidade de investigar esses aspectos, considerando a viabilidade de aprofundamento.",
+        "evidence_ids": [
+          "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "round": 1,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A evidência fornecida sugere que há uma necessidade significativa de priorizar a concentração, mudanças e alcance dos pagamentos. A ausência de perfis e a falta de informações adicionais indicam que a situação pode ser complexa e requer uma análise mais aprofundada. Portanto, uma prioridade de 3 é adequada para refletir a importância de investigar esses aspectos sem atribuir culpa.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 0.0,
+            "rationale": "Não há perfis ou evidências adicionais que indiquem lacunas documentais ou dados cadastrais a serem confirmados. A ausência de informações limita a possibilidade de avaliação de prioridade.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 4.0,
+            "rationale": "A evidência fornecida sugere um tema de grande relevância para o interesse público, o que justifica um aprofundamento jornalístico significativo. A viabilidade de investigação parece alta, considerando que não há menção de obstáculos ou limitações na coleta de informações adicionais. Portanto, a prioridade de aprofundamento é máxima.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 2.2,
+        "dispersion": 4.0
+      },
+      {
+        "round": 2,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A evidência sugere que a concentração, mudanças e alcance dos pagamentos são aspectos que merecem atenção. A ausência de perfis e informações adicionais indica que a situação é complexa e requer uma análise mais aprofundada. Portanto, uma prioridade de 3 reflete a necessidade de investigar esses aspectos sem atribuir culpa.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 1.0,
+            "rationale": "Embora não haja perfis ou evidências adicionais que indiquem lacunas documentais ou dados cadastrais a serem confirmados, a evidência fornecida sugere que a situação pode ser complexa e requer alguma investigação. Portanto, uma prioridade de 1 é adequada para refletir a necessidade de um exame inicial, sem atribuir culpa.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "A evidência sugere que há uma necessidade de investigar a concentração, mudanças e alcance dos pagamentos, o que é relevante para o interesse público. No entanto, a ausência de perfis e informações adicionais limita a profundidade da análise. Portanto, uma prioridade de 3 reflete a importância de investigar esses aspectos, mantendo a viabilidade de aprofundamento em consideração.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 2.3000000000000003,
+        "dispersion": 2.0
+      },
+      {
+        "round": 3,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A evidência indica que a concentração, mudanças e alcance dos pagamentos são aspectos que requerem atenção e investigação. A ausência de perfis e informações adicionais sugere que a situação é complexa, o que justifica uma prioridade de 3 para um aprofundamento adequado sem atribuir culpa.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 2.0,
+            "rationale": "A evidência sugere que há aspectos relevantes a serem investigados, como a concentração e mudanças nos pagamentos, mas a ausência de perfis e dados adicionais limita a profundidade da análise. Uma prioridade de 2 reflete a necessidade de um exame mais detalhado, sem atribuir culpa, mas reconhecendo que há lacunas que podem ser exploradas.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "A evidência sugere que a concentração, mudanças e alcance dos pagamentos são aspectos que merecem investigação, o que é relevante para o interesse público. A ausência de perfis e informações adicionais indica que a situação é complexa e requer uma análise mais aprofundada. Portanto, uma prioridade de 3 reflete a necessidade de investigar esses aspectos, considerando a viabilidade de aprofundamento.",
+            "evidence_ids": [
+              "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 2.6500000000000004,
+        "dispersion": 1.0
+      }
+    ],
+    "weights": {
+      "analyst": 0.4,
+      "researcher": 0.35,
+      "editor": 0.25
+    },
+    "mean": 2.6500000000000004,
+    "dispersion": 1.0,
+    "status": "consensus",
+    "weight_provenance": {
+      "basis": "design_prior",
+      "calibrated": false
+    }
+  },
+  "board": {
+    "facts": [
+      {
+        "id": "ab5ec86734032bf907cce4ee41fd2281bed873cbf751b9f7be26506afc828d9a",
+        "kind": "payment_summary",
+        "payload": {
+          "companies": []
+        },
+        "evidence_ids": [
+          "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+        ],
+        "agent": "analyst",
+        "confidence": 1.0
+      },
+      {
+        "id": "03386a39a693d7e8612c8d46e0d6bb07a09f0ce39154843e6a8e83c21eee1879",
+        "kind": "registration_context",
+        "payload": {
+          "ambiguities": {}
+        },
+        "evidence_ids": [
+          "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+        ],
+        "agent": "researcher",
+        "confidence": 1.0
+      }
+    ],
+    "gaps": [],
+    "attempted": [
+      "payments",
+      "registry"
+    ],
+    "next": "__end__",
+    "round": 2,
+    "status": "resolved"
+  },
+  "correction_rounds": 0,
+  "revision": 1,
+  "human_decision": null,
+  "events": [
+    {
+      "sender": "supervisor",
+      "recipient": "analyst",
+      "task_id": "analyst:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de 'analyst', que é responsável por consultar os fornecedores do identificador parlamentar informado nos anos de 2024 e 2025. A delegação para essa etapa é apropriada, pois o analista possui as habilidades necessárias para realizar a pesquisa e verificar a existência de registros, garantindo que o resultado seja preciso e baseado em dados reais. Caso não haja registros, o analista deve declarar isso claramente, sem inventar fornecedores, mantendo a integridade da apuração.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:01:23.213261+00:00"
+    },
+    {
+      "sender": "analyst",
+      "recipient": "supervisor",
+      "task_id": "analyst:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "analysis"
+        ]
+      },
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ],
+      "timestamp": "2026-12-17T22:01:28.757949+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "researcher",
+      "task_id": "researcher:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é 'researcher', que é a função apropriada para realizar a consulta aos fornecedores do identificador parlamentar nos anos de 2024 e 2025. A delegação para essa etapa é necessária, pois envolve a pesquisa de dados específicos que requerem acesso a bases de dados ou registros que um pesquisador pode acessar e analisar. Além disso, a instrução é clara em que, caso não haja registros, o resultado deve ser declarado sem inventar fornecedores, o que é uma prática ética e correta.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:01:30.509541+00:00"
+    },
+    {
+      "sender": "researcher",
+      "recipient": "supervisor",
+      "task_id": "researcher:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "research"
+        ]
+      },
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ],
+      "timestamp": "2026-12-17T22:01:36.032893+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "editor",
+      "task_id": "editor:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de editor, que é responsável por revisar e compilar as informações coletadas sobre os fornecedores do identificador parlamentar para os anos de 2024 e 2025. A delegação para o editor é necessária para garantir que a apuração seja feita de forma precisa e que qualquer informação sobre a ausência de registros seja apresentada de maneira clara e objetiva, sem a inclusão de dados fictícios.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:01:38.348889+00:00"
+    },
+    {
+      "sender": "editor",
+      "recipient": "supervisor",
+      "task_id": "editor:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "dossier"
+        ]
+      },
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ],
+      "timestamp": "2026-12-17T22:01:38.984535+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "auditor",
+      "task_id": "auditor:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a auditoria, que é necessária para verificar a conformidade e a precisão das informações sobre os fornecedores do identificador parlamentar nos anos de 2024 e 2025. A auditoria garantirá que todos os dados sejam revisados de forma independente e que qualquer ausência de registros seja documentada de maneira clara e precisa, sem a inclusão de informações fictícias.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:01:40.514857+00:00"
+    },
+    {
+      "sender": "auditor",
+      "recipient": "supervisor",
+      "task_id": "auditor:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "verdict",
+          "semantic_verdict"
+        ],
+        "audited_hash": "b7e8a67c0a8330e341996b590807fbe8443d18a2d445991028d0d8d08ea088b7"
+      },
+      "evidence_ids": [
+        "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+      ],
+      "timestamp": "2026-12-17T22:01:43.078468+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "consensus",
+      "task_id": "consensus:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é 'consensus', que é apropriada para revisar e validar as informações coletadas sobre os fornecedores do identificador parlamentar. A delegação para essa etapa é necessária para garantir que todos os dados sejam analisados de forma colaborativa e que qualquer inconsistência ou falta de registros seja discutida e resolvida em conjunto.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:01:45.038967+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "human",
+      "task_id": "human:1",
+      "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a consulta a humanos, pois a tarefa requer verificação e análise de dados específicos sobre fornecedores relacionados ao identificador parlamentar nos anos de 2024 e 2025. Como não há registros disponíveis, é importante que um humano valide essa informação e declare o resultado de forma precisa, sem inventar fornecedores.",
+        "scope": {
+          "years": [
+            2024,
+            2025
+          ],
+          "deputy_id": 999999,
+          "cnpjs": [],
+          "category": null,
+          "limit": 3,
+          "enrich_limit": 3,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:02:12.520409+00:00"
+    }
+  ],
+  "status": "awaiting_review",
+  "error": ""
+}

@@ -1,0 +1,55 @@
+# Helm chart langgraph-cloud 0.4.1. Preencher referências antes de aplicar.
+fullnameOverride: mapa-fornecedores
+images:
+  apiServerImage:
+    repository: registry.example.invalid/mapa-fornecedores
+    tag: replace-with-verified-build
+    pullPolicy: IfNotPresent
+config:
+  existingSecretName: mapa-platform
+  numberOfJobsPerWorker: 1
+  auth:
+    enabled: true
+    langSmithAuthEndpoint: https://api.smith.langchain.com
+    langSmithTenantId: REPLACE_WITH_WORKSPACE_ID
+postgres:
+  external:
+    enabled: true
+    existingSecretName: mapa-postgres
+redis:
+  external:
+    enabled: true
+    existingSecretName: mapa-redis
+queue:
+  enabled: false
+apiServer:
+  service:
+    type: ClusterIP
+  deployment:
+    replicaCount: 1
+    terminationGracePeriodSeconds: 180
+    envFrom:
+      - secretRef:
+          name: mapa-application
+    extraEnv:
+      - name: MAPA_MODE
+        value: integrated
+      - name: MAPA_DATA_DIR
+        value: /var/lib/mapa
+      - name: MAPA_MODEL
+        value: gpt-4o-mini
+      - name: MAPA_AUDITOR_MODEL
+        value: gpt-4.1
+      - name: LANGSMITH_TRACING
+        value: "true"
+      - name: LANGSMITH_PROJECT
+        value: mapa-production
+    volumes:
+      - name: evidence
+        persistentVolumeClaim:
+          claimName: mapa-evidence
+    volumeMounts:
+      - name: evidence
+        mountPath: /var/lib/mapa
+ingress:
+  enabled: false

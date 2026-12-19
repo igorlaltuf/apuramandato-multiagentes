@@ -1,0 +1,128 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "graphviz@latest": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#graphviz",
+      "source": "devbox-search",
+      "version": "15.1.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w0b937gb7qava8vc0dpfzwx0jxj14152-graphviz-15.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w0b937gb7qava8vc0dpfzwx0jxj14152-graphviz-15.1.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w2ia6layxn90z5ihl7wqp3si2gzzpmnb-graphviz-15.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w2ia6layxn90z5ihl7wqp3si2gzzpmnb-graphviz-15.1.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/vnnp2n8wh47shh1zyjl362j83vbshwgr-graphviz-15.1.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/vnnp2n8wh47shh1zyjl362j83vbshwgr-graphviz-15.1.1"
+        }
+      }
+    },
+    "python@3.12": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "plugin_version": "0.0.5",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#python312",
+      "source": "devbox-search",
+      "version": "3.12.16",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/iq5n7f3f8k76y758bvkacmnwd7dh46nk-python3-3.12.16",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/iq5n7f3f8k76y758bvkacmnwd7dh46nk-python3-3.12.16"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/bfv97nkivgrkbjl5zxig3ikzj36sj3k1-python3-3.12.16",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/4zrq0zxn8j0f5xzip81bpi1fw19248ci-python3-3.12.16-debug"
+            }
+          ],
+          "store_path": "/nix/store/bfv97nkivgrkbjl5zxig3ikzj36sj3k1-python3-3.12.16"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6j4fwnfn6bnhg870srjlzpji09scqsfk-python3-3.12.16",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/aai50qbq0bd907sc65avzqkps4cy6scf-python3-3.12.16-debug"
+            }
+          ],
+          "store_path": "/nix/store/6j4fwnfn6bnhg870srjlzpji09scqsfk-python3-3.12.16"
+        }
+      }
+    },
+    "uv@latest": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#uv",
+      "source": "devbox-search",
+      "version": "0.13.13",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/phsvmmgm5sjv9j59mkjp8i15b479aa5n-uv-0.13.13",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/phsvmmgm5sjv9j59mkjp8i15b479aa5n-uv-0.13.13"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jwlzc7kj20s564kc9pbs5gx2wwypna5l-uv-0.13.13",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jwlzc7kj20s564kc9pbs5gx2wwypna5l-uv-0.13.13"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4s9j28f3sb3w3bacyjsxj2xrz235vxd8-uv-0.13.13",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4s9j28f3sb3w3bacyjsxj2xrz235vxd8-uv-0.13.13"
+        }
+      }
+    }
+  }
+}

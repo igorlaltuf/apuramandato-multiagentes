@@ -1,0 +1,9 @@
+{
+  "title": "Como funciona o ApuraMandato",
+  "built_at": "19/12/2026, 11:48 (São Paulo)",
+  "real_payment_example": "entregaveis/piloto-auditor-acionavel/dossier.json",
+  "latest_trace_diagnosis": "entregaveis/diagnostico-ultima-execucao/result.json",
+  "steps": 8,
+  "fictional_execution_claimed": false,
+  "known_scope_failure_disclosed": true
+}

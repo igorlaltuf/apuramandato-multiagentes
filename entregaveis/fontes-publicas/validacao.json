@@ -1,0 +1,744 @@
+{
+  "mode": "integrated",
+  "validation": "consultas ao índice de exportações oficiais; sem inferência LLM",
+  "positive_controls": {
+    "icmbio": {
+      "cnpj": "07436787000188",
+      "status": "validated",
+      "record_count": 2,
+      "snapshots": [
+        {
+          "dataset": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+          "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+          "reference_date": null,
+          "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+          "collected_at": "2026-12-17T17:49:31.566265+00:00",
+          "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+          "mode": "integrated",
+          "rows_read": 42560,
+          "records": 3019,
+          "invalid_or_non_company_documents": 39541,
+          "coverage": {
+            "cnpjs": null,
+            "all_partitions_read": true,
+            "extraction_cnpj_count": null,
+            "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          "partitions": [
+            "vw_4_divulgacao_autos_infracao_"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "pgfn": {
+      "cnpj": "02341467000120",
+      "status": "validated",
+      "record_count": 15,
+      "snapshots": [
+        {
+          "dataset": "pgfn_sida",
+          "source": "PGFN — dívida ativa SIDA",
+          "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+          "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+          "reference_date": "2026-09-30",
+          "reference_label": "3º trimestre de 2026; partições 202609",
+          "collected_at": "2026-12-17T17:57:03.598921+00:00",
+          "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+          "mode": "integrated",
+          "rows_read": 49617572,
+          "records": 177802,
+          "invalid_or_non_company_documents": 0,
+          "coverage": {
+            "cnpjs": [
+              "02341467000120"
+            ],
+            "all_partitions_read": true,
+            "extraction_cnpj_count": 32083,
+            "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+          },
+          "partitions": [
+            "arquivo_lai_SIDA_1_202609.csv",
+            "arquivo_lai_SIDA_2_202609.csv",
+            "arquivo_lai_SIDA_3_202609.csv",
+            "arquivo_lai_SIDA_4_202609.csv",
+            "arquivo_lai_SIDA_5_202609.csv",
+            "arquivo_lai_SIDA_6_202609.csv"
+          ]
+        },
+        {
+          "dataset": "pgfn_previdenciario",
+          "source": "PGFN — dívida ativa previdenciária",
+          "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+          "reference_date": "2026-09-30",
+          "reference_label": "3º trimestre de 2026; partições 202609",
+          "collected_at": "2026-12-17T17:56:40.914544+00:00",
+          "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+          "mode": "integrated",
+          "rows_read": 3397082,
+          "records": 15062,
+          "invalid_or_non_company_documents": 0,
+          "coverage": {
+            "cnpjs": [
+              "02341467000120"
+            ],
+            "all_partitions_read": true,
+            "extraction_cnpj_count": 32083,
+            "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+          },
+          "partitions": [
+            "arquivo_lai_PREV_-1_202609.csv",
+            "arquivo_lai_PREV_1_202609.csv",
+            "arquivo_lai_PREV_2_202609.csv",
+            "arquivo_lai_PREV_3_202609.csv",
+            "arquivo_lai_PREV_4_202609.csv",
+            "arquivo_lai_PREV_5_202609.csv",
+            "arquivo_lai_PREV_6_202609.csv"
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "ibama": {
+      "source": "Ibama — autos de infração",
+      "cnpj": "07345440000120",
+      "status": "validated",
+      "consulted_at": "2026-12-17T17:54:33.590717+00:00",
+      "record_count": 1,
+      "reason": null,
+      "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+      "snapshots": [
+        {
+          "dataset": "ibama",
+          "source": "Ibama — autos de infração",
+          "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+          "reference_date": "2026-12-16",
+          "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+          "collected_at": "2026-12-17T17:54:33.590717+00:00",
+          "sha256": "fbd76dcc5f2cb8c60157d030f646ffe57723f4661635a4f80cfd7c0962382088",
+          "mode": "integrated",
+          "coverage": {
+            "cnpjs": [
+              "07345440000120"
+            ],
+            "all_partitions_read": true,
+            "where": "cpf_cnpj_infrator IN ('07345440000120','07.345.440/0001-20')",
+            "layer": "autos_de_infracao_p",
+            "source_features": 1,
+            "identical_duplicates_removed": 0
+          }
+        }
+      ],
+      "records": [
+        {
+          "dataset": "ibama",
+          "cnpj": "07345440000120",
+          "record_id": "1092",
+          "auto_sequence": 691556,
+          "series": "A",
+          "status": "Lavrado",
+          "administrative_status": null,
+          "cancelled": "N",
+          "amount_cents": 693200,
+          "date": "1980-02-08T03:00:00+00:00",
+          "description": "RECEBIMENTO DE MADEIRA SEM A COBERTURA DA GUIA FLORESTAL",
+          "municipality": "FORTALEZA",
+          "uf": "CE",
+          "process": "02007000101198021"
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "pilot_supplier_checks": {
+    "33927528000160": {
+      "icmbio": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+            "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+            "reference_date": null,
+            "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+            "collected_at": "2026-12-17T17:49:31.566265+00:00",
+            "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+            "mode": "integrated",
+            "rows_read": 42560,
+            "records": 3019,
+            "invalid_or_non_company_documents": 39541,
+            "coverage": {
+              "cnpjs": null,
+              "all_partitions_read": true,
+              "extraction_cnpj_count": null,
+              "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+            },
+            "partitions": [
+              "vw_4_divulgacao_autos_infracao_"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      },
+      "pgfn": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "pgfn_sida",
+            "source": "PGFN — dívida ativa SIDA",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:57:03.598921+00:00",
+            "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+            "mode": "integrated",
+            "rows_read": 49617572,
+            "records": 177802,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "33927528000160"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_SIDA_1_202609.csv",
+              "arquivo_lai_SIDA_2_202609.csv",
+              "arquivo_lai_SIDA_3_202609.csv",
+              "arquivo_lai_SIDA_4_202609.csv",
+              "arquivo_lai_SIDA_5_202609.csv",
+              "arquivo_lai_SIDA_6_202609.csv"
+            ]
+          },
+          {
+            "dataset": "pgfn_previdenciario",
+            "source": "PGFN — dívida ativa previdenciária",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:56:40.914544+00:00",
+            "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+            "mode": "integrated",
+            "rows_read": 3397082,
+            "records": 15062,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "33927528000160"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_PREV_-1_202609.csv",
+              "arquivo_lai_PREV_1_202609.csv",
+              "arquivo_lai_PREV_2_202609.csv",
+              "arquivo_lai_PREV_3_202609.csv",
+              "arquivo_lai_PREV_4_202609.csv",
+              "arquivo_lai_PREV_5_202609.csv",
+              "arquivo_lai_PREV_6_202609.csv"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      }
+    },
+    "29813266000135": {
+      "icmbio": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+            "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+            "reference_date": null,
+            "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+            "collected_at": "2026-12-17T17:49:31.566265+00:00",
+            "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+            "mode": "integrated",
+            "rows_read": 42560,
+            "records": 3019,
+            "invalid_or_non_company_documents": 39541,
+            "coverage": {
+              "cnpjs": null,
+              "all_partitions_read": true,
+              "extraction_cnpj_count": null,
+              "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+            },
+            "partitions": [
+              "vw_4_divulgacao_autos_infracao_"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      },
+      "pgfn": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "pgfn_sida",
+            "source": "PGFN — dívida ativa SIDA",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:57:03.598921+00:00",
+            "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+            "mode": "integrated",
+            "rows_read": 49617572,
+            "records": 177802,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "29813266000135"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_SIDA_1_202609.csv",
+              "arquivo_lai_SIDA_2_202609.csv",
+              "arquivo_lai_SIDA_3_202609.csv",
+              "arquivo_lai_SIDA_4_202609.csv",
+              "arquivo_lai_SIDA_5_202609.csv",
+              "arquivo_lai_SIDA_6_202609.csv"
+            ]
+          },
+          {
+            "dataset": "pgfn_previdenciario",
+            "source": "PGFN — dívida ativa previdenciária",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:56:40.914544+00:00",
+            "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+            "mode": "integrated",
+            "rows_read": 3397082,
+            "records": 15062,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "29813266000135"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_PREV_-1_202609.csv",
+              "arquivo_lai_PREV_1_202609.csv",
+              "arquivo_lai_PREV_2_202609.csv",
+              "arquivo_lai_PREV_3_202609.csv",
+              "arquivo_lai_PREV_4_202609.csv",
+              "arquivo_lai_PREV_5_202609.csv",
+              "arquivo_lai_PREV_6_202609.csv"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      }
+    },
+    "10951191000120": {
+      "icmbio": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+            "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+            "reference_date": null,
+            "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+            "collected_at": "2026-12-17T17:49:31.566265+00:00",
+            "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+            "mode": "integrated",
+            "rows_read": 42560,
+            "records": 3019,
+            "invalid_or_non_company_documents": 39541,
+            "coverage": {
+              "cnpjs": null,
+              "all_partitions_read": true,
+              "extraction_cnpj_count": null,
+              "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+            },
+            "partitions": [
+              "vw_4_divulgacao_autos_infracao_"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      },
+      "pgfn": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "pgfn_sida",
+            "source": "PGFN — dívida ativa SIDA",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:57:03.598921+00:00",
+            "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+            "mode": "integrated",
+            "rows_read": 49617572,
+            "records": 177802,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "10951191000120"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_SIDA_1_202609.csv",
+              "arquivo_lai_SIDA_2_202609.csv",
+              "arquivo_lai_SIDA_3_202609.csv",
+              "arquivo_lai_SIDA_4_202609.csv",
+              "arquivo_lai_SIDA_5_202609.csv",
+              "arquivo_lai_SIDA_6_202609.csv"
+            ]
+          },
+          {
+            "dataset": "pgfn_previdenciario",
+            "source": "PGFN — dívida ativa previdenciária",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:56:40.914544+00:00",
+            "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+            "mode": "integrated",
+            "rows_read": 3397082,
+            "records": 15062,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "10951191000120"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_PREV_-1_202609.csv",
+              "arquivo_lai_PREV_1_202609.csv",
+              "arquivo_lai_PREV_2_202609.csv",
+              "arquivo_lai_PREV_3_202609.csv",
+              "arquivo_lai_PREV_4_202609.csv",
+              "arquivo_lai_PREV_5_202609.csv",
+              "arquivo_lai_PREV_6_202609.csv"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      }
+    },
+    "32731094000165": {
+      "icmbio": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+            "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+            "reference_date": null,
+            "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+            "collected_at": "2026-12-17T17:49:31.566265+00:00",
+            "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+            "mode": "integrated",
+            "rows_read": 42560,
+            "records": 3019,
+            "invalid_or_non_company_documents": 39541,
+            "coverage": {
+              "cnpjs": null,
+              "all_partitions_read": true,
+              "extraction_cnpj_count": null,
+              "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+            },
+            "partitions": [
+              "vw_4_divulgacao_autos_infracao_"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      },
+      "pgfn": {
+        "status": "validated",
+        "record_count": 5,
+        "snapshots": [
+          {
+            "dataset": "pgfn_sida",
+            "source": "PGFN — dívida ativa SIDA",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:57:03.598921+00:00",
+            "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+            "mode": "integrated",
+            "rows_read": 49617572,
+            "records": 177802,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "32731094000165"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_SIDA_1_202609.csv",
+              "arquivo_lai_SIDA_2_202609.csv",
+              "arquivo_lai_SIDA_3_202609.csv",
+              "arquivo_lai_SIDA_4_202609.csv",
+              "arquivo_lai_SIDA_5_202609.csv",
+              "arquivo_lai_SIDA_6_202609.csv"
+            ]
+          },
+          {
+            "dataset": "pgfn_previdenciario",
+            "source": "PGFN — dívida ativa previdenciária",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:56:40.914544+00:00",
+            "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+            "mode": "integrated",
+            "rows_read": 3397082,
+            "records": 15062,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "32731094000165"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_PREV_-1_202609.csv",
+              "arquivo_lai_PREV_1_202609.csv",
+              "arquivo_lai_PREV_2_202609.csv",
+              "arquivo_lai_PREV_3_202609.csv",
+              "arquivo_lai_PREV_4_202609.csv",
+              "arquivo_lai_PREV_5_202609.csv",
+              "arquivo_lai_PREV_6_202609.csv"
+            ]
+          }
+        ],
+        "records": [
+          {
+            "record_id": "4062600955453",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - CSLL",
+            "sued": "NAO",
+            "amount_cents": 36494,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4022600665006",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - IRPJ",
+            "sued": "NAO",
+            "amount_cents": 60825,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4062600955534",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - COFINS",
+            "sued": "NAO",
+            "amount_cents": 38016,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4042207696389",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "19/12/2022",
+            "status": "ATIVA A SER AJUIZADA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "R D ATIVA - SIMP NAC - MEI",
+            "sued": "NAO",
+            "amount_cents": 306548,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4042401953782",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "19/02/2024",
+            "status": "ATIVA A SER AJUIZADA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "R D ATIVA - SIMP NAC - MEI",
+            "sued": "NAO",
+            "amount_cents": 145222,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          }
+        ],
+        "truncated": false
+      }
+    },
+    "56935958000129": {
+      "icmbio": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+            "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+            "reference_date": null,
+            "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+            "collected_at": "2026-12-17T17:49:31.566265+00:00",
+            "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+            "mode": "integrated",
+            "rows_read": 42560,
+            "records": 3019,
+            "invalid_or_non_company_documents": 39541,
+            "coverage": {
+              "cnpjs": null,
+              "all_partitions_read": true,
+              "extraction_cnpj_count": null,
+              "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+            },
+            "partitions": [
+              "vw_4_divulgacao_autos_infracao_"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      },
+      "pgfn": {
+        "status": "validated",
+        "record_count": 0,
+        "snapshots": [
+          {
+            "dataset": "pgfn_sida",
+            "source": "PGFN — dívida ativa SIDA",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:57:03.598921+00:00",
+            "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+            "mode": "integrated",
+            "rows_read": 49617572,
+            "records": 177802,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "56935958000129"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_SIDA_1_202609.csv",
+              "arquivo_lai_SIDA_2_202609.csv",
+              "arquivo_lai_SIDA_3_202609.csv",
+              "arquivo_lai_SIDA_4_202609.csv",
+              "arquivo_lai_SIDA_5_202609.csv",
+              "arquivo_lai_SIDA_6_202609.csv"
+            ]
+          },
+          {
+            "dataset": "pgfn_previdenciario",
+            "source": "PGFN — dívida ativa previdenciária",
+            "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+            "reference_date": "2026-09-30",
+            "reference_label": "3º trimestre de 2026; partições 202609",
+            "collected_at": "2026-12-17T17:56:40.914544+00:00",
+            "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+            "mode": "integrated",
+            "rows_read": 3397082,
+            "records": 15062,
+            "invalid_or_non_company_documents": 0,
+            "coverage": {
+              "cnpjs": [
+                "56935958000129"
+              ],
+              "all_partitions_read": true,
+              "extraction_cnpj_count": 32083,
+              "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+            },
+            "partitions": [
+              "arquivo_lai_PREV_-1_202609.csv",
+              "arquivo_lai_PREV_1_202609.csv",
+              "arquivo_lai_PREV_2_202609.csv",
+              "arquivo_lai_PREV_3_202609.csv",
+              "arquivo_lai_PREV_4_202609.csv",
+              "arquivo_lai_PREV_5_202609.csv",
+              "arquivo_lai_PREV_6_202609.csv"
+            ]
+          }
+        ],
+        "records": [],
+        "truncated": false
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-17T02:54:36.541405+00:00",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "mode": "real_domain_without_llm",
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "e5b3bc0c4f4820b5bdf0ca038e36480c0953e46dafbec3b8ef95b720d30f245f",
+      "bfa7eef327daf320a15cff1df2634d1ea821723f4baa6bc01dd41388a2fd7be4",
+      "5f2c15a009ffa2ff41cca26c2e101ebf83225bcf003404c824a29ac6c8650896",
+      "57bae672621987234ba90ecc594720b0693b0f550fd2241d552f0df69ba149c9"
+    ]
+  },
+  "profiles": 5,
+  "edges": 13,
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "unavailable"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "unavailable"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "unavailable"
+    }
+  },
+  "limitation": "Piloto determinístico, sem aprovação humana ou modelo real; Supabase não configurado."
+}

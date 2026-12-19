@@ -1,0 +1,50 @@
+{
+  "clean_copy": true,
+  "credentials_copied": false,
+  "records": [
+    {
+      "command": [
+        "devbox",
+        "run",
+        "setup"
+      ],
+      "exit_code": 0,
+      "seconds": 10.91,
+      "stdout_tail": "Virtual environment directory doesn't exist. Creating new one...\n{\n    'hash': '7a9e0ec1d0bcb9e1525dbb6e7a36c0ac1d9a676819298b0cc8de6bde83787b1e',\n    'rows': 12,\n    'unchanged': False\n}\n",
+      "stderr_tail": " pymysql==1.2.4\n + pytest==9.2.0\n + pytest-asyncio==1.5.0\n + python-dateutil==4.0.0\n + python-dotenv==1.2.4\n + python-multipart==0.0.34\n + pyyaml==6.0.5\n + pyzmq==27.3.0\n + realtime==2.34.2\n + referencing==0.37.0\n + regex==2026.12.10\n + reportlab==5.1.3\n + requests==2.34.2\n + requests-toolbelt==1.0.0\n + rich==15.0.0\n + rpds-py==2026.9.1\n + ruff==0.17.7\n + shellingham==1.5.4\n + sniffio==1.3.1\n + sqlalchemy==2.1.10\n + sqlite-vec==0.1.9\n + sse-starlette==3.8.0\n + stack-data==0.6.3\n + starlette==1.10.0\n + storage3==2.34.2\n + streamlit==1.68.0\n + supabase==2.34.2\n + supabase-auth==2.34.2\n + supabase-functions==2.34.2\n + tenacity==9.2.1\n + tiktoken==0.14.0\n + tornado==6.6.2\n + traitlets==5.16.1\n + truststore==0.10.5\n + typer==0.29.4\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + tzdata==2026.6\n + urllib3==2.8.1\n + uuid-utils==0.20.0\n + uvicorn==0.58.0\n + watchdog==7.1.1\n + wcwidth==0.9.6\n + websockets==15.0.1\n + wrapt==2.5.2\n + xxhash==4.1.0\n + yarl==1.25.1\n + zstandard==0.26.0\n"
+    },
+    {
+      "command": [
+        "devbox",
+        "run",
+        "test"
+      ],
+      "exit_code": 0,
+      "seconds": 27.69,
+      "stdout_tail": "........................................................................ [ 48%]\n........................................................................ [ 96%]\n.....                                                                    [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py:119\n  /tmp/mapa-devbox-4pa_sdzg/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py:119: DeprecationWarning: Legacy A2A tracing is deprecated and will be removed soon. Use a2a.plugins.otel.OpenTelemetryPlugin, or set OTEL_INSTRUMENTATION_A2A_SDK_ENABLED=false.\n    warnings.warn(\n\ntests/test_serving.py: 12 warnings\n  /tmp/mapa-devbox-4pa_sdzg/.venv/lib/python3.12/site-packages/langserve/api_handler.py:302: PydanticDeprecatedSince211: Accessing the 'model_fields' attribute on the instance is deprecated. Instead, you should access this attribute from the model class. Deprecated in Pydantic V2.11 to be removed in V3.0.\n    for fieldname in model.model_fields.keys()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n149 passed, 13 warnings in 24.16s\n",
+      "stderr_tail": "Info: New devbox available: 0.18.4 -> v0.23.1. Please run `devbox version update`.\nInfo: Running script \"test\" on /tmp/mapa-devbox-4pa_sdzg\n"
+    },
+    {
+      "command": [
+        "devbox",
+        "run",
+        "lint"
+      ],
+      "exit_code": 0,
+      "seconds": 0.21,
+      "stdout_tail": "All checks passed!\n",
+      "stderr_tail": "Info: New devbox available: 0.18.4 -> v0.23.1. Please run `devbox version update`.\nInfo: Running script \"lint\" on /tmp/mapa-devbox-4pa_sdzg\n"
+    },
+    {
+      "command": [
+        "devbox",
+        "run",
+        "demo"
+      ],
+      "exit_code": 0,
+      "http_streamlit_health": true,
+      "log_tail": "Info: New devbox available: 0.18.4 -> v0.23.1. Please run `devbox version update`.\nInfo: Running script \"demo\" on /tmp/mapa-devbox-4pa_sdzg\n2026-12-19 11:32:20.444 Uvicorn server started on 127.0.0.1:53895\n\n  You can now view your Streamlit app in your browser.\n\n  URL: http://127.0.0.1:53895\n\n  Stopping...\n  Stopping...\n"
+    }
+  ],
+  "success": true
+}

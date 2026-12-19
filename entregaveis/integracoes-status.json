@@ -1,0 +1,43 @@
+{
+  "scope": "Latest credential smoke test supersedes earlier authentication failures; no credential values stored",
+  "model": {
+    "attempted": true,
+    "success": true,
+    "model": "gpt-4o-mini",
+    "embeddings_success": true,
+    "integrated_pilot_executed": true
+  },
+  "langsmith": {
+    "attempted": true,
+    "success": true,
+    "projects_read": true,
+    "datasets_read": true,
+    "production_traces_verified": false,
+    "integrated_local_trace_verified": true,
+    "integrated_trace_id": "01a284eb-32f0-75c7-98c1-50193417c80f"
+  },
+  "supabase": {
+    "configured_in_authorized_file": true,
+    "authentication_success": true,
+    "migration_applied": true,
+    "documents_loaded": 28,
+    "retrieval_executed": true,
+    "validated_queries": 3,
+    "vector_dimensions": 1536,
+    "row_level_security": true,
+    "rpc_service_only": true,
+    "evidence": "supabase-validacao.json"
+  },
+  "docker": {
+    "socket_access": false,
+    "sudo_without_password": false
+  },
+  "human_checkpoint": {
+    "thread": "real-pilot-20261217-165215",
+    "actual_decision_recorded": false,
+    "verdict": "CORRECT"
+  },
+  "personal_video": {
+    "recorded": false
+  }
+}

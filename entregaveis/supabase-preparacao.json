@@ -1,0 +1,7 @@
+{
+  "authentication_http_status": 200,
+  "documents_table_available": false,
+  "match_documents_available": false,
+  "management_access_configured": false,
+  "database_url_configured": false
+}

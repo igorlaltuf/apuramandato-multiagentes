@@ -1,0 +1,334 @@
+{
+  "created_at": "2026-12-19T03:02:13.898576+00:00",
+  "original_request_id": "565d329e-ae31-4eff-9ab8-a97231c3d3a7",
+  "thread_id": "inc008-fixed-e1e458daa4e3",
+  "question": "Os 5 maiores fornecedores da Tabata tem divida com a uniao?",
+  "original_scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": null,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "environment": "integrated_local",
+  "human_approval_generated": false,
+  "status": "awaiting_review",
+  "resolved_scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 5,
+    "version": 1
+  },
+  "request_resolution": {
+    "status": "resolved",
+    "original_scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": null,
+      "cnpjs": [],
+      "category": null,
+      "limit": 5,
+      "enrich_limit": 3,
+      "version": 1
+    },
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [],
+      "category": null,
+      "limit": 5,
+      "enrich_limit": 5,
+      "version": 1
+    },
+    "deputy_candidates": [
+      {
+        "id": 204534,
+        "name": "Tabata Amaral"
+      }
+    ],
+    "required_sources": [
+      "pgfn"
+    ],
+    "required_research_count": 5,
+    "changes": [
+      "Deputado identificado no catálogo CEAP: Tabata Amaral, ID 204534.",
+      "Pesquisa ampliada para 5 fornecedores para atender às bases pedidas."
+    ],
+    "questions": []
+  },
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "2d26c979965e597bc26a26fc26fa98c7d11b1a35b79e59b7443e21237f675d18",
+      "cf1a8ee094f14f2e44c7c145675a31f6d7a0ab2f116cfbb5bf392e190edf042a",
+      "b51aee0d4c9f5e186aa4a3dec12a562f8ef445d2a8050a48f8ae6bfda1fd2562",
+      "35f364aea07a73c4d4050120c37d14b9935c09cc57521f03e999f4b96e57bcc2",
+      "16bb6de748e55d75af48e744bf502b2de68fd3f3bafe80b09ed606cbf7d04c35"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "2d26c979965e597bc26a26fc26fa98c7d11b1a35b79e59b7443e21237f675d18",
+      "cf1a8ee094f14f2e44c7c145675a31f6d7a0ab2f116cfbb5bf392e190edf042a",
+      "b51aee0d4c9f5e186aa4a3dec12a562f8ef445d2a8050a48f8ae6bfda1fd2562",
+      "16bb6de748e55d75af48e744bf502b2de68fd3f3bafe80b09ed606cbf7d04c35",
+      "35f364aea07a73c4d4050120c37d14b9935c09cc57521f03e999f4b96e57bcc2"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "O candidato corretamente informa que a ausência de registros de dívida ativa não certifica regularidade, e que a presença de inscrições não comprova irregularidade na despesa parlamentar.",
+      "As limitações das fontes e escopo das consultas estão explicitadas de forma adequada."
+    ],
+    "packet_hash": "81dee4a5dca6104b82e13be6d2426179b9506039c8763fdadf57daf27fd06ece",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "dossier_hash": "bd07c755105219108e1867507c3d75768dc4e2342f0b442e54d5264c2f4c46a8",
+  "profiles": [
+    {
+      "name": "SJR IMOVEIS LTDA",
+      "cnpj": "33927528000160",
+      "selected_deputy_cents": 12531790,
+      "pgfn": {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-19T03:02:35.534872+00:00",
+        "record_count": 0,
+        "records": [],
+        "truncated": false,
+        "evidence_ids": [
+          "2d26c979965e597bc26a26fc26fa98c7d11b1a35b79e59b7443e21237f675d18"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    },
+    {
+      "name": "FAROL CONSULTORIA EM PUBLICIDADE LTDA",
+      "cnpj": "29813266000135",
+      "selected_deputy_cents": 10300000,
+      "pgfn": {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-19T03:02:38.077473+00:00",
+        "record_count": 0,
+        "records": [],
+        "truncated": false,
+        "evidence_ids": [
+          "cf1a8ee094f14f2e44c7c145675a31f6d7a0ab2f116cfbb5bf392e190edf042a"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    },
+    {
+      "name": "HUEVOS PRODUCAO E ASSESSORIA LTDA",
+      "cnpj": "10951191000120",
+      "selected_deputy_cents": 9433355,
+      "pgfn": {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-19T03:02:40.394568+00:00",
+        "record_count": 0,
+        "records": [],
+        "truncated": false,
+        "evidence_ids": [
+          "b51aee0d4c9f5e186aa4a3dec12a562f8ef445d2a8050a48f8ae6bfda1fd2562"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    },
+    {
+      "name": "ASHLLEY KAROLYNE SANTANA DE MELO",
+      "cnpj": "32731094000165",
+      "selected_deputy_cents": 6140000,
+      "pgfn": {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "records_found",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-19T03:02:42.851391+00:00",
+        "record_count": 5,
+        "records": [
+          {
+            "record_id": "4062600955453",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - CSLL",
+            "sued": "NAO",
+            "amount_cents": 36494,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4022600665006",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - IRPJ",
+            "sued": "NAO",
+            "amount_cents": 60825,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4062600955534",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "18/05/2026",
+            "status": "ATIVA EM COBRANCA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "Receita da dívida ativa - COFINS",
+            "sued": "NAO",
+            "amount_cents": 38016,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4042207696389",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "19/12/2022",
+            "status": "ATIVA A SER AJUIZADA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "R D ATIVA - SIMP NAC - MEI",
+            "sued": "NAO",
+            "amount_cents": 306548,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          },
+          {
+            "record_id": "4042401953782",
+            "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+            "date": "19/02/2024",
+            "status": "ATIVA A SER AJUIZADA",
+            "status_type": "Em cobrança",
+            "uf": "PE",
+            "debtor_role": "PRINCIPAL",
+            "credit_type": "R D ATIVA - SIMP NAC - MEI",
+            "sued": "NAO",
+            "amount_cents": 145222,
+            "cnpj": "32731094000165",
+            "dataset": "pgfn_sida",
+            "partition": "arquivo_lai_SIDA_5_202609.csv"
+          }
+        ],
+        "truncated": false,
+        "evidence_ids": [
+          "16bb6de748e55d75af48e744bf502b2de68fd3f3bafe80b09ed606cbf7d04c35"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    },
+    {
+      "name": "LFMB SERVIÇOS DE COMUNICAÇÃO LTDA",
+      "cnpj": "56935958000129",
+      "selected_deputy_cents": 5320500,
+      "pgfn": {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-19T03:02:46.696111+00:00",
+        "record_count": 0,
+        "records": [],
+        "truncated": false,
+        "evidence_ids": [
+          "35f364aea07a73c4d4050120c37d14b9935c09cc57521f03e999f4b96e57bcc2"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    }
+  ],
+  "direct_answers": [
+    "PGFN — SJR IMOVEIS LTDA: nenhum registro encontrado na cobertura consultada (referência 2026-09-30). Esse resultado não certifica regularidade nem situação atual.",
+    "PGFN — FAROL CONSULTORIA EM PUBLICIDADE LTDA: nenhum registro encontrado na cobertura consultada (referência 2026-09-30). Esse resultado não certifica regularidade nem situação atual.",
+    "PGFN — HUEVOS PRODUCAO E ASSESSORIA LTDA: nenhum registro encontrado na cobertura consultada (referência 2026-09-30). Esse resultado não certifica regularidade nem situação atual.",
+    "PGFN — ASHLLEY KAROLYNE SANTANA DE MELO: 5 registros encontrados na exportação de dívida ativa da União (referência 2026-09-30); conferir situação e tipo de devedor em cada inscrição. Isso não comprova irregularidade na despesa parlamentar nem situação atual.",
+    "PGFN — LFMB SERVIÇOS DE COMUNICAÇÃO LTDA: nenhum registro encontrado na cobertura consultada (referência 2026-09-30). Esse resultado não certifica regularidade nem situação atual."
+  ],
+  "coordination": {
+    "step": 1,
+    "trajectory": 1,
+    "issues": [],
+    "trajectory_issues": []
+  },
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28c3f-fe8a-7111-aa9d-9d896b591cc2?poll=true",
+  "remote_trace_verified": true
+}

@@ -1,0 +1,2190 @@
+{
+  "instruction": "Apure os dois maiores fornecedores de Julio Arcoverde, ID 66385, na CEAP de 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+  "scope": {
+    "years": [
+      2025
+    ],
+    "deputy_id": 66385,
+    "cnpjs": [],
+    "category": null,
+    "limit": 2,
+    "enrich_limit": 2,
+    "version": 1
+  },
+  "route": {
+    "action": "investigate",
+    "resource": "supplier",
+    "rationale": "O pedido envolve a apuração de informações sobre fornecedores específicos, incluindo dados financeiros e de cadastro, dentro do domínio da CEAP."
+  },
+  "next": "human",
+  "analysis": {
+    "operations": [
+      {
+        "purpose": "ranking",
+        "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?) AND deputy_id=? AND valid_cnpj(cnpj)=1 GROUP BY cnpj  ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+        "parameters": [
+          2025,
+          66385,
+          2
+        ]
+      },
+      {
+        "purpose": "ceap_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?)",
+        "parameters": [
+          2025
+        ]
+      },
+      {
+        "purpose": "deputy_denominator",
+        "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?) AND deputy_id=?",
+        "parameters": [
+          2025,
+          66385
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2025,
+          "10667670000110"
+        ]
+      },
+      {
+        "purpose": "supplier_details",
+        "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+        "parameters": [
+          2025,
+          "21088004000143"
+        ]
+      }
+    ],
+    "ranking": [
+      {
+        "cnpj": "10667670000110",
+        "name": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+        "ranking_cents": 12630000,
+        "deputies": 1
+      },
+      {
+        "cnpj": "21088004000143",
+        "name": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+        "ranking_cents": 8700000,
+        "deputies": 1
+      }
+    ],
+    "profiles": [
+      {
+        "cnpj": "10667670000110",
+        "name": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+        "total_cents": 15170000,
+        "annual": {
+          "2025": 15170000
+        },
+        "categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 15170000
+        },
+        "deputy_totals": {
+          "66385": 12630000,
+          "234406": 2540000
+        },
+        "selected_deputy_cents": 12630000,
+        "selected_annual": {
+          "2025": 12630000
+        },
+        "selected_categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 12630000
+        },
+        "deputy_denominator_cents": 42459855,
+        "ceap_denominator_cents": 24034747845,
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      },
+      {
+        "cnpj": "21088004000143",
+        "name": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+        "total_cents": 20793000,
+        "annual": {
+          "2025": 20793000
+        },
+        "categories": {
+          "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 20793000
+        },
+        "deputy_totals": {
+          "66385": 8700000,
+          "220688": 10440000,
+          "234406": 1653000
+        },
+        "selected_deputy_cents": 8700000,
+        "selected_annual": {
+          "2025": 8700000
+        },
+        "selected_categories": {
+          "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 8700000
+        },
+        "deputy_denominator_cents": 42459855,
+        "ceap_denominator_cents": 24034747845,
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados?"
+        ]
+      }
+    ],
+    "payments": [
+      {
+        "deputy_id": "66385",
+        "deputy_name": "Julio Arcoverde",
+        "cnpj": "10667670000110",
+        "amount_cents": 12630000
+      },
+      {
+        "deputy_id": "234406",
+        "deputy_name": "Elmano Férrer",
+        "cnpj": "10667670000110",
+        "amount_cents": 2540000
+      },
+      {
+        "deputy_id": "66385",
+        "deputy_name": "Julio Arcoverde",
+        "cnpj": "21088004000143",
+        "amount_cents": 8700000
+      },
+      {
+        "deputy_id": "220688",
+        "deputy_name": "Dr. Francisco",
+        "cnpj": "21088004000143",
+        "amount_cents": 10440000
+      },
+      {
+        "deputy_id": "234406",
+        "deputy_name": "Elmano Férrer",
+        "cnpj": "21088004000143",
+        "amount_cents": 1653000
+      }
+    ],
+    "ceap_total_cents": 24034747845,
+    "deputy_total_cents": 42459855,
+    "coverage": {
+      "2025": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "snapshots": [
+      "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21"
+    ],
+    "mode": "integrated",
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ]
+  },
+  "research": {
+    "10667670000110": {
+      "company": {
+        "status": "validated",
+        "cnpj": "10667670000110",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:29:29.999062+00:00",
+        "name": "LELEKA PRODUCOES E LOCACOES LTDA",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [
+          {
+            "name": "ALEX ANDRADE LOPES",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          }
+        ],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "10667670000110",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.430680294654693
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420534145756007
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420056665213295
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "10667670000110",
+          "consulted_at": "2026-12-17T22:29:31.957071+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:29:31.957071+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "10667670000110"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('10667670000110','10.667.670/0001-10')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "10667670000110",
+          "consulted_at": "2026-12-17T22:29:31.708395+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "10667670000110",
+          "consulted_at": "2026-12-17T22:29:31.712093+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "10667670000110"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "10667670000110"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    },
+    "21088004000143": {
+      "company": {
+        "status": "validated",
+        "cnpj": "21088004000143",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "consulted_at": "2026-12-17T22:29:33.150587+00:00",
+        "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+        "establishment_type": 1,
+        "qsa_available": true,
+        "qsa": [
+          {
+            "name": "DANIELA ROBERTA DUARTE DA CUNHA",
+            "role": "Sócio-Administrador",
+            "identity_confirmed": false
+          },
+          {
+            "name": "SERVFAZ SERVICOS DE MAO DE OBRA LTDA",
+            "role": "Sócio",
+            "identity_confirmed": false
+          }
+        ],
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      "sanctions": {
+        "status": "validated",
+        "cnpj": "21088004000143",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "snapshot_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b",
+        "reference_date": "2026-11-13",
+        "records": [],
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      "documents": {
+        "status": "validated",
+        "backend": "supabase_pgvector",
+        "documents": [
+          {
+            "id": "fc70e4238357ecd2ef9967176cd1106f004e8825ecd4e13464527e2f2fa1fc56",
+            "content": "esponsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.\n\n§ 11. O reembolso da despesa mencionado no parágrafo anterior não implica manifestação da Casa quanto à observância de normas eleitorais, nem quanto à tipicidade ou ilicitude.\n\n§ 12. A apresentação da documentação comprobatória do gasto disciplinado pela Cota de que trata este Ato dar-se-á no prazo máximo de noventa dias após o fornecimento do produto ou serviço.\n\n§ 13. Não se admitirá a utilização da Cota para ressarcimento de despesas relativas a: (Parágrafo com redação dada pelo Ato da Mesa nº 102, de 2/10/2019)\n\nI) bem fornecido ou serviço prestado por empresa ou entidade cujo proprietário ou detentor de qualquer participação seja o Deputado ou respectivo parente até o terceiro grau ou servidor da Câmara dos Deputados, em exercício ou até seis meses após sua exoneração ou desligamento, independentemente do quadro ou categoria que integre ou que tenha integrado; (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\nII) locação ou fretamento em que figure como locador ou assemelhado empresa, entidade ou pessoa mencionada no inciso I deste parágrafo. (Inciso acrescido pelo Ato da Mesa nº 102, de 2/10/2019)\n\n§ 14. Cumpridas as formalidades previstas no art. 228 do Regimento Interno da Câmara dos Deputados, o reembolso das despesas com passagens aéreas, no interesse do mandato parlamentar, poderá ser custeado com recursos da Cota, mediante autorização prévia do Terceiro-Secretário.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.430680294654693
+          },
+          {
+            "id": "41b905ce6faab90e18fba0055687f474bd00d7149cd92d15bc55f5334ae2465e",
+            "content": "requisitos estabelecidos no Decreto n. 10.278, de 18 de março de 2020; (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\nIV - os documentos físicos originais deverão permanecer sob a guarda dos respectivos beneficiários pelo prazo mínimo de 5 (cinco) anos, contados da data do pedido de ressarcimento. (Inciso acrescido pelo Ato da Mesa nº 240, de 13/6/2022, em vigor em 1º/8/2022)\n\n§ 3º O documento a que se refere o parágrafo anterior deverá estar isento de rasuras, acréscimos, emendas ou entrelinhas, além de datado e discriminado por item de serviço prestado ou material fornecido, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa, podendo ser:\n\nI - nota fiscal hábil segundo a natureza da operação, emitida dentro da validade;\n\nII - recibo devidamente assinado, contendo identificação e endereço completos do beneficiário do pagamento e discriminação da despesa, no caso de pessoa jurídica comprovadamente isenta da obrigação de emitir documento fiscal; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIII - bilhete de passagem; (Inciso com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\nIV - recibo de pessoa física, nas seguintes hipóteses:\n\na) locação de imóvel prevista na alínea a do inciso IV do art. 2º;\n\nb) locação ou fretamento de aeronaves ou embarcações, acrescido, no primeiro caso, do certificado de propriedade da aeronave;",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420534145756007
+          },
+          {
+            "id": "e4511cc472dbdfbd0a04080b9c1e2009e99ccadd0bf251dbd9192cd8b33774da",
+            "content": "12)\n\nI - os registros dos comprovantes de despesa, relacionados em requerimento padrão; (Inciso com redação dada pelo Ato da Mesa nº 45, de 16/7/2012)\n\nII - as imagens digitalizadas dos respectivos comprovantes, bem como dos documentos de que tratam os incisos I e IV do § 18 deste artigo, para fins de publicação no Portal da Câmara dos Deputados, ressalvadas as hipóteses legais de sigilo. (Inciso com redação dada pelo Ato da Mesa nº 48, de 3/9/2015)\n\n§ 8º No caso de locação ou fretamento de aeronaves de que trata a alínea a do inciso VIII do art. 2º, o documento fiscal apresentado deverá especificar o trecho e o período do voo, bem como o prefixo da aeronave empregada. (Parágrafo com redação dada pelo Ato da Mesa nº 112, de 15/10/2013, publicado no DCD, Supl., em 16/10/2013, em vigor 30 dias após a publicação)\n\n§ 9º Não será objeto de ressarcimento a despesa efetuada com aquisição de material permanente, de acordo com os critérios definidos no inciso III do art. 4º do Ato da Mesa n º 63, de 1997, nem de gêneros alimentícios.\n\n§ 10. A Coordenação de Gestão de Cota Parlamentar do Departamento de Finanças, Orçamento e Contabilidade fiscalizará os gastos apenas no que respeita à regularidade fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao Deputado responsabilizar-se pela compatibilidade do objeto do gasto com a legislação, fato que o parlamentar atestará expressamente mediante declaração escrita.",
+            "metadata": {
+              "source": "https://www2.camara.leg.br/legin/int/atomes/2009/atodamesa-43-21-maio-2009-588364-normaatualizada-cd-mesa.html",
+              "version": "snapshot-2026-11-07",
+              "approved": true,
+              "limitation": "Snapshot consolidado em 2026; verificar redação aplicável ao período da despesa.",
+              "source_sha256": "cb7c9c57ff08aee23d0803ba17f48f7fd8b57345df63f868ee85a788e848e365"
+            },
+            "similarity": 0.420056665213295
+          }
+        ],
+        "reason": null
+      },
+      "public_sources": {
+        "ibama": {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "cnpj": "21088004000143",
+          "consulted_at": "2026-12-17T22:29:34.624272+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "ibama",
+              "source": "Ibama — autos de infração",
+              "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+              "reference_date": null,
+              "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+              "collected_at": "2026-12-17T22:29:34.624272+00:00",
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "mode": "integrated",
+              "coverage": {
+                "cnpjs": [
+                  "21088004000143"
+                ],
+                "all_partitions_read": true,
+                "where": "cpf_cnpj_infrator IN ('21088004000143','21.088.004/0001-43')",
+                "layer": "autos_de_infracao_p",
+                "source_features": 0,
+                "identical_duplicates_removed": 0
+              }
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "truncated": false
+        },
+        "icmbio": {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "cnpj": "21088004000143",
+          "consulted_at": "2026-12-17T22:29:34.277234+00:00",
+          "status": "validated",
+          "records": [],
+          "record_count": 0,
+          "snapshots": [
+            {
+              "dataset": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+              "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+              "reference_date": null,
+              "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+              "collected_at": "2026-12-17T17:49:31.566265+00:00",
+              "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+              "mode": "integrated",
+              "rows_read": 42560,
+              "records": 3019,
+              "invalid_or_non_company_documents": 39541,
+              "coverage": {
+                "cnpjs": null,
+                "all_partitions_read": true,
+                "extraction_cnpj_count": null,
+                "extraction_scope_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+              },
+              "partitions": [
+                "vw_4_divulgacao_autos_infracao_"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "truncated": false
+        },
+        "pgfn": {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "cnpj": "21088004000143",
+          "consulted_at": "2026-12-17T22:29:34.282360+00:00",
+          "status": "validated",
+          "records": [
+            {
+              "record_id": "3261700152491",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "22/12/2017",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - CSLL",
+              "sued": "NAO",
+              "amount_cents": 1572745,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            },
+            {
+              "record_id": "3221700013506",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "22/12/2017",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - IRPJ",
+              "sued": "NAO",
+              "amount_cents": 3788682,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            },
+            {
+              "record_id": "3252300037408",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "10/01/2023",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - Multa - CLT",
+              "sued": "NAO",
+              "amount_cents": 137388,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            },
+            {
+              "record_id": "3252300039109",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "10/01/2023",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - Multa - CLT",
+              "sued": "NAO",
+              "amount_cents": 847229,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            },
+            {
+              "record_id": "3252300037319",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "10/01/2023",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - Multa - CLT",
+              "sued": "NAO",
+              "amount_cents": 91591,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            },
+            {
+              "record_id": "3252300429403",
+              "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+              "date": "26/10/2023",
+              "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+              "status_type": "Benefício Fiscal",
+              "uf": "PI",
+              "debtor_role": "PRINCIPAL",
+              "credit_type": "Receita da dívida ativa - Multa - CLT",
+              "sued": "NAO",
+              "amount_cents": 2612733,
+              "cnpj": "21088004000143",
+              "dataset": "pgfn_sida",
+              "partition": "arquivo_lai_SIDA_1_202609.csv"
+            }
+          ],
+          "record_count": 6,
+          "snapshots": [
+            {
+              "dataset": "pgfn_sida",
+              "source": "PGFN — dívida ativa SIDA",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:57:03.598921+00:00",
+              "sha256": "8742d7eea876b82b545b7b5e6a00319e4580cf889e9499d0c60a7f98deac49d0",
+              "mode": "integrated",
+              "rows_read": 49617572,
+              "records": 177802,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "21088004000143"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_SIDA_1_202609.csv",
+                "arquivo_lai_SIDA_2_202609.csv",
+                "arquivo_lai_SIDA_3_202609.csv",
+                "arquivo_lai_SIDA_4_202609.csv",
+                "arquivo_lai_SIDA_5_202609.csv",
+                "arquivo_lai_SIDA_6_202609.csv"
+              ]
+            },
+            {
+              "dataset": "pgfn_previdenciario",
+              "source": "PGFN — dívida ativa previdenciária",
+              "source_url": "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "catalog_url": "https://www.gov.br/pgfn/pt-br/assuntos/divida-ativa-da-uniao/transparencia-fiscal-1/dados-abertos",
+              "reference_date": "2026-09-30",
+              "reference_label": "3º trimestre de 2026; partições 202609",
+              "collected_at": "2026-12-17T17:56:40.914544+00:00",
+              "sha256": "149d857cfa4aa748017838ed24f29dcf1dc878309c6b2221a6d4cb6e0cb54c26",
+              "mode": "integrated",
+              "rows_read": 3397082,
+              "records": 15062,
+              "invalid_or_non_company_documents": 0,
+              "coverage": {
+                "cnpjs": [
+                  "21088004000143"
+                ],
+                "all_partitions_read": true,
+                "extraction_cnpj_count": 32083,
+                "extraction_scope_hash": "baffe2de4282dd0c09704d1ef9ab0c992f3412c518db4f8438b1b355ab80b5b9"
+              },
+              "partitions": [
+                "arquivo_lai_PREV_-1_202609.csv",
+                "arquivo_lai_PREV_1_202609.csv",
+                "arquivo_lai_PREV_2_202609.csv",
+                "arquivo_lai_PREV_3_202609.csv",
+                "arquivo_lai_PREV_4_202609.csv",
+                "arquivo_lai_PREV_5_202609.csv",
+                "arquivo_lai_PREV_6_202609.csv"
+              ]
+            }
+          ],
+          "missing_datasets": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual.",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "evidence_ids": [
+    "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+    "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+    "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+  ],
+  "dossier": {
+    "title": "Mapa de Fornecedores da Câmara",
+    "instruction": "Apure os dois maiores fornecedores de Julio Arcoverde, ID 66385, na CEAP de 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 66385,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "profiles": [
+      {
+        "cnpj": "10667670000110",
+        "name": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+        "total_cents": 15170000,
+        "annual": {
+          "2025": 15170000
+        },
+        "categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 15170000
+        },
+        "selected_annual": {
+          "2025": 12630000
+        },
+        "selected_categories": {
+          "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 12630000
+        },
+        "deputy_totals": {
+          "66385": 12630000,
+          "234406": 2540000
+        },
+        "selected_deputy_cents": 12630000,
+        "deputy_denominator_cents": 42459855,
+        "ceap_denominator_cents": 24034747845,
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados pela LELEKA PRODUÇÕES E LACAÇÕES EIRELI no ano de 2025?",
+          "Quem foram os responsáveis pela seleção da empresa LELEKA PRODUÇÕES E LACAÇÕES EIRELI para a prestação de serviços?",
+          "Qual foi o objeto contratado com a LELEKA PRODUÇÕES E LACAÇÕES EIRELI e qual o período de execução dos serviços?",
+          "Como a despesa com a LELEKA PRODUÇÕES E LACAÇÕES EIRELI foi classificada na CEAP e quais categorias foram utilizadas?",
+          "Pode fornecer detalhes sobre a evolução dos pagamentos feitos à LELEKA PRODUÇÕES E LACAÇÕES EIRELI nos anos anteriores?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:29:29.999062+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:29:31.957071+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:29:31.708395+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:29:31.712093+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      },
+      {
+        "cnpj": "21088004000143",
+        "name": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+        "total_cents": 20793000,
+        "annual": {
+          "2025": 20793000
+        },
+        "categories": {
+          "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 20793000
+        },
+        "selected_annual": {
+          "2025": 8700000
+        },
+        "selected_categories": {
+          "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 8700000
+        },
+        "deputy_totals": {
+          "66385": 8700000,
+          "220688": 10440000,
+          "234406": 1653000
+        },
+        "selected_deputy_cents": 8700000,
+        "deputy_denominator_cents": 42459855,
+        "ceap_denominator_cents": 24034747845,
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos comprovam os serviços prestados pela SERVFAZ SERVIÇOS DE SEGURANÇA LTDA no ano de 2025?",
+          "Quem foram os responsáveis pela seleção da empresa SERVFAZ SERVIÇOS DE SEGURANÇA LTDA para a prestação de serviços?",
+          "Qual foi o objeto contratado com a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA e qual o período de execução dos serviços?",
+          "Como a despesa com a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA foi classificada na CEAP e quais categorias foram utilizadas?",
+          "Pode fornecer detalhes sobre a evolução dos pagamentos feitos à SERVFAZ SERVIÇOS DE SEGURANÇA LTDA nos anos anteriores?"
+        ],
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:29:33.150587+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:29:34.624272+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:29:34.277234+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "records_found",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:29:34.282360+00:00",
+            "record_count": 6,
+            "records": [
+              {
+                "record_id": "3261700152491",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "22/12/2017",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - CSLL",
+                "sued": "NAO",
+                "amount_cents": 1572745,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              },
+              {
+                "record_id": "3221700013506",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "22/12/2017",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - IRPJ",
+                "sued": "NAO",
+                "amount_cents": 3788682,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              },
+              {
+                "record_id": "3252300037408",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "10/01/2023",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - Multa - CLT",
+                "sued": "NAO",
+                "amount_cents": 137388,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              },
+              {
+                "record_id": "3252300039109",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "10/01/2023",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - Multa - CLT",
+                "sued": "NAO",
+                "amount_cents": 847229,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              },
+              {
+                "record_id": "3252300037319",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "10/01/2023",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - Multa - CLT",
+                "sued": "NAO",
+                "amount_cents": 91591,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              },
+              {
+                "record_id": "3252300429403",
+                "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                "date": "26/10/2023",
+                "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                "status_type": "Benefício Fiscal",
+                "uf": "PI",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - Multa - CLT",
+                "sued": "NAO",
+                "amount_cents": 2612733,
+                "cnpj": "21088004000143",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_1_202609.csv"
+              }
+            ],
+            "truncated": false,
+            "evidence_ids": [
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "88d7c9ade37e9969ff7c6a10b1269586480a6be03465209287780d59f0f386af",
+        "source": "cnpj:10667670000110",
+        "target": "root:10667670",
+        "kind": "establishment",
+        "evidence_ids": [
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "1ac1bd6c7f430a564eaa55657ea7874889e023ecad2e3c37bf0a474b2f7b684b",
+        "source": "qsa:c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a:0",
+        "target": "cnpj:10667670000110",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "997fe17a652025f4055844f019c66bb3250290abf670941563a19f6760eb6964",
+        "source": "cnpj:21088004000143",
+        "target": "root:21088004",
+        "kind": "establishment",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+      },
+      {
+        "id": "ed3cdc4b4ec6f984133f2206ac252dcef25ea01da8a71d763abffa65752c06e3",
+        "source": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:0",
+        "target": "cnpj:21088004000143",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "009abf4b3b969db834a2f62ddd28b4dd30b894a15380e2fe13f708566aa7b3ee",
+        "source": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:1",
+        "target": "cnpj:21088004000143",
+        "kind": "qsa_occurrence",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+      },
+      {
+        "id": "b6da31114bda657fd46c6744211de0df2b3335b1ab0c36587f3f42c14a58d35d",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:308d39932a515005d132558af0aef40681bc4ec8bdc04efde356b6250163a3ab",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "c8d94be84770ee607b802c7651af4c2a261b8af256026b4c4a2b581cc117c66e",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:761797ee2c428bac38a572312438993c34eab32711d7ecaa4eb4ad3be6f6c1ce",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "671988656a8783c1eabbb6e22f868c7548657828e02e716d6cd7200bd37d1d43",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:4f1c6d91ab77b2767186b7362cc57b8ec8eb5085db099634e7110531cd43c33e",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "da8ccf4173ffc3df284ccbc11badbb6e6cbb4cabfa78b70c5e811055f09b7c5d",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:f153368136d9902d4daf19108c36297ab0821286d8084ab29521ee53ef53128b",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "0238f9ea71bfe728cdd9040443a2974d23a2137e60d2633b327afd6cc9ef8441",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:c85b671123cb4f60cf6abcf1c534a502bb4e974ac2950af0e8aaaba321a1d4d8",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "8ddefab0eb6633a34f029294c461a8ed8e2197bdf71f68cba183f9af6301f486",
+        "source": "cnpj:21088004000143",
+        "target": "federal_debt:039ac4d4aa6d63e3cf39dfd2b2d96ad5395182a5d3d9e7f7d7a71bc196e03eba",
+        "kind": "federal_debt",
+        "evidence_ids": [
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ],
+        "amount_cents": null,
+        "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+      },
+      {
+        "id": "4bf8d2d56d545be8dad6f86d09a6b8732f202c6f016dd4e89151e9394c52c47c",
+        "source": "deputy:66385",
+        "target": "cnpj:10667670000110",
+        "kind": "payment",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "amount_cents": 12630000,
+        "label": "CEAP 2025"
+      },
+      {
+        "id": "c76a7d8541ca03c4d68fda0d17311906f2c1830306cdf4abdc7e54a614ee0f9b",
+        "source": "deputy:234406",
+        "target": "cnpj:10667670000110",
+        "kind": "payment",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "amount_cents": 2540000,
+        "label": "CEAP 2025"
+      },
+      {
+        "id": "ea8b3f824ec110b79578849de59f42a879af8bbcdfa771a710939cd2644f98df",
+        "source": "deputy:66385",
+        "target": "cnpj:21088004000143",
+        "kind": "payment",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "amount_cents": 8700000,
+        "label": "CEAP 2025"
+      },
+      {
+        "id": "0eb6a34babd582daa5e5a226c92493981d49445e4ff62b46ca97e093350cd440",
+        "source": "deputy:220688",
+        "target": "cnpj:21088004000143",
+        "kind": "payment",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "amount_cents": 10440000,
+        "label": "CEAP 2025"
+      },
+      {
+        "id": "3f4269948c92a4cc8eba2c4e86829575cdff47ab95cef625fec08e1c1d67634c",
+        "source": "deputy:234406",
+        "target": "cnpj:21088004000143",
+        "kind": "payment",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+        ],
+        "amount_cents": 1653000,
+        "label": "CEAP 2025"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "cnpj:10667670000110",
+        "label": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+        "kind": "company"
+      },
+      {
+        "id": "root:10667670",
+        "label": "Raiz CNPJ 10667670",
+        "kind": "root"
+      },
+      {
+        "id": "qsa:c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a:0",
+        "label": "ALEX ANDRADE LOPES",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "cnpj:21088004000143",
+        "label": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+        "kind": "company"
+      },
+      {
+        "id": "root:21088004",
+        "label": "Raiz CNPJ 21088004",
+        "kind": "root"
+      },
+      {
+        "id": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:0",
+        "label": "DANIELA ROBERTA DUARTE DA CUNHA",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "qsa:d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c:1",
+        "label": "SERVFAZ SERVICOS DE MAO DE OBRA LTDA",
+        "kind": "qsa_occurrence"
+      },
+      {
+        "id": "federal_debt:308d39932a515005d132558af0aef40681bc4ec8bdc04efde356b6250163a3ab",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3261700152491",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "federal_debt:761797ee2c428bac38a572312438993c34eab32711d7ecaa4eb4ad3be6f6c1ce",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3221700013506",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "federal_debt:4f1c6d91ab77b2767186b7362cc57b8ec8eb5085db099634e7110531cd43c33e",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300037408",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "federal_debt:f153368136d9902d4daf19108c36297ab0821286d8084ab29521ee53ef53128b",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300039109",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "federal_debt:c85b671123cb4f60cf6abcf1c534a502bb4e974ac2950af0e8aaaba321a1d4d8",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300037319",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "federal_debt:039ac4d4aa6d63e3cf39dfd2b2d96ad5395182a5d3d9e7f7d7a71bc196e03eba",
+        "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 3252300429403",
+        "kind": "federal_debt"
+      },
+      {
+        "id": "deputy:66385",
+        "label": "Julio Arcoverde",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:234406",
+        "label": "Elmano Férrer",
+        "kind": "deputy"
+      },
+      {
+        "id": "deputy:220688",
+        "label": "Dr. Francisco",
+        "kind": "deputy"
+      }
+    ],
+    "findings": [
+      "LELEKA PRODUÇOES E LACAÇOES EIRELI: R$ 151700.00 na CEAP do recorte; 2 parlamentares identificados.",
+      "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA: R$ 207930.00 na CEAP do recorte; 3 parlamentares identificados."
+    ],
+    "caveats": [
+      "Sanções e cadastros não demonstram, por si, irregularidade.",
+      "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+    ],
+    "status": "review",
+    "revision": 1,
+    "evidence_ids": [
+      "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+      "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+      "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+    ],
+    "truncated": false
+  },
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+      "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+      "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "PASS",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [],
+    "evidence_ids": [
+      "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+      "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+      "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+    ],
+    "blocking_issues": [],
+    "observations": [
+      "As perguntas documentais são abertas e não pressupõem irregularidade.",
+      "As limitações sobre cadastro, sanções e dívida ativa estão explicitadas e não são usadas para afirmar regularidade.",
+      "Os valores, CNPJs, categorias e parlamentares identificados estão de acordo com os dados da CEAP e evidências.",
+      "A dívida ativa da SERVFAZ é corretamente apresentada com ressalva de que não implica irregularidade na despesa parlamentar."
+    ],
+    "packet_hash": "9dface2de4de59d2a6722d3a693786175c6a24e19500878280ee0e23c69d9f29",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4.1",
+    "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+  },
+  "consensus": {
+    "summary": {
+      "profiles": [
+        {
+          "cnpj": "10667670000110",
+          "name": "LELEKA PRODUÇOES E LACAÇOES EIRELI",
+          "total_cents": 15170000,
+          "annual": {
+            "2025": 15170000
+          },
+          "categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 15170000
+          },
+          "selected_annual": {
+            "2025": 12630000
+          },
+          "selected_categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 12630000
+          },
+          "deputy_totals": {
+            "66385": 12630000,
+            "234406": 2540000
+          },
+          "selected_deputy_cents": 12630000,
+          "deputy_denominator_cents": 42459855,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [
+            "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+            "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados pela LELEKA PRODUÇÕES E LACAÇÕES EIRELI no ano de 2025?",
+            "Quem foram os responsáveis pela seleção da empresa LELEKA PRODUÇÕES E LACAÇÕES EIRELI para a prestação de serviços?",
+            "Qual foi o objeto contratado com a LELEKA PRODUÇÕES E LACAÇÕES EIRELI e qual o período de execução dos serviços?",
+            "Como a despesa com a LELEKA PRODUÇÕES E LACAÇÕES EIRELI foi classificada na CEAP e quais categorias foram utilizadas?",
+            "Pode fornecer detalhes sobre a evolução dos pagamentos feitos à LELEKA PRODUÇÕES E LACAÇÕES EIRELI nos anos anteriores?"
+          ],
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:29:29.999062+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:29:31.957071+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:29:31.708395+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:29:31.712093+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ]
+        },
+        {
+          "cnpj": "21088004000143",
+          "name": "SERVFAZ SERVIÇOS DE SEGURANÇA LTDA",
+          "total_cents": 20793000,
+          "annual": {
+            "2025": 20793000
+          },
+          "categories": {
+            "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 20793000
+          },
+          "selected_annual": {
+            "2025": 8700000
+          },
+          "selected_categories": {
+            "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 8700000
+          },
+          "deputy_totals": {
+            "66385": 8700000,
+            "220688": 10440000,
+            "234406": 1653000
+          },
+          "selected_deputy_cents": 8700000,
+          "deputy_denominator_cents": 42459855,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [
+            "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+            "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+          ],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa.",
+            "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+            "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+            "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+            "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+            "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+            "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados pela SERVFAZ SERVIÇOS DE SEGURANÇA LTDA no ano de 2025?",
+            "Quem foram os responsáveis pela seleção da empresa SERVFAZ SERVIÇOS DE SEGURANÇA LTDA para a prestação de serviços?",
+            "Qual foi o objeto contratado com a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA e qual o período de execução dos serviços?",
+            "Como a despesa com a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA foi classificada na CEAP e quais categorias foram utilizadas?",
+            "Pode fornecer detalhes sobre a evolução dos pagamentos feitos à SERVFAZ SERVIÇOS DE SEGURANÇA LTDA nos anos anteriores?"
+          ],
+          "source_checks": [
+            {
+              "base": "company",
+              "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": "2026-12-17T22:29:33.150587+00:00",
+              "record_count": 1,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+            },
+            {
+              "base": "sanctions",
+              "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+              "status": "no_records",
+              "reference_dates": [
+                "2026-11-13"
+              ],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+            },
+            {
+              "base": "documents",
+              "source": "Normas CEAP",
+              "status": "records_found",
+              "reference_dates": [],
+              "source_urls": [],
+              "consulted_at": null,
+              "record_count": 3,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": ""
+            },
+            {
+              "base": "ibama",
+              "source": "Ibama — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+              ],
+              "consulted_at": "2026-12-17T22:29:34.624272+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+            },
+            {
+              "base": "icmbio",
+              "source": "ICMBio — autos de infração",
+              "status": "no_records",
+              "reference_dates": [],
+              "source_urls": [
+                "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+              ],
+              "consulted_at": "2026-12-17T22:29:34.277234+00:00",
+              "record_count": 0,
+              "records": [],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+            },
+            {
+              "base": "pgfn",
+              "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+              "status": "records_found",
+              "reference_dates": [
+                "2026-09-30"
+              ],
+              "source_urls": [
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+                "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+              ],
+              "consulted_at": "2026-12-17T22:29:34.282360+00:00",
+              "record_count": 6,
+              "records": [
+                {
+                  "record_id": "3261700152491",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - CSLL",
+                  "sued": "NAO",
+                  "amount_cents": 1572745,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3221700013506",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - IRPJ",
+                  "sued": "NAO",
+                  "amount_cents": 3788682,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037408",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 137388,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300039109",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 847229,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037319",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 91591,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300429403",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "26/10/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 2612733,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                }
+              ],
+              "truncated": false,
+              "evidence_ids": [
+                "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+              ],
+              "reason": null,
+              "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+            }
+          ]
+        }
+      ],
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ]
+    },
+    "round": 1,
+    "votes": [
+      {
+        "agent": "analyst",
+        "score": 3.0,
+        "rationale": "A análise das evidências indica que ambas as empresas, LELEKA PRODUÇÕES E LACAÇÕES EIRELI e SERVFAZ SERVIÇOS DE SEGURANÇA LTDA, têm um volume significativo de pagamentos e estão ativas na CEAP. A LELEKA tem um total de 15.170.000 centavos, enquanto a SERVFAZ tem 20.793.000 centavos, com pagamentos selecionados de 12.630.000 e 8.700.000 centavos, respectivamente. A concentração de pagamentos e a natureza dos serviços prestados (locação de veículos e segurança) são relevantes para a análise de risco e compliance. No entanto, existem limitações nas evidências, como a ausência de registros históricos completos e a necessidade de verificar a regularidade das empresas. Portanto, a prioridade de aprofundamento é alta, mas não máxima, devido a essas limitações.",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ]
+      },
+      {
+        "agent": "researcher",
+        "score": 3.0,
+        "rationale": "A empresa LELEKA PRODUÇÕES E LACAÇÕES EIRELI apresenta lacunas documentais significativas, especialmente em relação à confirmação de serviços prestados e à identidade entre empresas e sócios. As questões levantadas sobre a documentação e a seleção da empresa para prestação de serviços indicam a necessidade de um aprofundamento considerável. Além disso, a ausência de registros em várias fontes, como autos de infração e dívidas ativas, sugere que a situação da empresa pode não estar completamente regularizada, o que justifica uma prioridade alta para investigação. Por outro lado, a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA também apresenta lacunas, mas a existência de registros de dívida ativa e a natureza dos serviços prestados podem permitir uma avaliação mais rápida, resultando em uma prioridade um pouco menor.",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ]
+      },
+      {
+        "agent": "editor",
+        "score": 3.0,
+        "rationale": "O caso envolve duas empresas que prestam serviços significativos ao setor público, com valores consideráveis em contratos. A LELEKA PRODUÇÕES E LACAÇÕES EIRELI e a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA têm contratos que somam mais de 35 milhões de reais, o que justifica um aprofundamento jornalístico. Além disso, existem várias questões relevantes sobre a seleção das empresas, a natureza dos serviços prestados e a regularidade fiscal, que podem impactar a transparência e a responsabilidade na gestão pública. As evidências disponíveis indicam a necessidade de verificar a regularidade das empresas e a adequação dos serviços prestados, o que é de interesse público.",
+        "evidence_ids": [
+          "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+          "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+          "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "round": 1,
+        "votes": [
+          {
+            "agent": "analyst",
+            "score": 3.0,
+            "rationale": "A análise das evidências indica que ambas as empresas, LELEKA PRODUÇÕES E LACAÇÕES EIRELI e SERVFAZ SERVIÇOS DE SEGURANÇA LTDA, têm um volume significativo de pagamentos e estão ativas na CEAP. A LELEKA tem um total de 15.170.000 centavos, enquanto a SERVFAZ tem 20.793.000 centavos, com pagamentos selecionados de 12.630.000 e 8.700.000 centavos, respectivamente. A concentração de pagamentos e a natureza dos serviços prestados (locação de veículos e segurança) são relevantes para a análise de risco e compliance. No entanto, existem limitações nas evidências, como a ausência de registros históricos completos e a necessidade de verificar a regularidade das empresas. Portanto, a prioridade de aprofundamento é alta, mas não máxima, devido a essas limitações.",
+            "evidence_ids": [
+              "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ]
+          },
+          {
+            "agent": "researcher",
+            "score": 3.0,
+            "rationale": "A empresa LELEKA PRODUÇÕES E LACAÇÕES EIRELI apresenta lacunas documentais significativas, especialmente em relação à confirmação de serviços prestados e à identidade entre empresas e sócios. As questões levantadas sobre a documentação e a seleção da empresa para prestação de serviços indicam a necessidade de um aprofundamento considerável. Além disso, a ausência de registros em várias fontes, como autos de infração e dívidas ativas, sugere que a situação da empresa pode não estar completamente regularizada, o que justifica uma prioridade alta para investigação. Por outro lado, a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA também apresenta lacunas, mas a existência de registros de dívida ativa e a natureza dos serviços prestados podem permitir uma avaliação mais rápida, resultando em uma prioridade um pouco menor.",
+            "evidence_ids": [
+              "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ]
+          },
+          {
+            "agent": "editor",
+            "score": 3.0,
+            "rationale": "O caso envolve duas empresas que prestam serviços significativos ao setor público, com valores consideráveis em contratos. A LELEKA PRODUÇÕES E LACAÇÕES EIRELI e a SERVFAZ SERVIÇOS DE SEGURANÇA LTDA têm contratos que somam mais de 35 milhões de reais, o que justifica um aprofundamento jornalístico. Além disso, existem várias questões relevantes sobre a seleção das empresas, a natureza dos serviços prestados e a regularidade fiscal, que podem impactar a transparência e a responsabilidade na gestão pública. As evidências disponíveis indicam a necessidade de verificar a regularidade das empresas e a adequação dos serviços prestados, o que é de interesse público.",
+            "evidence_ids": [
+              "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+              "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+              "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+            ]
+          }
+        ],
+        "weights": {
+          "analyst": 0.4,
+          "researcher": 0.35,
+          "editor": 0.25
+        },
+        "mean": 3.0,
+        "dispersion": 0.0
+      }
+    ],
+    "weights": {
+      "analyst": 0.4,
+      "researcher": 0.35,
+      "editor": 0.25
+    },
+    "mean": 3.0,
+    "dispersion": 0.0,
+    "status": "consensus",
+    "weight_provenance": {
+      "basis": "design_prior",
+      "calibrated": false
+    }
+  },
+  "board": null,
+  "correction_rounds": 0,
+  "revision": 1,
+  "human_decision": null,
+  "events": [
+    {
+      "sender": "supervisor",
+      "recipient": "analyst",
+      "task_id": "analyst:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de 'analyst', que é a função apropriada para realizar a apuração detalhada solicitada. O analista será responsável por investigar os fornecedores de Julio Arcoverde, coletar dados sobre CNPJs, pagamentos, evolução por ano, categorias e valores recebidos de outros deputados, além de pesquisar cadastro e sanções. Essa tarefa requer análise de dados e informações específicas, que são adequadas para um analista.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:31:54.013180+00:00"
+    },
+    {
+      "sender": "analyst",
+      "recipient": "supervisor",
+      "task_id": "analyst:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "analysis"
+        ]
+      },
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c"
+      ],
+      "timestamp": "2026-12-17T22:32:01.263916+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "researcher",
+      "task_id": "researcher:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a de 'researcher', que é adequada para a apuração detalhada dos fornecedores de Julio Arcoverde. O pesquisador pode coletar dados sobre os fornecedores, incluindo CNPJs, pagamentos, evolução por ano, categorias e valores recebidos de outros deputados. Além disso, o pesquisador pode investigar o cadastro e sanções dos fornecedores, apresentando fontes e limitações da pesquisa. Essa delegação é necessária para garantir uma análise minuciosa e fundamentada, respeitando a natureza da solicitação.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:32:02.806879+00:00"
+    },
+    {
+      "sender": "researcher",
+      "recipient": "supervisor",
+      "task_id": "researcher:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "research"
+        ]
+      },
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "timestamp": "2026-12-17T22:32:08.881431+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "editor",
+      "task_id": "editor:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A tarefa envolve a apuração de dados específicos sobre fornecedores e pagamentos, o que requer uma análise detalhada e apresentação de informações que são mais adequadas para um editor. O editor pode compilar e organizar as informações de forma clara e precisa, além de garantir que as fontes sejam devidamente citadas e que as limitações e perguntas documentais sejam apresentadas de forma adequada.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:32:10.905263+00:00"
+    },
+    {
+      "sender": "editor",
+      "recipient": "supervisor",
+      "task_id": "editor:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "dossier"
+        ]
+      },
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "timestamp": "2026-12-17T22:32:16.024566+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "auditor",
+      "task_id": "auditor:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é a auditoria, que é necessária para realizar uma análise detalhada dos fornecedores de Julio Arcoverde, conforme solicitado. O auditor será responsável por investigar os dois maiores fornecedores, coletar informações sobre CNPJs, pagamentos, evolução por ano, categorias e valores recebidos de outros deputados. Além disso, o auditor deve verificar o cadastro e sanções dos fornecedores, apresentando fontes e limitações da pesquisa, assim como formular perguntas documentais relevantes. Essa abordagem garante uma análise imparcial e fundamentada, respeitando a necessidade de não presumir irregularidade.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:32:17.882875+00:00"
+    },
+    {
+      "sender": "auditor",
+      "recipient": "supervisor",
+      "task_id": "auditor:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "done",
+      "payload": {
+        "fields": [
+          "verdict",
+          "semantic_verdict"
+        ],
+        "audited_hash": "e6ba1cc172674804b0583ec57de964054d8fe049576f9798e3b442e96c4ad641"
+      },
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "timestamp": "2026-12-17T22:32:21.158771+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "consensus",
+      "task_id": "consensus:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A próxima etapa elegível é 'consensus', que envolve a coleta e análise de informações de forma colaborativa para garantir a precisão e a integridade dos dados sobre os fornecedores de Julio Arcoverde. A delegação para essa etapa é necessária para reunir diferentes perspectivas e expertises, assegurando que todas as informações relevantes sejam consideradas antes de chegar a uma conclusão sobre os fornecedores e suas atividades.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:32:22.755196+00:00"
+    },
+    {
+      "sender": "supervisor",
+      "recipient": "human",
+      "task_id": "human:1",
+      "scope_hash": "9eff7542bb538c12ffc8e1a2e268f194e1e920f6ebd2e5adfff463f6e177aad7",
+      "status": "pending",
+      "payload": {
+        "reason": "A apuração dos dois maiores fornecedores de Julio Arcoverde requer uma análise detalhada que envolve a coleta de dados financeiros, categorização de pagamentos e verificação de cadastro e sanções. Essa tarefa é complexa e demanda um nível de interpretação e análise que é mais adequado para um humano, que pode lidar com nuances e contextos que um sistema automatizado pode não captar. Portanto, a próxima etapa elegível é a intervenção humana para garantir a precisão e a integridade da informação.",
+        "scope": {
+          "years": [
+            2025
+          ],
+          "deputy_id": 66385,
+          "cnpjs": [],
+          "category": null,
+          "limit": 2,
+          "enrich_limit": 2,
+          "version": 1
+        }
+      },
+      "evidence_ids": [],
+      "timestamp": "2026-12-17T22:32:34.790497+00:00"
+    }
+  ],
+  "status": "awaiting_review",
+  "error": ""
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19",
+    "source": "CEAP — snapshots declarados",
+    "status": "validated",
+    "scope_hash": "320a374e70d0c3f70f792f97108f9fac5f819ce07fcdcb8c2bf95eae93c8a5bc",
+    "limitations": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "facts": {
+      "profiles": [],
+      "coverage": {
+        "2024": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "2025": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  }
+]

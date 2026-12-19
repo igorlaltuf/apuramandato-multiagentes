@@ -1,0 +1,7 @@
+{
+  "frozen_at": "2026-12-17T22:29:14.274213+00:00",
+  "dataset_hash": "c84f6112950bfcffdc30a6acdbe341672ea56abce9ee7cc42a0ff67a2d7de14b",
+  "policy": "Primeira execução em casos não usados nos ajustes; preservar falhas sem otimizar prompts sobre estes casos",
+  "human_labels": false,
+  "deputies_distinct_from_development": true
+}

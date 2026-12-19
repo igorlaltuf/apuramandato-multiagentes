@@ -1,0 +1,13 @@
+{
+  "service": "mapa-langserve.service",
+  "active": true,
+  "health": {
+    "status": "ok",
+    "serving": "langserve",
+    "mode": "integrated",
+    "deployment_scope": "local_single_operator"
+  },
+  "publicly_exposed": false,
+  "startup_at_login_enabled": false,
+  "token_in_project": false
+}

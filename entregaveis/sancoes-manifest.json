@@ -1,0 +1,36 @@
+{
+  "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+  "reference_date": "2026-11-13",
+  "loaded": [
+    "ceis",
+    "cnep"
+  ],
+  "snapshots": [
+    {
+      "cadastro": "ceis",
+      "lote_id": 51,
+      "data_referencia": "2026-11-13",
+      "registros": 23667,
+      "sha256": "e99e739dd5144ae2b7b47d8b14e2ea2772f728bfadf2a980ab5a0b6b5c170e7d",
+      "url": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261113",
+      "status": "PUBLICADO",
+      "criado_em": "2026-11-13 22:20:36"
+    },
+    {
+      "cadastro": "cnep",
+      "lote_id": 52,
+      "data_referencia": "2026-11-13",
+      "registros": 1845,
+      "sha256": "0fe53009df6e2725a64ef1ca6977ce4da9117a8e0607f1adc5f219bd6fa2077b",
+      "url": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261113",
+      "status": "PUBLICADO",
+      "criado_em": "2026-11-13 22:20:42"
+    }
+  ],
+  "collected_at": "2026-12-17T02:54:33.294271+00:00",
+  "limitations": [
+    "Snapshot não é histórico completo; exportação restrita a documentos de empresas válidos."
+  ],
+  "records": 16374,
+  "export_hash": "f7a8c2abf3544b31ce434abb86c970815429ccd9db0113cc903acf2ae2df075b"
+}

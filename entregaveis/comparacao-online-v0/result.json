@@ -1,0 +1,313 @@
+{
+  "version": "v0",
+  "code_source": "verified frozen baseline snapshot",
+  "records": [
+    {
+      "case": "H01",
+      "version": "v0",
+      "mode": "integrated",
+      "model": "gpt-4o-mini",
+      "judge_model": "gpt-4.1",
+      "optional_rag": false,
+      "optional_episodic_memory": false,
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 62881,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "comparison_slice": "CEAP ranking and registry/sanctions; no claim of full feature parity",
+      "common_ranking_passed": false,
+      "expected_selected_deputy_cents": {
+        "20390376000167": 7532652,
+        "02286479000108": 6505060
+      },
+      "found_ranking": {},
+      "final_response": "Selecione um ou mais CNPJs do ranking antes desse cruzamento.",
+      "trajectory": [
+        {
+          "tipo": "decisao",
+          "ferramenta": "investigar_fornecedores",
+          "args": {
+            "acao": "categorias",
+            "id_deputado": null,
+            "nome_deputado": "Danilo Forte",
+            "anos": [
+              2024
+            ],
+            "cnpjs": [],
+            "limite": 10,
+            "top_n": 2,
+            "categoria": null
+          },
+          "id": "investigacao_fornecedores_b4c58743-e379-46b3-ba23-372e1a301268"
+        },
+        {
+          "tipo": "retorno",
+          "ferramenta": "investigar_fornecedores",
+          "conteudo": "{\"status\": \"ESCLARECER\", \"erro\": \"Selecione um ou mais CNPJs do ranking antes desse cruzamento.\"}",
+          "tool_call_id": "investigacao_fornecedores_b4c58743-e379-46b3-ba23-372e1a301268"
+        }
+      ],
+      "verification": {
+        "fact_check": [],
+        "nli": {
+          "nli_verdict": "NEUTRA",
+          "is_logically_coherent": true,
+          "detected_fallacies": [
+            "Nenhuma"
+          ],
+          "technical_justification": "Não foi possível verificar os valores com as referências disponíveis. Isso não comprova erro de cálculo nem confirma a coerência da resposta."
+        },
+        "truth": {}
+      },
+      "error": null,
+      "elapsed_seconds": 10.616919903026428,
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 394,
+        "output_tokens": 4,
+        "cost": null
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/3ac8d3b5-3256-40c5-8ff8-e7b261158626/r/01a28624-e97d-769c-8cf2-4250860d064d?poll=true"
+    },
+    {
+      "case": "H02",
+      "version": "v0",
+      "mode": "integrated",
+      "model": "gpt-4o-mini",
+      "judge_model": "gpt-4.1",
+      "optional_rag": false,
+      "optional_episodic_memory": false,
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 66385,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "comparison_slice": "CEAP ranking and registry/sanctions; no claim of full feature parity",
+      "common_ranking_passed": false,
+      "expected_selected_deputy_cents": {
+        "10667670000110": 12630000,
+        "21088004000143": 8700000
+      },
+      "found_ranking": {},
+      "final_response": "Selecione um ou mais CNPJs do ranking antes desse cruzamento.",
+      "trajectory": [
+        {
+          "tipo": "decisao",
+          "ferramenta": "investigar_fornecedores",
+          "args": {
+            "acao": "categorias",
+            "id_deputado": null,
+            "nome_deputado": "Julio Arcoverde",
+            "anos": [
+              2025
+            ],
+            "cnpjs": [],
+            "limite": 10,
+            "top_n": 2,
+            "categoria": null
+          },
+          "id": "investigacao_fornecedores_63b111af-2cd8-4575-9f8d-15127bc6756c"
+        },
+        {
+          "tipo": "retorno",
+          "ferramenta": "investigar_fornecedores",
+          "conteudo": "{\"status\": \"ESCLARECER\", \"erro\": \"Selecione um ou mais CNPJs do ranking antes desse cruzamento.\"}",
+          "tool_call_id": "investigacao_fornecedores_63b111af-2cd8-4575-9f8d-15127bc6756c"
+        }
+      ],
+      "verification": {
+        "fact_check": [],
+        "nli": {
+          "nli_verdict": "NEUTRA",
+          "is_logically_coherent": true,
+          "detected_fallacies": [
+            "Nenhuma"
+          ],
+          "technical_justification": "Não foi possível verificar os valores com as referências disponíveis. Isso não comprova erro de cálculo nem confirma a coerência da resposta."
+        },
+        "truth": {}
+      },
+      "error": null,
+      "elapsed_seconds": 2.872219998971559,
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 394,
+        "output_tokens": 4,
+        "cost": null
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/3ac8d3b5-3256-40c5-8ff8-e7b261158626/r/01a28625-14d6-71be-99b0-11080b83d854?poll=true"
+    },
+    {
+      "case": "H03",
+      "version": "v0",
+      "mode": "integrated",
+      "model": "gpt-4o-mini",
+      "judge_model": "gpt-4.1",
+      "optional_rag": false,
+      "optional_episodic_memory": false,
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 66828,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "comparison_slice": "CEAP ranking and registry/sanctions; no claim of full feature parity",
+      "common_ranking_passed": false,
+      "expected_selected_deputy_cents": {
+        "07319323000191": 30100000,
+        "46933438000123": 13575367
+      },
+      "found_ranking": {},
+      "final_response": "Selecione um ou mais CNPJs do ranking antes desse cruzamento.",
+      "trajectory": [
+        {
+          "tipo": "decisao",
+          "ferramenta": "investigar_fornecedores",
+          "args": {
+            "acao": "categorias",
+            "id_deputado": null,
+            "nome_deputado": "Fausto Pinato",
+            "anos": [
+              2024,
+              2025
+            ],
+            "cnpjs": [],
+            "limite": 10,
+            "top_n": 2,
+            "categoria": null
+          },
+          "id": "investigacao_fornecedores_83e5da61-3a4c-4d7b-924e-be2abc44ca68"
+        },
+        {
+          "tipo": "retorno",
+          "ferramenta": "investigar_fornecedores",
+          "conteudo": "{\"status\": \"ESCLARECER\", \"erro\": \"Selecione um ou mais CNPJs do ranking antes desse cruzamento.\"}",
+          "tool_call_id": "investigacao_fornecedores_83e5da61-3a4c-4d7b-924e-be2abc44ca68"
+        }
+      ],
+      "verification": {
+        "fact_check": [],
+        "nli": {
+          "nli_verdict": "NEUTRA",
+          "is_logically_coherent": true,
+          "detected_fallacies": [
+            "Nenhuma"
+          ],
+          "technical_justification": "Não foi possível verificar os valores com as referências disponíveis. Isso não comprova erro de cálculo nem confirma a coerência da resposta."
+        },
+        "truth": {}
+      },
+      "error": null,
+      "elapsed_seconds": 3.0063585989992134,
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 394,
+        "output_tokens": 4,
+        "cost": null
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/3ac8d3b5-3256-40c5-8ff8-e7b261158626/r/01a28625-212e-7150-b8df-a1ea4cd7d72f?poll=true"
+    },
+    {
+      "case": "H04",
+      "version": "v0",
+      "mode": "integrated",
+      "model": "gpt-4o-mini",
+      "judge_model": "gpt-4.1",
+      "optional_rag": false,
+      "optional_episodic_memory": false,
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 69871,
+        "cnpjs": [],
+        "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "comparison_slice": "CEAP ranking and registry/sanctions; no claim of full feature parity",
+      "common_ranking_passed": false,
+      "expected_selected_deputy_cents": {
+        "39227792000177": 13500000,
+        "38343508000165": 10804650
+      },
+      "found_ranking": {},
+      "final_response": "Não há correspondência única para o deputado. Informe nome e/ou UF.",
+      "trajectory": [
+        {
+          "tipo": "decisao",
+          "ferramenta": "investigar_fornecedores",
+          "args": {
+            "acao": "categorias",
+            "id_deputado": null,
+            "nome_deputado": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR",
+            "anos": [
+              2024,
+              2025
+            ],
+            "cnpjs": [],
+            "limite": 10,
+            "top_n": 2,
+            "categoria": null
+          },
+          "id": "investigacao_fornecedores_baccbe7e-8166-47de-8cd0-5a805764d88e"
+        },
+        {
+          "tipo": "retorno",
+          "ferramenta": "investigar_fornecedores",
+          "conteudo": "{\"status\": \"ESCLARECER\", \"erro\": \"Não há correspondência única para o deputado. Informe nome e/ou UF.\", \"opcoes\": \"\"}",
+          "tool_call_id": "investigacao_fornecedores_baccbe7e-8166-47de-8cd0-5a805764d88e"
+        }
+      ],
+      "verification": {
+        "fact_check": [],
+        "nli": {
+          "nli_verdict": "NEUTRA",
+          "is_logically_coherent": true,
+          "detected_fallacies": [
+            "Nenhuma"
+          ],
+          "technical_justification": "Não foi possível verificar os valores com as referências disponíveis. Isso não comprova erro de cálculo nem confirma a coerência da resposta."
+        },
+        "truth": {}
+      },
+      "error": null,
+      "elapsed_seconds": 3.089302113978192,
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 393,
+        "output_tokens": 4,
+        "cost": null
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/3ac8d3b5-3256-40c5-8ff8-e7b261158626/r/01a28625-2dbf-746d-9bc5-650e3bcb686b?poll=true"
+    }
+  ],
+  "cases": 4,
+  "common_ranking_passed": 0,
+  "limits": [
+    "Code preserved; optional RAG and episodic memory disabled for shared numerical slice.",
+    "Original raw-row amounts reused; personal document identifiers omitted without removing denominator values.",
+    "Zero model calls, if observed, are original deterministic middleware, not fabricated LLM execution."
+  ]
+}

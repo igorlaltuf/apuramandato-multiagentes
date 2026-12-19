@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.18.4/.schema/devbox.schema.json",
+  "packages": [
+    "python@3.12",
+    "uv@latest",
+    "graphviz@latest"
+  ],
+  "shell": {
+    "scripts": {
+      "setup": "uv sync --frozen && MAPA_MODE=dummy MAPA_DATA_DIR=data/runtime uv run mapa setup",
+      "app":   "uv run streamlit run app.py",
+      "demo":  "MAPA_MODE=dummy MAPA_DATA_DIR=data/runtime LANGSMITH_TRACING=false uv run streamlit run app.py",
+      "test":  "LANGSMITH_TRACING=false LANGCHAIN_TRACING_V2=false uv run pytest -q",
+      "lint":  "uv run ruff check src tests scripts comparisons"
+    }
+  }
+}

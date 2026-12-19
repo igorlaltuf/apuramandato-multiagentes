@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "cnpj:33927528000160",
+      "label": "SJR IMOVEIS LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:33927528",
+      "label": "Raiz CNPJ 33927528",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d:0",
+      "label": "MONICA ROSANE FERNANDES PINHEIRO DE LIMA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d:1",
+      "label": "ROGER HILAOKI MACEDO NAGATANI",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "deputy:204534",
+      "label": "Tabata Amaral",
+      "kind": "deputy"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b902208c99b3030ea669229cdfb157a2fc269804a33ac8d25cac7721cdeff9d2",
+      "source": "cnpj:33927528000160",
+      "target": "root:33927528",
+      "kind": "establishment",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "1f6231c57e25736365a82f20beb89d67c0eddd9161d2f524f1b8e9b995267e0a",
+      "source": "qsa:42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d:0",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "ae1516e9c5980ec98dd62b32e2e507a82aae23ce3f91665bec927cc3ba4ac3ce",
+      "source": "qsa:42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d:1",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "f12b72e0fea195d8f29281a3a1da9500b1ca980c559fa8e5c79b41640816d419",
+      "source": "deputy:204534",
+      "target": "cnpj:33927528000160",
+      "kind": "payment",
+      "evidence_ids": [
+        "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f"
+      ],
+      "amount_cents": 12531790,
+      "label": "CEAP 2025"
+    }
+  ]
+}

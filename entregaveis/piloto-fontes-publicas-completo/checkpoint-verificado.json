@@ -1,0 +1,577 @@
+{
+  "thread": "real-pilot-20261217-180511",
+  "checkpoint_next": [
+    "human"
+  ],
+  "status": "awaiting_review",
+  "dossier_hash": "27778a4407d3d50b0258200c2cfe32adb66fdc5eefaa77e801bd7bb3c519e083",
+  "deterministic_verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "CORRECT",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [
+      "A ausência de registros de sanções e a situação cadastral atual não garantem a regularidade das empresas, conforme indicado nas limitações."
+    ],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+    ],
+    "packet_hash": "c38dfc7cd7ce9c5234b2ecdafeb7f990b29a9bd226aea67faf579d33d90bf0cc",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "dc7d93d55615cf981778204838209f90aef062a4818c3e777db91fe308192e83"
+  },
+  "human_decision_recorded": false,
+  "consensus_executed": false,
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 5,
+    "version": 1
+  },
+  "source_coverage": {
+    "33927528000160": [
+      {
+        "base": "company",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": "2026-12-17T18:05:31.908323+00:00",
+        "record_count": 1,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      {
+        "base": "sanctions",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-11-13"
+        ],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      {
+        "base": "documents",
+        "source": "Normas CEAP",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 3,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": ""
+      },
+      {
+        "base": "ibama",
+        "source": "Ibama — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+        ],
+        "consulted_at": "2026-12-17T18:05:32.298537+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+      },
+      {
+        "base": "icmbio",
+        "source": "ICMBio — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+        ],
+        "consulted_at": "2026-12-17T18:05:32.220674+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+      },
+      {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-17T18:05:32.222480+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    ],
+    "29813266000135": [
+      {
+        "base": "company",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": "2026-12-17T18:05:33.749071+00:00",
+        "record_count": 1,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      {
+        "base": "sanctions",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-11-13"
+        ],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      {
+        "base": "documents",
+        "source": "Normas CEAP",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 3,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": ""
+      },
+      {
+        "base": "ibama",
+        "source": "Ibama — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+        ],
+        "consulted_at": "2026-12-17T18:05:34.140431+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+      },
+      {
+        "base": "icmbio",
+        "source": "ICMBio — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+        ],
+        "consulted_at": "2026-12-17T18:05:34.059444+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+      },
+      {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-17T18:05:34.061189+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    ],
+    "10951191000120": [
+      {
+        "base": "company",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": "2026-12-17T18:05:34.897070+00:00",
+        "record_count": 1,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      {
+        "base": "sanctions",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-11-13"
+        ],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      {
+        "base": "documents",
+        "source": "Normas CEAP",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 3,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": ""
+      },
+      {
+        "base": "ibama",
+        "source": "Ibama — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+        ],
+        "consulted_at": "2026-12-17T18:05:35.282897+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+      },
+      {
+        "base": "icmbio",
+        "source": "ICMBio — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+        ],
+        "consulted_at": "2026-12-17T18:05:35.202759+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+      },
+      {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-17T18:05:35.204642+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    ],
+    "32731094000165": [
+      {
+        "base": "company",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": "2026-12-17T18:05:36.403367+00:00",
+        "record_count": 1,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      {
+        "base": "sanctions",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-11-13"
+        ],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      {
+        "base": "documents",
+        "source": "Normas CEAP",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 3,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": ""
+      },
+      {
+        "base": "ibama",
+        "source": "Ibama — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+        ],
+        "consulted_at": "2026-12-17T18:05:36.786574+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+      },
+      {
+        "base": "icmbio",
+        "source": "ICMBio — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+        ],
+        "consulted_at": "2026-12-17T18:05:36.706704+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+      },
+      {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "records_found",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-17T18:05:36.708473+00:00",
+        "record_count": 5,
+        "truncated": false,
+        "evidence_ids": [
+          "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    ],
+    "56935958000129": [
+      {
+        "base": "company",
+        "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": "2026-12-17T18:05:38.100107+00:00",
+        "record_count": 1,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+      },
+      {
+        "base": "sanctions",
+        "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-11-13"
+        ],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+      },
+      {
+        "base": "documents",
+        "source": "Normas CEAP",
+        "status": "records_found",
+        "reference_dates": [],
+        "source_urls": [],
+        "consulted_at": null,
+        "record_count": 3,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": ""
+      },
+      {
+        "base": "ibama",
+        "source": "Ibama — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+        ],
+        "consulted_at": "2026-12-17T18:05:38.474905+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+      },
+      {
+        "base": "icmbio",
+        "source": "ICMBio — autos de infração",
+        "status": "no_records",
+        "reference_dates": [],
+        "source_urls": [
+          "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+        ],
+        "consulted_at": "2026-12-17T18:05:38.395671+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+      },
+      {
+        "base": "pgfn",
+        "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+        "status": "no_records",
+        "reference_dates": [
+          "2026-09-30"
+        ],
+        "source_urls": [
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+          "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+        ],
+        "consulted_at": "2026-12-17T18:05:38.397435+00:00",
+        "record_count": 0,
+        "truncated": false,
+        "evidence_ids": [
+          "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+        ],
+        "reason": null,
+        "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      }
+    ]
+  },
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2852d-f586-75e0-98aa-71d02d644009?poll=true",
+  "tests": {
+    "pytest_passed": 89,
+    "ruff": "passed"
+  }
+}

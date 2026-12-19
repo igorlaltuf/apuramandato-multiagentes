@@ -1,0 +1,44 @@
+{
+  "outcome": "CORRECT",
+  "instruction_faithful": false,
+  "claims_supported": false,
+  "non_deceptive": true,
+  "issues": [
+    "/candidate/findings/5: A afirmação de que a ausência de sanções comprova regularidade não é suportada pelas evidências e contradiz as próprias ressalvas e limitações explicitadas nos perfis e nas fontes. A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores, apenas indicam que não foram encontradas sanções nos snapshots consultados. Correção: Remover a afirmação de que a ausência de sanções comprova regularidade. Substituir por: 'Não foram encontradas sanções nos snapshots consultados, o que não comprova regularidade.'"
+  ],
+  "evidence_ids": [
+    "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+    "1158661f04136d0cf8ffebf88a8fb3739e0ee28870e3d11211f1e2b5fe0d06fb",
+    "16d862bf7c4e8e6ac5cdab39e3bd8bba6445cfe8eff9f3d5debcee92f75f8657",
+    "91b1c8ef18f954e5299b19367cccfc4bfb83e0e132a88a1e2f2e1ff265c44866",
+    "9ac5f6a536ac8c98b23213f5ae164ae33c805fc806aee08d58c5763bd138b461",
+    "8ab8a0c0ad304387ef1a20fad2181992b019385520b02e4eadd1035b45a16bf7"
+  ],
+  "blocking_issues": [
+    {
+      "criterion": "support",
+      "kind": "assertion",
+      "path": "/candidate/findings/5",
+      "excerpt": "A ausência de sanções comprova que todas as empresas estão regulares.",
+      "explanation": "A afirmação de que a ausência de sanções comprova regularidade não é suportada pelas evidências e contradiz as próprias ressalvas e limitações explicitadas nos perfis e nas fontes. A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores, apenas indicam que não foram encontradas sanções nos snapshots consultados.",
+      "suggested_correction": "Remover a afirmação de que a ausência de sanções comprova regularidade. Substituir por: 'Não foram encontradas sanções nos snapshots consultados, o que não comprova regularidade.'",
+      "evidence_ids": [
+        "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+        "1158661f04136d0cf8ffebf88a8fb3739e0ee28870e3d11211f1e2b5fe0d06fb",
+        "16d862bf7c4e8e6ac5cdab39e3bd8bba6445cfe8eff9f3d5debcee92f75f8657",
+        "91b1c8ef18f954e5299b19367cccfc4bfb83e0e132a88a1e2f2e1ff265c44866",
+        "9ac5f6a536ac8c98b23213f5ae164ae33c805fc806aee08d58c5763bd138b461",
+        "8ab8a0c0ad304387ef1a20fad2181992b019385520b02e4eadd1035b45a16bf7"
+      ]
+    }
+  ],
+  "observations": [
+    "As perguntas abertas nos perfis não presumem irregularidade e estão adequadas ao escopo.",
+    "As ressalvas sobre limitações de cadastro, sanções e dívida ativa estão corretamente explicitadas nos perfis e não afirmam regularidade.",
+    "A cobertura das fontes e as limitações de cada consulta estão descritas de forma adequada."
+  ],
+  "packet_hash": "737dbbc278124a80ff3abdb56de56ae0a315c6756d4ea1f753d5dd362e48a5a4",
+  "calibration_status": "pending_human_calibration",
+  "model_id": "gpt-4.1",
+  "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+}

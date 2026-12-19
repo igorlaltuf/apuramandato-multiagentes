@@ -1,0 +1,50 @@
+{
+  "thread": "real-pilot-20261217-175658",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os três primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade. Consulte também autos de infração do Ibama e do ICMBio e dívida ativa da União na PGFN para os fornecedores enriquecidos. Mostre fontes, datas, situações e cobertura, sem tratar registros como condenação definitiva ou irregularidade na despesa parlamentar.",
+  "trace_id": "01a28526-6fd8-77b7-ae11-5b9e6d1b4a64",
+  "status": "failed",
+  "verdict": null,
+  "semantic_verdict": null,
+  "error": "Especialista não produziu evidência de ferramenta; execução não confirmada",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 0,
+    "trajectory": 0,
+    "issues": [
+      "Evento fora do contrato Envelope",
+      "Evento fora do contrato Envelope",
+      "Delegação especializada sem retorno final"
+    ],
+    "trajectory_issues": [
+      "Especialista obrigatório ausente",
+      "Consenso não executado"
+    ]
+  },
+  "research_status": {},
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28526-6fd8-77b7-ae11-5b9e6d1b4a64?poll=true",
+  "elapsed_seconds": 34.25806833297247,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "failed"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

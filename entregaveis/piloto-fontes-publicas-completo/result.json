@@ -1,0 +1,118 @@
+{
+  "thread": "real-pilot-20261217-180511",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 5,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os 5 primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade. Consulte também autos de infração do Ibama e do ICMBio e dívida ativa da União na PGFN para os fornecedores enriquecidos. Mostre fontes, datas, situações e cobertura, sem tratar registros como condenação definitiva ou irregularidade na despesa parlamentar.",
+  "trace_id": "01a2852d-f586-75e0-98aa-71d02d644009",
+  "status": "awaiting_review",
+  "verdict": {
+    "outcome": "CORRECT",
+    "issues": [
+      "A ausência de registros de sanções e a situação cadastral atual não garantem a regularidade das empresas, conforme indicado nas limitações."
+    ],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "CORRECT",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [
+      "A ausência de registros de sanções e a situação cadastral atual não garantem a regularidade das empresas, conforme indicado nas limitações."
+    ],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+    ],
+    "packet_hash": "c38dfc7cd7ce9c5234b2ecdafeb7f990b29a9bd226aea67faf579d33d90bf0cc",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "dc7d93d55615cf981778204838209f90aef062a4818c3e777db91fe308192e83"
+  },
+  "error": "",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 1,
+    "trajectory": 1,
+    "issues": [],
+    "trajectory_issues": []
+  },
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "32731094000165": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "56935958000129": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    }
+  },
+  "dossier_hash": "27778a4407d3d50b0258200c2cfe32adb66fdc5eefaa77e801bd7bb3c519e083",
+  "profiles": 5,
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2852d-f586-75e0-98aa-71d02d644009?poll=true",
+  "elapsed_seconds": 104.52535472396994,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "__interrupt__"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

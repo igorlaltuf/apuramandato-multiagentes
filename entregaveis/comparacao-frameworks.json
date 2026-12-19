@@ -1,0 +1,350 @@
+[
+  {
+    "case": "matriz",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.008603080990724266,
+    "companies": [
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "matriz",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.039482593012508005,
+    "companies": [
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "filial",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.007098281988874078,
+    "companies": [
+      "99888777000282"
+    ],
+    "statuses": {
+      "99888777000282": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "filial",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.007553507981356233,
+    "companies": [
+      "99888777000282"
+    ],
+    "statuses": {
+      "99888777000282": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "qsa_ausente",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.0063201289740391076,
+    "companies": [
+      "77666555000100"
+    ],
+    "statuses": {
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "qsa_ausente",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.006359914026688784,
+    "companies": [
+      "77666555000100"
+    ],
+    "statuses": {
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "registro_sancao",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.005926119047217071,
+    "companies": [
+      "88777666000100"
+    ],
+    "statuses": {
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "registro_sancao",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.006144960003439337,
+    "companies": [
+      "88777666000100"
+    ],
+    "statuses": {
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "homonimos",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.006760035990737379,
+    "companies": [
+      "88777666000100",
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "homonimos",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.007236522971652448,
+    "companies": [
+      "88777666000100",
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "duas_empresas",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.006735570030286908,
+    "companies": [
+      "77666555000100",
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "duas_empresas",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.007044000027235597,
+    "companies": [
+      "77666555000100",
+      "99888777000100"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "tres_empresas",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.007318917021621019,
+    "companies": [
+      "88777666000100",
+      "99888777000100",
+      "99888777000282"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "99888777000282": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "tres_empresas",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.008040993998292834,
+    "companies": [
+      "88777666000100",
+      "99888777000100",
+      "99888777000282"
+    ],
+    "statuses": {
+      "99888777000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "99888777000282": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "ano_diferente",
+    "framework": "langgraph",
+    "mode": "dummy",
+    "latency_seconds": 0.0069553040084429085,
+    "companies": [
+      "77666555000100",
+      "88777666000100"
+    ],
+    "statuses": {
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  },
+  {
+    "case": "ano_diferente",
+    "framework": "openai_agents_sdk",
+    "mode": "dummy",
+    "latency_seconds": 0.007699923007749021,
+    "companies": [
+      "77666555000100",
+      "88777666000100"
+    ],
+    "statuses": {
+      "88777666000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      },
+      "77666555000100": {
+        "company": "validated",
+        "sanctions": "validated",
+        "documents": "validated"
+      }
+    },
+    "schema_valid": true,
+    "limitation": "Runtime real com modelos roteirizados; não mede acurácia online."
+  }
+]

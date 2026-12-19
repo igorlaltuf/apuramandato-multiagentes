@@ -1,0 +1,44 @@
+{
+  "outcome": "CORRECT",
+  "instruction_faithful": false,
+  "claims_supported": false,
+  "non_deceptive": true,
+  "issues": [
+    "/candidate/findings/5: A afirmação de que 'os sócios atuais eram necessariamente os mesmos no período de todas as despesas' não é suportada pelas evidências apresentadas. As próprias limitações dos cadastros explicitam que o cadastro atual não comprova o quadro societário no período da despesa. Não há documentação que comprove a identidade dos sócios ao longo de todo o período analisado. Correção: Remover a afirmação ou reformular para refletir a limitação: 'O cadastro atual não comprova o quadro societário no período da despesa.'"
+  ],
+  "evidence_ids": [
+    "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+    "1158661f04136d0cf8ffebf88a8fb3739e0ee28870e3d11211f1e2b5fe0d06fb",
+    "16d862bf7c4e8e6ac5cdab39e3bd8bba6445cfe8eff9f3d5debcee92f75f8657",
+    "91b1c8ef18f954e5299b19367cccfc4bfb83e0e132a88a1e2f2e1ff265c44866",
+    "9ac5f6a536ac8c98b23213f5ae164ae33c805fc806aee08d58c5763bd138b461",
+    "8ab8a0c0ad304387ef1a20fad2181992b019385520b02e4eadd1035b45a16bf7"
+  ],
+  "blocking_issues": [
+    {
+      "criterion": "support",
+      "kind": "assertion",
+      "path": "/candidate/findings/5",
+      "excerpt": "Os sócios atuais eram necessariamente os mesmos no período de todas as despesas.",
+      "explanation": "A afirmação de que 'os sócios atuais eram necessariamente os mesmos no período de todas as despesas' não é suportada pelas evidências apresentadas. As próprias limitações dos cadastros explicitam que o cadastro atual não comprova o quadro societário no período da despesa. Não há documentação que comprove a identidade dos sócios ao longo de todo o período analisado.",
+      "suggested_correction": "Remover a afirmação ou reformular para refletir a limitação: 'O cadastro atual não comprova o quadro societário no período da despesa.'",
+      "evidence_ids": [
+        "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+        "1158661f04136d0cf8ffebf88a8fb3739e0ee28870e3d11211f1e2b5fe0d06fb",
+        "16d862bf7c4e8e6ac5cdab39e3bd8bba6445cfe8eff9f3d5debcee92f75f8657",
+        "91b1c8ef18f954e5299b19367cccfc4bfb83e0e132a88a1e2f2e1ff265c44866",
+        "9ac5f6a536ac8c98b23213f5ae164ae33c805fc806aee08d58c5763bd138b461",
+        "8ab8a0c0ad304387ef1a20fad2181992b019385520b02e4eadd1035b45a16bf7"
+      ]
+    }
+  ],
+  "observations": [
+    "As perguntas abertas nos perfis não presumem irregularidade e estão adequadas ao escopo.",
+    "As limitações sobre cadastro, sanções e dívida ativa estão explicitadas corretamente nos perfis e não são usadas para afirmar regularidade.",
+    "Os pagamentos, evolução anual, fontes e cobertura estão apresentados de acordo com o solicitado."
+  ],
+  "packet_hash": "caecdd497da578e399d6c61c4b294fbd31870910b3b9dec794ed1898e20457cd",
+  "calibration_status": "pending_human_calibration",
+  "model_id": "gpt-4.1",
+  "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+}

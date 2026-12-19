@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "cnpj:33927528000160",
+      "label": "SJR IMOVEIS LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:33927528",
+      "label": "Raiz CNPJ 33927528",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:0",
+      "label": "MONICA ROSANE FERNANDES PINHEIRO DE LIMA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:1",
+      "label": "ROGER HILAOKI MACEDO NAGATANI",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:10951191000120",
+      "label": "HUEVOS PRODUCAO E ASSESSORIA LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:10951191",
+      "label": "Raiz CNPJ 10951191",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69:0",
+      "label": "MARIA CAROLINA TREVISAN",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:62570543000100",
+      "label": "ASHLLEY KAROLYNE SANTANA DE MELO",
+      "kind": "company"
+    },
+    {
+      "id": "root:62570543",
+      "label": "Raiz CNPJ 62570543",
+      "kind": "root"
+    },
+    {
+      "id": "deputy:204534",
+      "label": "Tabata Amaral",
+      "kind": "deputy"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b902208c99b3030ea669229cdfb157a2fc269804a33ac8d25cac7721cdeff9d2",
+      "source": "cnpj:33927528000160",
+      "target": "root:33927528",
+      "kind": "establishment",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "d0eb5dd569b9191d54a8e9c3963c8d59a4514b22d654f8df60ba285e1a49bbc0",
+      "source": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:0",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "f19c3ca2a777adc86d5e94106910985887a5420bb3f04a599ee51048b47c1fef",
+      "source": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:1",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "5ddb475215d2fd457fb7a02954cda5a7b321ce99856edcb4992c185602835506",
+      "source": "cnpj:10951191000120",
+      "target": "root:10951191",
+      "kind": "establishment",
+      "evidence_ids": [
+        "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "c2195c360ee5a7c3c97043ac85cf29e473310964d025619769c0026261ef29fb",
+      "source": "qsa:730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69:0",
+      "target": "cnpj:10951191000120",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "4f8ba5e3d3e6b692a1d2df8e3c5a51b50699b80d60ce1ee6227214314d1cc3ac",
+      "source": "cnpj:62570543000100",
+      "target": "root:62570543",
+      "kind": "establishment",
+      "evidence_ids": [
+        "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "71b670f9b3671a64142b729153d8d57d48a27219eb39394fd6d6a90961def299",
+      "source": "deputy:204534",
+      "target": "cnpj:33927528000160",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 12531790,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "c87f216e1deff592dd06b0ed4e23a6eb6f956234fe3eceb77317c8ee5d9bfd8e",
+      "source": "deputy:204534",
+      "target": "cnpj:10951191000120",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 9433355,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "e394ef38418132d70982b59283b164b5b11602efe4d9d93ecf1983257baecc98",
+      "source": "deputy:204534",
+      "target": "cnpj:62570543000100",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 3440000,
+      "label": "CEAP 2025"
+    }
+  ]
+}

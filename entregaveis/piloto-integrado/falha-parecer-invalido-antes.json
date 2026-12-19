@@ -1,0 +1,75 @@
+{
+  "thread": "real-pilot-20261217-165052",
+  "mode": "integrated",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 5,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "instruction": "Mapeie os cinco maiores fornecedores deste deputado em 2024 e 2025. Para os três primeiros consulte cadastro, sanções e documentos da cota. Mostre evolução anual, categorias e pagamentos de outros deputados, com fontes e limitações. Formule perguntas de aprofundamento sem presumir irregularidade.",
+  "trace_id": "01a284e9-ee3f-77bc-aac7-4036d2eb43bc",
+  "status": "failed",
+  "verdict": null,
+  "semantic_verdict": null,
+  "error": "1 validation error for SemanticVerdict\n  Value error, Revisão/correção precisa de justificativa [type=value_error, input_value={'outcome': 'HUMAN_REVIEW...f4b6e3f2be1253b56e5f5']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+  "consensus": null,
+  "coordination_audit": {
+    "step": 0,
+    "trajectory": 0,
+    "issues": [
+      "Evento fora do contrato Envelope",
+      "Evento fora do contrato Envelope",
+      "Delegação especializada sem retorno final"
+    ],
+    "trajectory_issues": [
+      "Especialista obrigatório ausente",
+      "Última versão editorial não auditada",
+      "Consenso não executado"
+    ]
+  },
+  "research_status": {
+    "33927528000160": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "29813266000135": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    },
+    "10951191000120": {
+      "company": "validated",
+      "sanctions": "validated",
+      "documents": "validated"
+    }
+  },
+  "dossier_hash": "bc2b47b3601fc2afb445ed89576190516183e15db7dad639cbd4cc1b5ec51d20",
+  "profiles": 5,
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a284e9-ee3f-77bc-aac7-4036d2eb43bc?poll=true",
+  "elapsed_seconds": 58.76972496602684,
+  "events": [
+    "router",
+    "supervisor",
+    "analyst",
+    "supervisor",
+    "researcher",
+    "supervisor",
+    "blackboard",
+    "supervisor",
+    "editor",
+    "supervisor",
+    "auditor",
+    "supervisor",
+    "failed"
+  ],
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production"
+}

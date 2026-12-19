@@ -1,0 +1,311 @@
+{
+  "summary": {
+    "profiles": [
+      {
+        "cnpj": "32731094000165",
+        "name": "ASHLLEY KAROLYNE SANTANA DE MELO",
+        "total_ceap_brl": "R$ 61.400,00",
+        "annual_brl": {
+          "2024": "R$ 36.800,00",
+          "2025": "R$ 24.600,00"
+        },
+        "categories_brl": {
+          "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": "R$ 61.400,00"
+        },
+        "selected_deputy_brl": "R$ 61.400,00",
+        "selected_share_of_deputy_ceap": "6.29%",
+        "deputies_count": 1,
+        "source_checks": [
+          {
+            "base": "company",
+            "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": "2026-12-17T22:13:28.248420+00:00",
+            "record_count": 1,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+          },
+          {
+            "base": "sanctions",
+            "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+            "status": "no_records",
+            "reference_dates": [
+              "2026-11-13"
+            ],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+          },
+          {
+            "base": "documents",
+            "source": "Normas CEAP",
+            "status": "records_found",
+            "reference_dates": [],
+            "source_urls": [],
+            "consulted_at": null,
+            "record_count": 3,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": ""
+          },
+          {
+            "base": "ibama",
+            "source": "Ibama — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+            ],
+            "consulted_at": "2026-12-17T22:13:28.673093+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+          },
+          {
+            "base": "icmbio",
+            "source": "ICMBio — autos de infração",
+            "status": "no_records",
+            "reference_dates": [],
+            "source_urls": [
+              "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+            ],
+            "consulted_at": "2026-12-17T22:13:28.584616+00:00",
+            "record_count": 0,
+            "records": [],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+          },
+          {
+            "base": "pgfn",
+            "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+            "status": "records_found",
+            "reference_dates": [
+              "2026-09-30"
+            ],
+            "source_urls": [
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+              "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+            ],
+            "consulted_at": "2026-12-17T22:13:28.586468+00:00",
+            "record_count": 5,
+            "records": [
+              {
+                "record_id": "4062600955453",
+                "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+                "date": "18/05/2026",
+                "status": "ATIVA EM COBRANCA",
+                "status_type": "Em cobrança",
+                "uf": "PE",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - CSLL",
+                "sued": "NAO",
+                "amount_cents": 36494,
+                "cnpj": "32731094000165",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_5_202609.csv"
+              },
+              {
+                "record_id": "4022600665006",
+                "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+                "date": "18/05/2026",
+                "status": "ATIVA EM COBRANCA",
+                "status_type": "Em cobrança",
+                "uf": "PE",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - IRPJ",
+                "sued": "NAO",
+                "amount_cents": 60825,
+                "cnpj": "32731094000165",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_5_202609.csv"
+              },
+              {
+                "record_id": "4062600955534",
+                "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+                "date": "18/05/2026",
+                "status": "ATIVA EM COBRANCA",
+                "status_type": "Em cobrança",
+                "uf": "PE",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "Receita da dívida ativa - COFINS",
+                "sued": "NAO",
+                "amount_cents": 38016,
+                "cnpj": "32731094000165",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_5_202609.csv"
+              },
+              {
+                "record_id": "4042207696389",
+                "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+                "date": "19/12/2022",
+                "status": "ATIVA A SER AJUIZADA",
+                "status_type": "Em cobrança",
+                "uf": "PE",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "R D ATIVA - SIMP NAC - MEI",
+                "sued": "NAO",
+                "amount_cents": 306548,
+                "cnpj": "32731094000165",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_5_202609.csv"
+              },
+              {
+                "record_id": "4042401953782",
+                "name": "ASHLLEY KAROLYNE SANTANA DE MELO FOTOGRAFIA",
+                "date": "19/02/2024",
+                "status": "ATIVA A SER AJUIZADA",
+                "status_type": "Em cobrança",
+                "uf": "PE",
+                "debtor_role": "PRINCIPAL",
+                "credit_type": "R D ATIVA - SIMP NAC - MEI",
+                "sued": "NAO",
+                "amount_cents": 145222,
+                "cnpj": "32731094000165",
+                "dataset": "pgfn_sida",
+                "partition": "arquivo_lai_SIDA_5_202609.csv"
+              }
+            ],
+            "truncated": false,
+            "evidence_ids": [
+              "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d"
+            ],
+            "reason": null,
+            "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+          }
+        ],
+        "caveats": [
+          "Participação refere-se à CEAP, não ao faturamento da empresa.",
+          "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+          "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+          "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+          "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+          "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+          "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        ],
+        "questions": [
+          "Quais documentos específicos foram utilizados para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025?",
+          "Quem foram os responsáveis pela seleção e contratação dos serviços prestados pela sua empresa durante o período mencionado?",
+          "Poderia detalhar o objeto contratado em relação aos pagamentos realizados nos anos de 2024 e 2025?",
+          "Como a sua empresa classifica as despesas relacionadas à divulgação da atividade parlamentar, e quais categorias foram utilizadas para os pagamentos realizados?",
+          "Em relação às inscrições na PGFN, poderia esclarecer a situação atual das dívidas ativas registradas e como isso pode impactar a operação da sua empresa?",
+          "Quais medidas a sua empresa está tomando para regularizar as inscrições em dívida ativa que foram identificadas?"
+        ],
+        "evidence_ids": [
+          "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+          "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+      "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+    ]
+  },
+  "round": 1,
+  "votes": [
+    {
+      "agent": "analyst",
+      "score": 3.0,
+      "rationale": "A análise das evidências indica que a empresa de Ashlley Karolyne Santana de Melo possui um montante significativo em dívidas ativas, o que pode impactar sua operação e a regularidade das despesas relacionadas à divulgação da atividade parlamentar. Além disso, a ausência de registros em algumas fontes não garante a regularidade, e a necessidade de esclarecimentos sobre a execução dos serviços e a classificação das despesas sugere que há questões relevantes a serem investigadas. Portanto, a prioridade de aprofundamento é alta.",
+      "evidence_ids": [
+        "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+        "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+      ]
+    },
+    {
+      "agent": "researcher",
+      "score": 3.0,
+      "rationale": "A análise das lacunas documentais e dados cadastrais revela a necessidade de aprofundamento devido à presença de dívidas ativas registradas na PGFN, que indicam uma situação financeira que pode impactar a operação da empresa. Além disso, a falta de documentação específica para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025 é uma lacuna significativa que requer esclarecimentos. As perguntas levantadas também indicam áreas que necessitam de maior investigação para garantir a regularidade e a transparência das operações da empresa.",
+      "evidence_ids": [
+        "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+        "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+      ]
+    },
+    {
+      "agent": "editor",
+      "score": 3.0,
+      "rationale": "A situação financeira da empresa de Ashlley Karolyne Santana de Melo, que inclui dívidas ativas significativas, levanta questões sobre a regularidade e a transparência na execução dos serviços de divulgação da atividade parlamentar. Além disso, a falta de documentação específica sobre a execução dos serviços e a ausência de registros de infrações ambientais indicam a necessidade de um aprofundamento para garantir que os recursos públicos estão sendo utilizados de forma adequada. As perguntas levantadas também sugerem áreas que precisam de mais esclarecimentos, o que justifica uma prioridade alta para investigação.",
+      "evidence_ids": [
+        "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+        "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "votes": [
+        {
+          "agent": "analyst",
+          "score": 3.0,
+          "rationale": "A análise das evidências indica que a empresa de Ashlley Karolyne Santana de Melo possui um montante significativo em dívidas ativas, o que pode impactar sua operação e a regularidade das despesas relacionadas à divulgação da atividade parlamentar. Além disso, a ausência de registros em algumas fontes não garante a regularidade, e a necessidade de esclarecimentos sobre a execução dos serviços e a classificação das despesas sugere que há questões relevantes a serem investigadas. Portanto, a prioridade de aprofundamento é alta.",
+          "evidence_ids": [
+            "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+            "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+          ]
+        },
+        {
+          "agent": "researcher",
+          "score": 3.0,
+          "rationale": "A análise das lacunas documentais e dados cadastrais revela a necessidade de aprofundamento devido à presença de dívidas ativas registradas na PGFN, que indicam uma situação financeira que pode impactar a operação da empresa. Além disso, a falta de documentação específica para comprovar a execução dos serviços de divulgação da atividade parlamentar nos anos de 2024 e 2025 é uma lacuna significativa que requer esclarecimentos. As perguntas levantadas também indicam áreas que necessitam de maior investigação para garantir a regularidade e a transparência das operações da empresa.",
+          "evidence_ids": [
+            "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+            "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+          ]
+        },
+        {
+          "agent": "editor",
+          "score": 3.0,
+          "rationale": "A situação financeira da empresa de Ashlley Karolyne Santana de Melo, que inclui dívidas ativas significativas, levanta questões sobre a regularidade e a transparência na execução dos serviços de divulgação da atividade parlamentar. Além disso, a falta de documentação específica sobre a execução dos serviços e a ausência de registros de infrações ambientais indicam a necessidade de um aprofundamento para garantir que os recursos públicos estão sendo utilizados de forma adequada. As perguntas levantadas também sugerem áreas que precisam de mais esclarecimentos, o que justifica uma prioridade alta para investigação.",
+          "evidence_ids": [
+            "5a33eab4243f419854d7c9d29e0cd9e89c890ccdcc1978716bfa8327b2c6b15d",
+            "c9cfc13f48177a7887496225fcfcbca490743854d10899056a8300918d49cc91"
+          ]
+        }
+      ],
+      "weights": {
+        "analyst": 0.4,
+        "researcher": 0.35,
+        "editor": 0.25
+      },
+      "mean": 3.0,
+      "dispersion": 0.0
+    }
+  ],
+  "weights": {
+    "analyst": 0.4,
+    "researcher": 0.35,
+    "editor": 0.25
+  },
+  "mean": 3.0,
+  "dispersion": 0.0,
+  "status": "consensus",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28629-e053-71d8-bc2b-ebbad6d2bee8?poll=true"
+}

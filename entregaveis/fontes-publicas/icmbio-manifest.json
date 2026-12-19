@@ -1,0 +1,21 @@
+{
+  "dataset": "icmbio",
+  "source": "ICMBio — autos de infração",
+  "source_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx",
+  "catalog_url": "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais",
+  "reference_date": null,
+  "reference_label": "Exportação consultada em 17/12/2026; referência da base não informada no arquivo",
+  "collected_at": "2026-12-17T17:49:31.566265+00:00",
+  "sha256": "23906c52ad3c2a7c5dc26ffd69fa0ba9cde46cc53185d8a67ce5ddacafe9b342",
+  "mode": "integrated",
+  "rows_read": 42560,
+  "records": 3019,
+  "invalid_or_non_company_documents": 39541,
+  "coverage": {
+    "cnpjs": null,
+    "all_partitions_read": true
+  },
+  "partitions": [
+    "vw_4_divulgacao_autos_infracao_"
+  ]
+}

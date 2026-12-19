@@ -1,0 +1,1873 @@
+{
+  "suite": "frameworks",
+  "split": "test",
+  "dataset_hash": "c84f6112950bfcffdc30a6acdbe341672ea56abce9ee7cc42a0ff67a2d7de14b",
+  "mode": "integrated_models_recorded_real_sources",
+  "records": [
+    {
+      "case": "H01",
+      "suite": "frameworks",
+      "variant": "langgraph",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "b091396d78b2f658cbe53f6d20930452310671273ba0cafc6213437fff44671d",
+      "source_preparation_seconds": 13.591290937969461,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 62881,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "20390376000167": {
+          "company": {
+            "status": "validated",
+            "cnpj": "20390376000167",
+            "name": "CARAVELAS CONSULTORIA E COMUNICACAO LTDA.",
+            "qsa": [
+              {
+                "name": "LUIZ OTAVIO BUENO CABRAL",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              },
+              {
+                "name": "TIAGO PARIZ LORENZONI DE OLIVEIRA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "02286479000108": {
+          "company": {
+            "status": "validated",
+            "cnpj": "02286479000108",
+            "name": "LOCALIZA FLEET S.A.",
+            "qsa": [
+              {
+                "name": "BRENO DAVIS CAMPOLINA",
+                "role": "Diretor",
+                "identity_confirmed": false
+              },
+              {
+                "name": "BRUNO SEBASTIAN LASANSKY",
+                "role": "Presidente",
+                "identity_confirmed": false
+              },
+              {
+                "name": "RODRIGO TAVARES GONCALVES DE SOUSA",
+                "role": "Diretor",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 1,
+              "records": [
+                {
+                  "record_id": "WO5HEXT9",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "2023-05-11T00:00:00",
+                  "judgment": null,
+                  "description": "Estacionar veículo do modelo FORD/KA SE 1.0 SD C, placa QPW0689, BELO HORIZONTE/MG, na Praia da Barra Velha, no interior da Reserva Extrativista Marinha de Soure, no dia 29 de abril de 2023,  em desacordo com os objetivos do plano de manejo da UC e com a lei 3.161/2009 que dispõe sobre o acesso de veículos motorizados e animais nas Praias do Município de Soure e dá providências",
+                  "municipality": "Soure",
+                  "uf": "PA",
+                  "process": "02121002252202327",
+                  "series": null,
+                  "amount_cents": 360000,
+                  "cnpj": "02286479000108",
+                  "dataset": "icmbio",
+                  "partition": "vw_4_divulgacao_autos_infracao_"
+                }
+              ]
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 28,
+              "records": [
+                {
+                  "record_id": "152152288",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14364420,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "117972550",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14358220,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "121195716",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1055652,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "121320197",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 2612082,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "123287626",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 10919732,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "123287707",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3182368,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "126781001",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 16359372,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "140497838",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14630189,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "149082916",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1820164,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "149083769",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 23705444,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "154228222",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 12134066,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "154272779",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3966557,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399354662",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 8497944,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399596720",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3864866,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399596925",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 2537969,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399763066",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1652854,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513037",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1542151,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513061",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 9829384,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513070",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1915000,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "408133090",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 7375240,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "c1298f69c72aaa9944086cf2d9a95a541baf534db939a05f9ea2e25fbda1c287",
+        "8f761b3c90d993d1ebf75ecd4b661e1ee2ce15b988f1edcc06761a2df149279a"
+      ],
+      "error": null,
+      "elapsed_seconds": 4.583069238986354,
+      "usage": {
+        "model_calls_with_usage": 2,
+        "input_tokens": 572,
+        "output_tokens": 272,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 118,
+            "output_tokens": 11,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 454,
+            "output_tokens": 261,
+            "source": "langchain_callback"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28620-b3be-7178-bfb7-1e7596ca8032?poll=true"
+    },
+    {
+      "case": "H01",
+      "suite": "frameworks",
+      "variant": "openai_agents_sdk",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "b091396d78b2f658cbe53f6d20930452310671273ba0cafc6213437fff44671d",
+      "source_preparation_seconds": 13.591290937969461,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024
+        ],
+        "deputy_id": 62881,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "20390376000167": {
+          "company": {
+            "status": "validated",
+            "cnpj": "20390376000167",
+            "name": "CARAVELAS CONSULTORIA E COMUNICACAO LTDA.",
+            "qsa": [
+              {
+                "name": "LUIZ OTAVIO BUENO CABRAL",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              },
+              {
+                "name": "TIAGO PARIZ LORENZONI DE OLIVEIRA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "02286479000108": {
+          "company": {
+            "status": "validated",
+            "cnpj": "02286479000108",
+            "name": "LOCALIZA FLEET S.A.",
+            "qsa": [
+              {
+                "name": "BRENO DAVIS CAMPOLINA",
+                "role": "Diretor",
+                "identity_confirmed": false
+              },
+              {
+                "name": "BRUNO SEBASTIAN LASANSKY",
+                "role": "Presidente",
+                "identity_confirmed": false
+              },
+              {
+                "name": "RODRIGO TAVARES GONCALVES DE SOUSA",
+                "role": "Diretor",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 1,
+              "records": [
+                {
+                  "record_id": "WO5HEXT9",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "2023-05-11T00:00:00",
+                  "judgment": null,
+                  "description": "Estacionar veículo do modelo FORD/KA SE 1.0 SD C, placa QPW0689, BELO HORIZONTE/MG, na Praia da Barra Velha, no interior da Reserva Extrativista Marinha de Soure, no dia 29 de abril de 2023,  em desacordo com os objetivos do plano de manejo da UC e com a lei 3.161/2009 que dispõe sobre o acesso de veículos motorizados e animais nas Praias do Município de Soure e dá providências",
+                  "municipality": "Soure",
+                  "uf": "PA",
+                  "process": "02121002252202327",
+                  "series": null,
+                  "amount_cents": 360000,
+                  "cnpj": "02286479000108",
+                  "dataset": "icmbio",
+                  "partition": "vw_4_divulgacao_autos_infracao_"
+                }
+              ]
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 28,
+              "records": [
+                {
+                  "record_id": "152152288",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14364420,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "117972550",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14358220,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "121195716",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1055652,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "121320197",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 2612082,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "123287626",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 10919732,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "123287707",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3182368,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "126781001",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 16359372,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "140497838",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 14630189,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "149082916",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1820164,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "149083769",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 23705444,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "154228222",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 12134066,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "154272779",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3966557,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399354662",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 8497944,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399596720",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 3864866,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399596925",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 2537969,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "399763066",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1652854,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513037",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1542151,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513061",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 9829384,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "402513070",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 1915000,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                },
+                {
+                  "record_id": "408133090",
+                  "name": "LOCALIZA FLEET S.A.",
+                  "date": "03/02/2024",
+                  "status": "PENHORA REGULAR E SUFICIENTE",
+                  "status_type": "Garantia",
+                  "uf": "MG",
+                  "debtor_role": "Principal",
+                  "credit_type": "OUTROS",
+                  "sued": "SIM",
+                  "amount_cents": 7375240,
+                  "cnpj": "02286479000108",
+                  "dataset": "pgfn_previdenciario",
+                  "partition": "arquivo_lai_PREV_6_202609.csv"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "c1298f69c72aaa9944086cf2d9a95a541baf534db939a05f9ea2e25fbda1c287",
+        "8f761b3c90d993d1ebf75ecd4b661e1ee2ce15b988f1edcc06761a2df149279a"
+      ],
+      "error": null,
+      "elapsed_seconds": 6.636637343966868,
+      "usage": {
+        "model_calls_with_usage": 4,
+        "input_tokens": 568,
+        "output_tokens": 100,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 91,
+            "output_tokens": 22,
+            "source": "sdk:manager"
+          },
+          {
+            "input_tokens": 92,
+            "output_tokens": 11,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 233,
+            "output_tokens": 32,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 152,
+            "output_tokens": 35,
+            "source": "sdk:manager"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28620-c767-73e5-bfd0-471e9c9d569a?poll=true"
+    },
+    {
+      "case": "H02",
+      "suite": "frameworks",
+      "variant": "langgraph",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "91614387cd4556c612b9203ff63d8a30018ec1cee39d87329571f4c191b8e51b",
+      "source_preparation_seconds": 8.257298167038243,
+      "split": "test",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 66385,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "10667670000110": {
+          "company": {
+            "status": "validated",
+            "cnpj": "10667670000110",
+            "name": "LELEKA PRODUCOES E LOCACOES LTDA",
+            "qsa": [
+              {
+                "name": "ALEX ANDRADE LOPES",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "21088004000143": {
+          "company": {
+            "status": "validated",
+            "cnpj": "21088004000143",
+            "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+            "qsa": [
+              {
+                "name": "DANIELA ROBERTA DUARTE DA CUNHA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              },
+              {
+                "name": "SERVFAZ SERVICOS DE MAO DE OBRA LTDA",
+                "role": "Sócio",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 6,
+              "records": [
+                {
+                  "record_id": "3261700152491",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - CSLL",
+                  "sued": "NAO",
+                  "amount_cents": 1572745,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3221700013506",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - IRPJ",
+                  "sued": "NAO",
+                  "amount_cents": 3788682,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037408",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 137388,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300039109",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 847229,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037319",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 91591,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300429403",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "26/10/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 2612733,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "error": null,
+      "elapsed_seconds": 3.673584235017188,
+      "usage": {
+        "model_calls_with_usage": 2,
+        "input_tokens": 565,
+        "output_tokens": 270,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 118,
+            "output_tokens": 11,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 447,
+            "output_tokens": 259,
+            "source": "langchain_callback"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28620-e22f-72a2-b166-9e6f0c69d669?poll=true"
+    },
+    {
+      "case": "H02",
+      "suite": "frameworks",
+      "variant": "openai_agents_sdk",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "91614387cd4556c612b9203ff63d8a30018ec1cee39d87329571f4c191b8e51b",
+      "source_preparation_seconds": 8.257298167038243,
+      "split": "test",
+      "scope": {
+        "years": [
+          2025
+        ],
+        "deputy_id": 66385,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "10667670000110": {
+          "company": {
+            "status": "validated",
+            "cnpj": "10667670000110",
+            "name": "LELEKA PRODUCOES E LOCACOES LTDA",
+            "qsa": [
+              {
+                "name": "ALEX ANDRADE LOPES",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "21088004000143": {
+          "company": {
+            "status": "validated",
+            "cnpj": "21088004000143",
+            "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+            "qsa": [
+              {
+                "name": "DANIELA ROBERTA DUARTE DA CUNHA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              },
+              {
+                "name": "SERVFAZ SERVICOS DE MAO DE OBRA LTDA",
+                "role": "Sócio",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 6,
+              "records": [
+                {
+                  "record_id": "3261700152491",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - CSLL",
+                  "sued": "NAO",
+                  "amount_cents": 1572745,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3221700013506",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "22/12/2017",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - IRPJ",
+                  "sued": "NAO",
+                  "amount_cents": 3788682,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037408",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 137388,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300039109",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 847229,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300037319",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "10/01/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 91591,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                },
+                {
+                  "record_id": "3252300429403",
+                  "name": "SERVFAZ SERVICOS DE SEGURANCA LTDA",
+                  "date": "26/10/2023",
+                  "status": "ATIVA NAO AJUIZAVEL NEGOCIADA NO SISPAR",
+                  "status_type": "Benefício Fiscal",
+                  "uf": "PI",
+                  "debtor_role": "PRINCIPAL",
+                  "credit_type": "Receita da dívida ativa - Multa - CLT",
+                  "sued": "NAO",
+                  "amount_cents": 2612733,
+                  "cnpj": "21088004000143",
+                  "dataset": "pgfn_sida",
+                  "partition": "arquivo_lai_SIDA_1_202609.csv"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ],
+      "error": null,
+      "elapsed_seconds": 3.804771075025201,
+      "usage": {
+        "model_calls_with_usage": 4,
+        "input_tokens": 561,
+        "output_tokens": 100,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 91,
+            "output_tokens": 22,
+            "source": "sdk:manager"
+          },
+          {
+            "input_tokens": 92,
+            "output_tokens": 11,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 226,
+            "output_tokens": 32,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 152,
+            "output_tokens": 35,
+            "source": "sdk:manager"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28620-f169-7057-a680-98633750bafd?poll=true"
+    },
+    {
+      "case": "H03",
+      "suite": "frameworks",
+      "variant": "langgraph",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "920a3146030714ab04d3e5b1537f5989d9a588df9ac9d020d5260d63fa73f36e",
+      "source_preparation_seconds": 7.205040569009725,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 66828,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "07319323000191": {
+          "company": {
+            "status": "validated",
+            "cnpj": "07319323000191",
+            "name": "PANTANAL-VEICULOS LTDA",
+            "qsa": [
+              {
+                "name": "MARCIA DIAS YOSHIZAKI SILVA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              },
+              {
+                "name": "NILSON OLIVEIRA SILVA",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "46933438000123": {
+          "company": {
+            "status": "validated",
+            "cnpj": "46933438000123",
+            "name": "AUTO POSTO BRASIL DE FERNANDOPOLIS LTDA",
+            "qsa": [
+              {
+                "name": "MARA LIGIA ZAMPIER MANTELLI",
+                "role": "Sócio",
+                "identity_confirmed": false
+              },
+              {
+                "name": "WILSON CARLOS MANTELLI",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac"
+      ],
+      "error": null,
+      "elapsed_seconds": 3.7746231589699164,
+      "usage": {
+        "model_calls_with_usage": 2,
+        "input_tokens": 570,
+        "output_tokens": 284,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 118,
+            "output_tokens": 11,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 452,
+            "output_tokens": 273,
+            "source": "langchain_callback"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28621-012a-75b8-881b-0b6b8a6e218d?poll=true"
+    },
+    {
+      "case": "H03",
+      "suite": "frameworks",
+      "variant": "openai_agents_sdk",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "920a3146030714ab04d3e5b1537f5989d9a588df9ac9d020d5260d63fa73f36e",
+      "source_preparation_seconds": 7.205040569009725,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 66828,
+        "cnpjs": [],
+        "category": null,
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": false,
+      "error": "ValueError",
+      "error_message": "SDK não executou a consulta de fontes",
+      "elapsed_seconds": 2.8817798690288328,
+      "usage": {
+        "model_calls_with_usage": 3,
+        "input_tokens": 327,
+        "output_tokens": 69,
+        "tool_calls": [],
+        "calls": [
+          {
+            "input_tokens": 91,
+            "output_tokens": 21,
+            "source": "sdk:manager"
+          },
+          {
+            "input_tokens": 91,
+            "output_tokens": 26,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 145,
+            "output_tokens": 22,
+            "source": "sdk:manager"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28621-10c2-7471-bc0e-431e6dd05359?poll=true"
+    },
+    {
+      "case": "H04",
+      "suite": "frameworks",
+      "variant": "langgraph",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "5544b983de02c7c5c368ce40c2e968fad3c931250ccf57d62f3b5f0a1f768b96",
+      "source_preparation_seconds": 7.261989018006716,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 69871,
+        "cnpjs": [],
+        "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "39227792000177": {
+          "company": {
+            "status": "validated",
+            "cnpj": "39227792000177",
+            "name": "39.227.792 EMIC DE SOUZA REIS",
+            "qsa": [],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "38343508000165": {
+          "company": {
+            "status": "validated",
+            "cnpj": "38343508000165",
+            "name": "JOY COMUNICACAO GRAFICA LTDA",
+            "qsa": [
+              {
+                "name": "NOEL DA SILVA VILELA FILHO",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "6e854abe94a9ac9c2b0305f65e7f4f38336d31191cb68270b90a5d0d0bab6045",
+        "a7a612d7b08ef9a797f970599c59057739a38e11e7aa874dbd1ebea80af78533"
+      ],
+      "error": null,
+      "elapsed_seconds": 6.320079753990285,
+      "usage": {
+        "model_calls_with_usage": 2,
+        "input_tokens": 573,
+        "output_tokens": 277,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 118,
+            "output_tokens": 11,
+            "source": "langchain_callback"
+          },
+          {
+            "input_tokens": 455,
+            "output_tokens": 266,
+            "source": "langchain_callback"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28621-1ce1-742b-b3b8-41a957299437?poll=true"
+    },
+    {
+      "case": "H04",
+      "suite": "frameworks",
+      "variant": "openai_agents_sdk",
+      "model_mode": "integrated",
+      "source_mode": "recorded_real_services",
+      "source_hash": "5544b983de02c7c5c368ce40c2e968fad3c931250ccf57d62f3b5f0a1f768b96",
+      "source_preparation_seconds": 7.261989018006716,
+      "split": "test",
+      "scope": {
+        "years": [
+          2024,
+          2025
+        ],
+        "deputy_id": 69871,
+        "cnpjs": [],
+        "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+        "limit": 2,
+        "enrich_limit": 2,
+        "version": 1
+      },
+      "contract_passed": true,
+      "source_signature": {
+        "39227792000177": {
+          "company": {
+            "status": "validated",
+            "cnpj": "39227792000177",
+            "name": "39.227.792 EMIC DE SOUZA REIS",
+            "qsa": [],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        },
+        "38343508000165": {
+          "company": {
+            "status": "validated",
+            "cnpj": "38343508000165",
+            "name": "JOY COMUNICACAO GRAFICA LTDA",
+            "qsa": [
+              {
+                "name": "NOEL DA SILVA VILELA FILHO",
+                "role": "Sócio-Administrador",
+                "identity_confirmed": false
+              }
+            ],
+            "qsa_available": true
+          },
+          "sanctions": {
+            "status": "validated",
+            "reference_date": "2026-11-13",
+            "records": []
+          },
+          "documents_status": "validated",
+          "public_sources": {
+            "ibama": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "icmbio": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            },
+            "pgfn": {
+              "status": "validated",
+              "record_count": 0,
+              "records": []
+            }
+          }
+        }
+      },
+      "evidence_ids": [
+        "6e854abe94a9ac9c2b0305f65e7f4f38336d31191cb68270b90a5d0d0bab6045",
+        "a7a612d7b08ef9a797f970599c59057739a38e11e7aa874dbd1ebea80af78533"
+      ],
+      "error": null,
+      "elapsed_seconds": 3.4987582759931684,
+      "usage": {
+        "model_calls_with_usage": 4,
+        "input_tokens": 556,
+        "output_tokens": 94,
+        "tool_calls": [
+          "consult_sources"
+        ],
+        "calls": [
+          {
+            "input_tokens": 91,
+            "output_tokens": 19,
+            "source": "sdk:manager"
+          },
+          {
+            "input_tokens": 89,
+            "output_tokens": 11,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 231,
+            "output_tokens": 28,
+            "source": "sdk:researcher"
+          },
+          {
+            "input_tokens": 145,
+            "output_tokens": 36,
+            "source": "sdk:manager"
+          }
+        ],
+        "cost": null,
+        "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+      },
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28621-36b1-75c8-b445-e7738780f319?poll=true"
+    }
+  ],
+  "variants": {
+    "langgraph": {
+      "executions": 4,
+      "contract_passed": 4,
+      "mean_seconds": 4.587839096740936,
+      "input_tokens": 2280,
+      "output_tokens": 1103
+    },
+    "openai_agents_sdk": {
+      "executions": 4,
+      "contract_passed": 3,
+      "mean_seconds": 4.205486641003517,
+      "input_tokens": 2012,
+      "output_tokens": 363
+    }
+  },
+  "limits": [
+    "Uma execução por caso/variante; não estima significância estatística.",
+    "Fontes reais coletadas uma vez por caso; preparo de fontes excluído da latência pareada.",
+    "Tokens observados; custo monetário não inventado; qualidade humana não rotulada.",
+    "Frameworks comparam componente de pesquisa; raciocínios comparam análise+pesquisa; versões comparam fluxo completo."
+  ],
+  "implementation_stage": "before_priority_projection_and_boundary_policy_fixes"
+}

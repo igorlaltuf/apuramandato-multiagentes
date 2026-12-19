@@ -1,0 +1,101 @@
+{
+  "inspected_at": "2026-12-19T02:29:43.786460+00:00",
+  "request_id": "565d329e-ae31-4eff-9ab8-a97231c3d3a7",
+  "thread_id": "real-pilot-20261217-180511",
+  "instruction": "Os 5 maiores fornecedores da Tabata tem divida com a uniao?",
+  "submitted_scope": {
+    "category": null,
+    "cnpjs": [],
+    "deputy_id": null,
+    "enrich_limit": 3,
+    "limit": 5,
+    "version": 1,
+    "years": [
+      2024,
+      2025
+    ]
+  },
+  "status": "awaiting_review",
+  "deterministic_outcome": "PASS",
+  "semantic_outcome": "PASS",
+  "semantic_observations": [
+    "Para Facebook Serviços Online do Brasil Ltda. e Cia Aérea - AZUL, a consulta de dívida ativa não foi realizada devido ao limite de enriquecimento, o que está explicitado nos perfis e não compromete a resposta ao pedido, pois a limitação é informada de modo transparente.",
+    "As respostas não afirmam regularidade nem ausência de infrações, apenas relatam o resultado das consultas disponíveis, com ressalvas adequadas sobre limitações de cobertura e significado dos registros."
+  ],
+  "trace_root_id": "01a28c1c-57bd-75ff-8254-bde128a5232d",
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28c1c-57bd-75ff-8254-bde128a5232d?poll=true",
+  "trace_remote_verified": true,
+  "technical_execution_error": false,
+  "question_answered_correctly": false,
+  "findings": [
+    "deputy_id null despite explicit reference to Tabata; global multi-deputy supplier ranking executed",
+    "only three of five ranked companies researched",
+    "semantic auditor incorrectly accepted incomplete coverage and missed missing deputy filter"
+  ],
+  "correct_deputy": {
+    "id": 204534,
+    "name": "Tabata Amaral",
+    "source": "local CEAP payments"
+  },
+  "profiles_actually_returned": [
+    {
+      "name": "TAM LINHAS AEREAS S/A.",
+      "cnpj": "02012862000160",
+      "pgfn_status": "records_found",
+      "pgfn_record_count": 34,
+      "reference_dates": [
+        "2026-09-30"
+      ]
+    },
+    {
+      "name": "PANTANAL VEÍCULOS LTDA.",
+      "cnpj": "07319323000191",
+      "pgfn_status": "no_records",
+      "pgfn_record_count": 0,
+      "reference_dates": [
+        "2026-09-30"
+      ]
+    },
+    {
+      "name": "Gol Linhas Aereas S.A.",
+      "cnpj": "07575651000159",
+      "pgfn_status": "records_found",
+      "pgfn_record_count": 294,
+      "reference_dates": [
+        "2026-09-30"
+      ]
+    },
+    {
+      "name": "Facebook Serviços Online do Brasil ltda.",
+      "cnpj": "13347016000117",
+      "pgfn_status": "not_consulted",
+      "pgfn_record_count": null,
+      "reference_dates": []
+    },
+    {
+      "name": "Cia Aérea - AZUL",
+      "cnpj": "09296295000160",
+      "pgfn_status": "not_consulted",
+      "pgfn_record_count": null,
+      "reference_dates": []
+    }
+  ],
+  "ranking_evidence": [
+    {
+      "id": "9485468d1b562bb9ff76257f10cb7cb6b78e9224e46aef61371c23c535ebc0ec",
+      "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?,?) AND valid_cnpj(cnpj)=1 GROUP BY cnpj HAVING COUNT(DISTINCT deputy_id)>1 ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+      "parameters": [
+        2024,
+        2025,
+        5
+      ]
+    }
+  ],
+  "fix_applied": false,
+  "next_action": "Resolve or request the deputy filter before execution; align requested research coverage; strengthen audit of original request vs actual scope",
+  "follow_up": {
+    "status": "fixed_and_verified",
+    "artifact": "entregaveis/correcao-inc008/result.json",
+    "original_execution_preserved": true
+  }
+}

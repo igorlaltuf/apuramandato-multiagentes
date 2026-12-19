@@ -1,0 +1,19 @@
+{
+  "source": "CEIS/CNEP sintéticos",
+  "reference_date": "2026-12-16",
+  "loaded": [
+    "ceis",
+    "cnep"
+  ],
+  "records": [
+    {
+      "id": "SYN-001",
+      "cnpj": "88777666000100",
+      "cadastro": "ceis",
+      "categoria": "Exemplo didático",
+      "inicio": "2024-01-01",
+      "fim": "2024-06-01",
+      "observacoes": "Registro sintético; não representa sanção real."
+    }
+  ]
+}

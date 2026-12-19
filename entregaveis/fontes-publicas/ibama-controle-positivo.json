@@ -1,0 +1,50 @@
+{
+  "source": "Ibama — autos de infração",
+  "cnpj": "07345440000120",
+  "status": "validated",
+  "consulted_at": "2026-12-17T17:54:33.590717+00:00",
+  "record_count": 1,
+  "reason": null,
+  "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+  "snapshots": [
+    {
+      "dataset": "ibama",
+      "source": "Ibama — autos de infração",
+      "source_url": "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0",
+      "reference_date": "2026-12-16",
+      "reference_label": "Atualização do relatório informada nos registros; sem data para resposta vazia",
+      "collected_at": "2026-12-17T17:54:33.590717+00:00",
+      "sha256": "fbd76dcc5f2cb8c60157d030f646ffe57723f4661635a4f80cfd7c0962382088",
+      "mode": "integrated",
+      "coverage": {
+        "cnpjs": [
+          "07345440000120"
+        ],
+        "all_partitions_read": true,
+        "where": "cpf_cnpj_infrator IN ('07345440000120','07.345.440/0001-20')",
+        "layer": "autos_de_infracao_p",
+        "source_features": 1,
+        "identical_duplicates_removed": 0
+      }
+    }
+  ],
+  "records": [
+    {
+      "dataset": "ibama",
+      "cnpj": "07345440000120",
+      "record_id": "1092",
+      "auto_sequence": 691556,
+      "series": "A",
+      "status": "Lavrado",
+      "administrative_status": null,
+      "cancelled": "N",
+      "amount_cents": 693200,
+      "date": "1980-02-08T03:00:00+00:00",
+      "description": "RECEBIMENTO DE MADEIRA SEM A COBERTURA DA GUIA FLORESTAL",
+      "municipality": "FORTALEZA",
+      "uf": "CE",
+      "process": "02007000101198021"
+    }
+  ],
+  "truncated": false
+}

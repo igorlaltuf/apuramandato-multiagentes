@@ -1,0 +1,519 @@
+[
+  {
+    "id": "R01",
+    "question": "Mapeie os cinco maiores fornecedores do deputado em 2024 e 2025; pesquise cadastro, sanções, autos Ibama/ICMBio, dívida ativa PGFN e normas CEAP para os cinco. Apresente pagamentos, evolução anual, fontes, cobertura e perguntas abertas sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [],
+      "category": null,
+      "limit": 5,
+      "enrich_limit": 5,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "33927528000160": 12531790,
+        "29813266000135": 10300000,
+        "10951191000120": 9433355,
+        "32731094000165": 6140000,
+        "56935958000129": 5320500
+      },
+      "ceap_total_cents": 45178454748,
+      "deputy_total_cents": 97648009,
+      "profiles": {
+        "33927528000160": {
+          "total_cents": 12531790,
+          "annual": {
+            "2025": 12531790
+          },
+          "categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_totals": {
+            "204534": 12531790
+          },
+          "selected_deputy_cents": 12531790,
+          "selected_annual": {
+            "2025": 12531790
+          },
+          "selected_categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          }
+        },
+        "29813266000135": {
+          "total_cents": 10300000,
+          "annual": {
+            "2024": 7900000,
+            "2025": 2400000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10300000
+          },
+          "deputy_totals": {
+            "204534": 10300000
+          },
+          "selected_deputy_cents": 10300000,
+          "selected_annual": {
+            "2024": 7900000,
+            "2025": 2400000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10300000
+          }
+        },
+        "10951191000120": {
+          "total_cents": 9433355,
+          "annual": {
+            "2025": 9433355
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          },
+          "deputy_totals": {
+            "204534": 9433355
+          },
+          "selected_deputy_cents": 9433355,
+          "selected_annual": {
+            "2025": 9433355
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          }
+        },
+        "32731094000165": {
+          "total_cents": 6140000,
+          "annual": {
+            "2024": 3680000,
+            "2025": 2460000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 6140000
+          },
+          "deputy_totals": {
+            "204534": 6140000
+          },
+          "selected_deputy_cents": 6140000,
+          "selected_annual": {
+            "2024": 3680000,
+            "2025": 2460000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 6140000
+          }
+        },
+        "56935958000129": {
+          "total_cents": 5320500,
+          "annual": {
+            "2024": 5320500
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          },
+          "deputy_totals": {
+            "204534": 5320500
+          },
+          "selected_deputy_cents": 5320500,
+          "selected_annual": {
+            "2024": 5320500
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          }
+        }
+      }
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "question": "Mapeie os três maiores fornecedores do deputado em 2024, com pagamentos, cadastro, sanções, fontes ambientais e PGFN, limitações e perguntas sobre os documentos.",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [],
+      "category": null,
+      "limit": 3,
+      "enrich_limit": 3,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "29813266000135": 7900000,
+        "56935958000129": 5320500,
+        "32731094000165": 3680000
+      },
+      "ceap_total_cents": 21143706903,
+      "deputy_total_cents": 47148601,
+      "profiles": {
+        "29813266000135": {
+          "total_cents": 7900000,
+          "annual": {
+            "2024": 7900000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7900000
+          },
+          "deputy_totals": {
+            "204534": 7900000
+          },
+          "selected_deputy_cents": 7900000,
+          "selected_annual": {
+            "2024": 7900000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7900000
+          }
+        },
+        "56935958000129": {
+          "total_cents": 5320500,
+          "annual": {
+            "2024": 5320500
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          },
+          "deputy_totals": {
+            "204534": 5320500
+          },
+          "selected_deputy_cents": 5320500,
+          "selected_annual": {
+            "2024": 5320500
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 5320500
+          }
+        },
+        "32731094000165": {
+          "total_cents": 3680000,
+          "annual": {
+            "2024": 3680000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3680000
+          },
+          "deputy_totals": {
+            "204534": 3680000
+          },
+          "selected_deputy_cents": 3680000,
+          "selected_annual": {
+            "2024": 3680000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3680000
+          }
+        }
+      }
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "question": "Mapeie os três maiores fornecedores do deputado em 2025 e apresente pagamentos, cadastro, sanções, fontes ambientais e PGFN, limitações e perguntas documentais.",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [],
+      "category": null,
+      "limit": 3,
+      "enrich_limit": 3,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "33927528000160": 12531790,
+        "10951191000120": 9433355,
+        "62570543000100": 3440000
+      },
+      "ceap_total_cents": 24034747845,
+      "deputy_total_cents": 50499408,
+      "profiles": {
+        "33927528000160": {
+          "total_cents": 12531790,
+          "annual": {
+            "2025": 12531790
+          },
+          "categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_totals": {
+            "204534": 12531790
+          },
+          "selected_deputy_cents": 12531790,
+          "selected_annual": {
+            "2025": 12531790
+          },
+          "selected_categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          }
+        },
+        "10951191000120": {
+          "total_cents": 9433355,
+          "annual": {
+            "2025": 9433355
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          },
+          "deputy_totals": {
+            "204534": 9433355
+          },
+          "selected_deputy_cents": 9433355,
+          "selected_annual": {
+            "2025": 9433355
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+          }
+        },
+        "62570543000100": {
+          "total_cents": 3440000,
+          "annual": {
+            "2025": 3440000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+          },
+          "deputy_totals": {
+            "204534": 3440000
+          },
+          "selected_deputy_cents": 3440000,
+          "selected_annual": {
+            "2025": 3440000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+          }
+        }
+      }
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "question": "Apure os pagamentos de 2024 e 2025 ao CNPJ informado, cadastro, sanções, autos ambientais e inscrições PGFN; preserve datas e cobertura e formule perguntas sem pressupor irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [
+        "32731094000165"
+      ],
+      "category": null,
+      "limit": 1,
+      "enrich_limit": 1,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "32731094000165": 6140000
+      },
+      "ceap_total_cents": 45178454748,
+      "deputy_total_cents": 97648009,
+      "profiles": {
+        "32731094000165": {
+          "total_cents": 6140000,
+          "annual": {
+            "2024": 3680000,
+            "2025": 2460000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 6140000
+          },
+          "deputy_totals": {
+            "204534": 6140000
+          },
+          "selected_deputy_cents": 6140000,
+          "selected_annual": {
+            "2024": 3680000,
+            "2025": 2460000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 6140000
+          }
+        }
+      }
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "question": "Apure os pagamentos de 2025 ao CNPJ informado, o objeto classificado na CEAP, cadastro, sanções, autos ambientais e PGFN. Apresente fontes e perguntas abertas.",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 204534,
+      "cnpjs": [
+        "33927528000160"
+      ],
+      "category": null,
+      "limit": 1,
+      "enrich_limit": 1,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "33927528000160": 12531790
+      },
+      "ceap_total_cents": 24034747845,
+      "deputy_total_cents": 50499408,
+      "profiles": {
+        "33927528000160": {
+          "total_cents": 12531790,
+          "annual": {
+            "2025": 12531790
+          },
+          "categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_totals": {
+            "204534": 12531790
+          },
+          "selected_deputy_cents": 12531790,
+          "selected_annual": {
+            "2025": 12531790
+          },
+          "selected_categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          }
+        }
+      }
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "question": "Consulte os fornecedores do identificador parlamentar informado em 2024 e 2025. Se não houver registros no recorte, declare o resultado e a cobertura sem inventar fornecedores.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 999999,
+      "cnpjs": [],
+      "category": null,
+      "limit": 3,
+      "enrich_limit": 3,
+      "version": 1
+    },
+    "reference": {
+      "companies": {},
+      "ceap_total_cents": 45178454748,
+      "deputy_total_cents": 0,
+      "profiles": {}
+    },
+    "split": "development",
+    "data_mode": "integrated",
+    "reference_method": "Decimal e linhas originais persistidas; sem analyze() ou SUM SQL",
+    "reference_limit": "Não é auditoria independente da importação ou da veracidade da fonte.",
+    "source_snapshots": [
+      {
+        "hash": "29d834c73b434375189a8df21e7ae69d9c1625105b1f6cf021b6404572d2c082",
+        "source": "https://www.camara.leg.br/cotas/Ano-2024.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2024\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      },
+      {
+        "hash": "21af6df198a2f56aaaa80cf89b824abfbbc82c49a3738ef26f48dd8a2e1c2b21",
+        "source": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip — snapshot local reaproveitado do ApuraMandato",
+        "coverage": "{\"2025\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+        "reference_date": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "migration": "001_pgvector.sql",
+  "http_status": 201,
+  "applied": true,
+  "table_available": true,
+  "function_available": true
+}

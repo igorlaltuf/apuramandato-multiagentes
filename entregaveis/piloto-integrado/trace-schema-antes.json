@@ -1,0 +1,38 @@
+{
+  "root_trace_id": "01a284e6-c6ed-73bb-a2f3-b923bac365a8",
+  "root_trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a284e6-c6ed-73bb-a2f3-b923bac365a8?poll=true",
+  "trace_read_success": true,
+  "failed_spans": [
+    {
+      "id": "01a284e7-5b5a-72f4-8f0f-ae4e4ce83126",
+      "name": "LangGraph",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    },
+    {
+      "id": "01a284e7-5bad-77aa-85be-312360de3e8a",
+      "name": "execute",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    },
+    {
+      "id": "01a284e7-5bb5-71c2-92db-f62d09575602",
+      "name": "EditorialText_bounded_schema_retry",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    },
+    {
+      "id": "01a284e7-5bb6-7445-9a67-786696bb7cbb",
+      "name": "EditorialText_attempt_1",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    },
+    {
+      "id": "01a284e7-5bb7-74ea-94cd-0629cc0df69d",
+      "name": "RunnableSequence",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    },
+    {
+      "id": "01a284e7-5bb8-7792-a9b0-745dbf44bf49",
+      "name": "ChatOpenAI",
+      "error": "OpenAIInvalidRequestError(\"Error code: 400 - Invalid schema for response_format 'EditorialText': In context=(), 'required' is required to be supplied and to be an array including every key in properties. Extra required key 'questions' supplied.\")Traceback (most recent call last):\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/langchain_openai/chat_models/base.py\", line 2034, in _generate\n    self.root_client.chat.completions.with_raw_response.parse(**payload)\n\n\n  File \"/home/laltuf/repositorios/projeto-multi-agentes/.venv/lib/python3.12/site-packages/openai/_legacy_response.py\", line 368, in wrapped\n    return cast(LegacyAPIResponse[R], func(*arg"
+    }
+  ],
+  "environment": "integrated_local_not_production"
+}

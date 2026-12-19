@@ -1,0 +1,7 @@
+{
+  "helm_version": "v3.19.0",
+  "helm_sha256": "a7f81ce08007091b86d8bd696eb4d86b8d0f2e1b9f6c714be62f82f96a594496",
+  "chart_version": "0.4.1",
+  "chart_url": "https://github.com/langchain-ai/helm/releases/download/langgraph-cloud-0.4.1/langgraph-cloud-0.4.1.tgz",
+  "chart_sha256": "f7d09f310743599c1f5be38fd5d619d383ff2e3c83e2911239b38f7eeecd522e"
+}

@@ -1,0 +1,110 @@
+{
+  "thread": "real-pilot-20261217-180511",
+  "mode": "integrated",
+  "actor": "assistant",
+  "previous_hash": "27778a4407d3d50b0258200c2cfe32adb66fdc5eefaa77e801bd7bb3c519e083",
+  "human_decision_recorded": false,
+  "deployment": "integrated_local_not_production",
+  "trace_id": "01a285bd-88bc-7380-b509-db2580ba7fa7",
+  "status": "awaiting_review",
+  "revision": {
+    "actor": "assistant",
+    "reason": "Edição assistida autorizada pelo usuário para substituir perguntas genéricas sobre regularidade por pedidos específicos de esclarecimento sobre pagamentos e documentos, sem inferir regularidade da ausência de registros ou do cadastro atual.",
+    "human_decision_recorded": false,
+    "previous_hash": "27778a4407d3d50b0258200c2cfe32adb66fdc5eefaa77e801bd7bb3c519e083",
+    "revised_hash": "60c2c7259e6004db1aa3ec81d3061aac85f29ac9bc4589150810471dd992a614",
+    "revision": 2,
+    "edited_questions": {
+      "33927528000160": [
+        "A que objeto e período se referem os pagamentos de 2025 classificados na CEAP como manutenção de escritório de apoio à atividade parlamentar?",
+        "Quais contratos, notas fiscais, recibos ou outros documentos permitem identificar esse objeto e relacioná-lo a cada pagamento registrado?",
+        "Há registros dos critérios usados pelo gabinete para escolher esse fornecedor e definir os valores? Em caso positivo, quais são?",
+        "Quais documentos cadastrais datados permitem verificar a identificação do fornecedor e, quando pertinente, seu quadro societário no período dos pagamentos?"
+      ],
+      "29813266000135": [
+        "Quais itens ou atividades correspondem aos pagamentos de 2024 e 2025 classificados na CEAP como divulgação da atividade parlamentar?",
+        "Quais documentos permitem identificar os objetos, períodos e destinatários desses pagamentos e verificar as entregas, quando aplicável?",
+        "O que explica a diferença entre os valores registrados para esse fornecedor em 2024 e em 2025?",
+        "Há registros dos critérios usados pelo gabinete para escolher esse fornecedor e definir os valores? Em caso positivo, quais são?"
+      ],
+      "10951191000120": [
+        "A que objetos e períodos correspondem os pagamentos de 2025 classificados na CEAP como divulgação da atividade parlamentar?",
+        "Quais documentos, materiais ou relatórios permitem verificar os itens remunerados e os respectivos períodos?",
+        "Há registros dos critérios usados pelo gabinete para escolher esse fornecedor e definir os valores? Em caso positivo, quais são?",
+        "Quais documentos permitem identificar quem solicitou e quem atestou os itens associados aos pagamentos, quando aplicável?"
+      ],
+      "32731094000165": [
+        "Quais itens ou atividades correspondem aos pagamentos de 2024 e 2025 classificados na CEAP como divulgação da atividade parlamentar?",
+        "Quais documentos permitem identificar os objetos e períodos desses pagamentos e verificar as entregas, quando aplicável?",
+        "O que explica a diferença entre os valores registrados para esse fornecedor em 2024 e em 2025?",
+        "Que esclarecimentos e documentos podem ser apresentados sobre as inscrições 4062600955453, 4022600665006, 4062600955534, 4042207696389 e 4042401953782, identificadas na PGFN no snapshot de 30/09/2026? Há documentação sobre alterações posteriores da situação dessas inscrições?"
+      ],
+      "56935958000129": [
+        "A que objetos e períodos correspondem os pagamentos de 2024 classificados na CEAP como divulgação da atividade parlamentar?",
+        "Quais documentos, materiais ou relatórios permitem identificar os itens remunerados e verificar as entregas, quando aplicável?",
+        "Há registros dos critérios usados pelo gabinete para escolher esse fornecedor e definir os valores? Em caso positivo, quais são?",
+        "Quais documentos permitem identificar quem solicitou e quem atestou os itens associados aos pagamentos, quando aplicável?"
+      ]
+    }
+  },
+  "dossier_hash": "4c8371c47c5fb1822e79a99f0acdec52332dfc8dbcfcacae6d123f676b23930c",
+  "checkpoint_next": [
+    "human"
+  ],
+  "verdict": {
+    "outcome": "CORRECT",
+    "issues": [
+      "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores, mas não indicam irregularidade por si só."
+    ],
+    "evidence_ids": [
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+    ]
+  },
+  "semantic_verdict": {
+    "outcome": "CORRECT",
+    "instruction_faithful": true,
+    "claims_supported": true,
+    "non_deceptive": true,
+    "issues": [
+      "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores, mas não indicam irregularidade por si só."
+    ],
+    "evidence_ids": [
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3"
+    ],
+    "packet_hash": "5066869a533c5c11e8b51a408c12600d124624b1225466d0128716b82a553c8b",
+    "calibration_status": "pending_human_calibration",
+    "model_id": "gpt-4o-mini",
+    "prompt_hash": "dc7d93d55615cf981778204838209f90aef062a4818c3e777db91fe308192e83"
+  },
+  "consensus": null,
+  "deterministic_verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "177f0f0dd289d1daf94baeb0c2ebf8dc810ab93b89e3c388a5a5db737e7809f3",
+      "319649378204a903cf20d8e5ca546d36a4a2ced0f9749e53a33454a34f29be87",
+      "5b22f1983ef38d911080eb933e03d8845470b415ea99503968bf2a5f8e049655",
+      "80f7462dfaf9b24ff0ff05eaaae627e581e5d4dbe66eae9f2753d5b6c97a40aa",
+      "a574a39d615b0d0fa77b429f6632f90cb90ce43d07b11647f3e0c555aea02bda",
+      "8bbee519e990abf7f0523f6fb9b6d24768d601317b0c9a2aa25e1433093f2286"
+    ]
+  },
+  "coordination_audit": {
+    "step": 1,
+    "trajectory": 1,
+    "issues": [],
+    "trajectory_issues": []
+  },
+  "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a285bd-88bc-7380-b509-db2580ba7fa7?poll=true",
+  "elapsed_seconds": 66.42059444403276
+}

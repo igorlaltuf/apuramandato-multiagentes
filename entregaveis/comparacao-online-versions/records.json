@@ -1,0 +1,1102 @@
+[
+  {
+    "case": "H01",
+    "suite": "versions",
+    "variant": "v2",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "b091396d78b2f658cbe53f6d20930452310671273ba0cafc6213437fff44671d",
+    "source_preparation_seconds": 13.591290937969461,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 62881,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+        "c1298f69c72aaa9944086cf2d9a95a541baf534db939a05f9ea2e25fbda1c287",
+        "8f761b3c90d993d1ebf75ecd4b661e1ee2ce15b988f1edcc06761a2df149279a"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 47.636226720002014,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 52489,
+      "output_tokens": 2927,
+      "tool_calls": [
+        "query_payments",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 195,
+          "output_tokens": 40,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 111,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 175,
+          "output_tokens": 29,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 1974,
+          "output_tokens": 561,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 85,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 277,
+          "output_tokens": 11,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 613,
+          "output_tokens": 398,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 75,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 14674,
+          "output_tokens": 225,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 90,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 12777,
+          "output_tokens": 246,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 118,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6805,
+          "output_tokens": 313,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6809,
+          "output_tokens": 229,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6808,
+          "output_tokens": 295,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 101,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28620-b3c0-77d5-883c-cea2d3c01e98?poll=true"
+  },
+  {
+    "case": "H01",
+    "suite": "versions",
+    "variant": "v3",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "b091396d78b2f658cbe53f6d20930452310671273ba0cafc6213437fff44671d",
+    "source_preparation_seconds": 13.591290937969461,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 62881,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+        "c1298f69c72aaa9944086cf2d9a95a541baf534db939a05f9ea2e25fbda1c287",
+        "8f761b3c90d993d1ebf75ecd4b661e1ee2ce15b988f1edcc06761a2df149279a"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 43.13355088001117,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 52557,
+      "output_tokens": 2997,
+      "tool_calls": [
+        "query_payments",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 195,
+          "output_tokens": 39,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 85,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 175,
+          "output_tokens": 11,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 1974,
+          "output_tokens": 627,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 124,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 277,
+          "output_tokens": 11,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 613,
+          "output_tokens": 396,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 78,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 14674,
+          "output_tokens": 242,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 187,
+          "output_tokens": 90,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 12794,
+          "output_tokens": 252,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 75,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6822,
+          "output_tokens": 327,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6826,
+          "output_tokens": 221,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6825,
+          "output_tokens": 312,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 107,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28621-6fa3-7229-9eac-672ac0376ff7?poll=true"
+  },
+  {
+    "case": "H02",
+    "suite": "versions",
+    "variant": "v2",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "91614387cd4556c612b9203ff63d8a30018ec1cee39d87329571f4c191b8e51b",
+    "source_preparation_seconds": 8.257298167038243,
+    "split": "test",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 66385,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 43.51273451099405,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 35429,
+      "output_tokens": 3063,
+      "tool_calls": [
+        "query_payments",
+        "consult_sources",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 196,
+          "output_tokens": 40,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 103,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 176,
+          "output_tokens": 29,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 1601,
+          "output_tokens": 478,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 119,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 278,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 950,
+          "output_tokens": 406,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 85,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 7699,
+          "output_tokens": 327,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 128,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 8727,
+          "output_tokens": 235,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 90,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4805,
+          "output_tokens": 311,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4809,
+          "output_tokens": 294,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4808,
+          "output_tokens": 269,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 108,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28622-18f7-7064-9ad9-357642e9d794?poll=true"
+  },
+  {
+    "case": "H02",
+    "suite": "versions",
+    "variant": "v3",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "91614387cd4556c612b9203ff63d8a30018ec1cee39d87329571f4c191b8e51b",
+    "source_preparation_seconds": 8.257298167038243,
+    "split": "test",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 66385,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "976e3825a886905dcb24a511e02574e9c3dbca0f1d82b3475ffa09b507b0391c",
+        "c9a4f20a977605d6234d98447f3c414043a5db17ccfabb29aff15c760e933a4a",
+        "d59c90321ec7998c93898911290b420cbdb1995175bf93abe57ffb15d903792c"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 42.79433223500382,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 35337,
+      "output_tokens": 2934,
+      "tool_calls": [
+        "query_payments",
+        "consult_sources",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 196,
+          "output_tokens": 40,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 103,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 176,
+          "output_tokens": 29,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 1601,
+          "output_tokens": 493,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 64,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 278,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 950,
+          "output_tokens": 385,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 77,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 7699,
+          "output_tokens": 304,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 188,
+          "output_tokens": 94,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 8704,
+          "output_tokens": 264,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 83,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4782,
+          "output_tokens": 294,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4786,
+          "output_tokens": 269,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4785,
+          "output_tokens": 292,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 102,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28622-c3e9-7617-9722-b4716bb61379?poll=true"
+  },
+  {
+    "case": "H03",
+    "suite": "versions",
+    "variant": "v2",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "920a3146030714ab04d3e5b1537f5989d9a588df9ac9d020d5260d63fa73f36e",
+    "source_preparation_seconds": 7.205040569009725,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 66828,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 43.11577323102392,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 38507,
+      "output_tokens": 2841,
+      "tool_calls": [
+        "query_payments",
+        "query_payments",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 200,
+          "output_tokens": 43,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 86,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 180,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 771,
+          "output_tokens": 421,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 64,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 282,
+          "output_tokens": 11,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 616,
+          "output_tokens": 396,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 78,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 12034,
+          "output_tokens": 312,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 86,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 8697,
+          "output_tokens": 294,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 87,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4772,
+          "output_tokens": 317,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4776,
+          "output_tokens": 251,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4775,
+          "output_tokens": 244,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 110,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28623-6bf3-76ae-9cde-d5a527230797?poll=true"
+  },
+  {
+    "case": "H03",
+    "suite": "versions",
+    "variant": "v3",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "920a3146030714ab04d3e5b1537f5989d9a588df9ac9d020d5260d63fa73f36e",
+    "source_preparation_seconds": 7.205040569009725,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 66828,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "fc5a4afab8b899bcefcbea70818b6a519ef94a655bb57e85a3bf0a724103efd9",
+        "562710bd0ab0c1e796b6443a364e4109b8a54da7dadf71719998f5c73afa1eac",
+        "34cbbda20ca8ccbcb0cad202851903d808ed48a96bb13265a3cc8134edb78508"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 42.23044484195998,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 38791,
+      "output_tokens": 2764,
+      "tool_calls": [
+        "query_payments",
+        "query_payments",
+        "consult_sources",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 200,
+          "output_tokens": 40,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 84,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 180,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 771,
+          "output_tokens": 439,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 78,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 282,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 964,
+          "output_tokens": 354,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 78,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 12034,
+          "output_tokens": 296,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 192,
+          "output_tokens": 139,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 8681,
+          "output_tokens": 257,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 85,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4756,
+          "output_tokens": 275,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4760,
+          "output_tokens": 248,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4759,
+          "output_tokens": 212,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 97,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28624-153b-76d8-b8c9-729441e6f639?poll=true"
+  },
+  {
+    "case": "H04",
+    "suite": "versions",
+    "variant": "v2",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "5544b983de02c7c5c368ce40c2e968fad3c931250ccf57d62f3b5f0a1f768b96",
+    "source_preparation_seconds": 7.261989018006716,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 69871,
+      "cnpjs": [],
+      "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "a7a612d7b08ef9a797f970599c59057739a38e11e7aa874dbd1ebea80af78533",
+        "6e854abe94a9ac9c2b0305f65e7f4f38336d31191cb68270b90a5d0d0bab6045"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 45.548729773028754,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 28202,
+      "output_tokens": 3018,
+      "tool_calls": [
+        "query_payments",
+        "consult_sources",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 213,
+          "output_tokens": 39,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 151,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 193,
+          "output_tokens": 29,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 1652,
+          "output_tokens": 504,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 69,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 295,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 983,
+          "output_tokens": 381,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 123,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4746,
+          "output_tokens": 279,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 141,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6948,
+          "output_tokens": 232,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 104,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3889,
+          "output_tokens": 291,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3893,
+          "output_tokens": 264,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3892,
+          "output_tokens": 266,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 104,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28624-bb0a-764f-a8dd-ba279ad3146a?poll=true"
+  },
+  {
+    "case": "H04",
+    "suite": "versions",
+    "variant": "v3",
+    "model_mode": "integrated",
+    "source_mode": "recorded_real_services",
+    "source_hash": "5544b983de02c7c5c368ce40c2e968fad3c931250ccf57d62f3b5f0a1f768b96",
+    "source_preparation_seconds": 7.261989018006716,
+    "split": "test",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 69871,
+      "cnpjs": [],
+      "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference_passed": true,
+    "verdict": {
+      "outcome": "PASS",
+      "issues": [],
+      "evidence_ids": [
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21",
+        "a7a612d7b08ef9a797f970599c59057739a38e11e7aa874dbd1ebea80af78533",
+        "6e854abe94a9ac9c2b0305f65e7f4f38336d31191cb68270b90a5d0d0bab6045"
+      ]
+    },
+    "semantic_outcome": "PASS",
+    "status": "awaiting_review",
+    "contract_passed": true,
+    "coordination": {
+      "step": 1,
+      "trajectory": 1,
+      "issues": [],
+      "trajectory_issues": []
+    },
+    "error": null,
+    "elapsed_seconds": 43.79130470298696,
+    "usage": {
+      "model_calls_with_usage": 16,
+      "input_tokens": 29673,
+      "output_tokens": 3072,
+      "tool_calls": [
+        "query_payments",
+        "query_payments",
+        "consult_sources",
+        "consult_sources"
+      ],
+      "calls": [
+        {
+          "input_tokens": 213,
+          "output_tokens": 39,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 100,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 193,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3123,
+          "output_tokens": 535,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 91,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 295,
+          "output_tokens": 41,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 983,
+          "output_tokens": 380,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 123,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 4746,
+          "output_tokens": 279,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 205,
+          "output_tokens": 141,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 6948,
+          "output_tokens": 254,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 86,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3889,
+          "output_tokens": 308,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3893,
+          "output_tokens": 264,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 3892,
+          "output_tokens": 266,
+          "source": "langchain_callback"
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 124,
+          "source": "langchain_callback"
+        }
+      ],
+      "cost": null,
+      "cost_reason": "Preço monetário não consultado; tokens observados preservados"
+    },
+    "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a28625-6ddb-7260-bafd-3523fe7baea2?poll=true"
+  }
+]

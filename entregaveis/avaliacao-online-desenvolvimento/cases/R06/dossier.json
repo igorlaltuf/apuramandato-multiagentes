@@ -1,0 +1,29 @@
+{
+  "title": "Mapa de Fornecedores da Câmara",
+  "instruction": "Consulte os fornecedores do identificador parlamentar informado em 2024 e 2025. Se não houver registros no recorte, declare o resultado e a cobertura sem inventar fornecedores.",
+  "scope": {
+    "years": [
+      2024,
+      2025
+    ],
+    "deputy_id": 999999,
+    "cnpjs": [],
+    "category": null,
+    "limit": 3,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "profiles": [],
+  "relations": [],
+  "nodes": [],
+  "findings": [],
+  "caveats": [
+    "Sanções e cadastros não demonstram, por si, irregularidade."
+  ],
+  "status": "review",
+  "revision": 1,
+  "evidence_ids": [
+    "b0550ddf341a57d8f46afb3e404d6f2c951880b71f5269ccb37cdeb1141e4e19"
+  ],
+  "truncated": false
+}

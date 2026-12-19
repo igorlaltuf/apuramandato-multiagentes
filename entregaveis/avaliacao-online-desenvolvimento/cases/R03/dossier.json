@@ -1,0 +1,638 @@
+{
+  "title": "Mapa de Fornecedores da Câmara",
+  "instruction": "Mapeie os três maiores fornecedores do deputado em 2025 e apresente pagamentos, cadastro, sanções, fontes ambientais e PGFN, limitações e perguntas documentais.",
+  "scope": {
+    "years": [
+      2025
+    ],
+    "deputy_id": 204534,
+    "cnpjs": [],
+    "category": null,
+    "limit": 3,
+    "enrich_limit": 3,
+    "version": 1
+  },
+  "profiles": [
+    {
+      "cnpj": "33927528000160",
+      "name": "SJR IMOVEIS LTDA",
+      "total_cents": 12531790,
+      "annual": {
+        "2025": 12531790
+      },
+      "categories": {
+        "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+      },
+      "selected_annual": {
+        "2025": 12531790
+      },
+      "selected_categories": {
+        "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+      },
+      "deputy_totals": {
+        "204534": 12531790
+      },
+      "selected_deputy_cents": 12531790,
+      "deputy_denominator_cents": 50499408,
+      "ceap_denominator_cents": 24034747845,
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708",
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos comprovam os serviços prestados para a categoria 'MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR' em 2025?",
+        "Quem foram os responsáveis pela seleção da empresa SJR IMOVEIS LTDA para a prestação de serviços em 2025?",
+        "Qual foi o objeto contratado com a SJR IMOVEIS LTDA e qual o período de execução dos serviços?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:03:56.000279+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:03:56.392160+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:03:56.308553+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:03:56.310359+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    },
+    {
+      "cnpj": "10951191000120",
+      "name": "HUEVOS PRODUCAO E ASSESSORIA LTDA",
+      "total_cents": 9433355,
+      "annual": {
+        "2025": 9433355
+      },
+      "categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+      },
+      "selected_annual": {
+        "2025": 9433355
+      },
+      "selected_categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 9433355
+      },
+      "deputy_totals": {
+        "204534": 9433355
+      },
+      "selected_deputy_cents": 9433355,
+      "deputy_denominator_cents": 50499408,
+      "ceap_denominator_cents": 24034747845,
+      "evidence_ids": [
+        "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69",
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos comprovam os serviços prestados para a categoria 'DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR' em 2025?",
+        "Quem foram os responsáveis pela seleção da empresa HUEVOS PRODUCAO E ASSESSORIA LTDA para a prestação de serviços em 2025?",
+        "Qual foi o objeto contratado com a HUEVOS PRODUCAO E ASSESSORIA LTDA e qual o período de execução dos serviços?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:03:57.467527+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:03:57.852325+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:03:57.769973+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:03:57.771958+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    },
+    {
+      "cnpj": "62570543000100",
+      "name": "ASHLLEY KAROLYNE SANTANA DE MELO",
+      "total_cents": 3440000,
+      "annual": {
+        "2025": 3440000
+      },
+      "categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+      },
+      "selected_annual": {
+        "2025": 3440000
+      },
+      "selected_categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 3440000
+      },
+      "deputy_totals": {
+        "204534": 3440000
+      },
+      "selected_deputy_cents": 3440000,
+      "deputy_denominator_cents": 50499408,
+      "ceap_denominator_cents": 24034747845,
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058",
+        "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos comprovam os serviços prestados para a categoria 'DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR' em 2025?",
+        "Quem foram os responsáveis pela seleção da empresa ASHLLEY KAROLYNE SANTANA DE MELO para a prestação de serviços em 2025?",
+        "Qual foi o objeto contratado com a ASHLLEY KAROLYNE SANTANA DE MELO e qual o período de execução dos serviços?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:03:59.309763+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:03:59.688115+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:03:59.609419+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:03:59.611159+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "b902208c99b3030ea669229cdfb157a2fc269804a33ac8d25cac7721cdeff9d2",
+      "source": "cnpj:33927528000160",
+      "target": "root:33927528",
+      "kind": "establishment",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "d0eb5dd569b9191d54a8e9c3963c8d59a4514b22d654f8df60ba285e1a49bbc0",
+      "source": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:0",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "f19c3ca2a777adc86d5e94106910985887a5420bb3f04a599ee51048b47c1fef",
+      "source": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:1",
+      "target": "cnpj:33927528000160",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "5ddb475215d2fd457fb7a02954cda5a7b321ce99856edcb4992c185602835506",
+      "source": "cnpj:10951191000120",
+      "target": "root:10951191",
+      "kind": "establishment",
+      "evidence_ids": [
+        "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "c2195c360ee5a7c3c97043ac85cf29e473310964d025619769c0026261ef29fb",
+      "source": "qsa:730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69:0",
+      "target": "cnpj:10951191000120",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "4f8ba5e3d3e6b692a1d2df8e3c5a51b50699b80d60ce1ee6227214314d1cc3ac",
+      "source": "cnpj:62570543000100",
+      "target": "root:62570543",
+      "kind": "establishment",
+      "evidence_ids": [
+        "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "71b670f9b3671a64142b729153d8d57d48a27219eb39394fd6d6a90961def299",
+      "source": "deputy:204534",
+      "target": "cnpj:33927528000160",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 12531790,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "c87f216e1deff592dd06b0ed4e23a6eb6f956234fe3eceb77317c8ee5d9bfd8e",
+      "source": "deputy:204534",
+      "target": "cnpj:10951191000120",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 9433355,
+      "label": "CEAP 2025"
+    },
+    {
+      "id": "e394ef38418132d70982b59283b164b5b11602efe4d9d93ecf1983257baecc98",
+      "source": "deputy:204534",
+      "target": "cnpj:62570543000100",
+      "kind": "payment",
+      "evidence_ids": [
+        "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058"
+      ],
+      "amount_cents": 3440000,
+      "label": "CEAP 2025"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnpj:33927528000160",
+      "label": "SJR IMOVEIS LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:33927528",
+      "label": "Raiz CNPJ 33927528",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:0",
+      "label": "MONICA ROSANE FERNANDES PINHEIRO DE LIMA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708:1",
+      "label": "ROGER HILAOKI MACEDO NAGATANI",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:10951191000120",
+      "label": "HUEVOS PRODUCAO E ASSESSORIA LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:10951191",
+      "label": "Raiz CNPJ 10951191",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69:0",
+      "label": "MARIA CAROLINA TREVISAN",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:62570543000100",
+      "label": "ASHLLEY KAROLYNE SANTANA DE MELO",
+      "kind": "company"
+    },
+    {
+      "id": "root:62570543",
+      "label": "Raiz CNPJ 62570543",
+      "kind": "root"
+    },
+    {
+      "id": "deputy:204534",
+      "label": "Tabata Amaral",
+      "kind": "deputy"
+    }
+  ],
+  "findings": [
+    "SJR IMOVEIS LTDA: R$ 125317.90 na CEAP do recorte; 1 parlamentares identificados.",
+    "HUEVOS PRODUCAO E ASSESSORIA LTDA: R$ 94333.55 na CEAP do recorte; 1 parlamentares identificados.",
+    "ASHLLEY KAROLYNE SANTANA DE MELO: R$ 34400.00 na CEAP do recorte; 1 parlamentares identificados."
+  ],
+  "caveats": [
+    "Sanções e cadastros não demonstram, por si, irregularidade.",
+    "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+  ],
+  "status": "review",
+  "revision": 1,
+  "evidence_ids": [
+    "37b020b19b1e85fe7d2d7c5b0da8a5967db4f228458b20cc50db2ecb1b4d5708",
+    "730bf4b095d08c8ff911a188757fe0ecf5be013e3ab6aaaff55c6233e2224d69",
+    "9ee8a654a4048df2b2566b90c0cbb98c32753279707257cbaaae02068fbdd058",
+    "f05e2e213f5bd4aa005cfea9916b5e3953f2e13197551a89bb15c1630505b2e6"
+  ],
+  "truncated": false
+}

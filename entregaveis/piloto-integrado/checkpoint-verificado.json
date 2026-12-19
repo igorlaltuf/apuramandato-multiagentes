@@ -1,0 +1,15 @@
+{
+  "thread": "real-pilot-20261217-165215",
+  "checkpoint_next": [
+    "human"
+  ],
+  "request_status": "awaiting_review",
+  "consensus_executed": false,
+  "coordination_audit": {
+    "step": 1,
+    "trajectory": 1,
+    "issues": [],
+    "trajectory_issues": []
+  },
+  "note": "A trajetória permite parar em revisão bloqueante sem consenso; não equivale a aprovação do dossiê."
+}

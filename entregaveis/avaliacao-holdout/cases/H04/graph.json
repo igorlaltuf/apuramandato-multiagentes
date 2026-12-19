@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "cnpj:39227792000177",
+      "label": "EMIC DE SOUZA REIS",
+      "kind": "company"
+    },
+    {
+      "id": "root:39227792",
+      "label": "Raiz CNPJ 39227792",
+      "kind": "root"
+    },
+    {
+      "id": "cnpj:38343508000165",
+      "label": "JOY COMUNICAÇÃO GRAFICA LTDA",
+      "kind": "company"
+    },
+    {
+      "id": "root:38343508",
+      "label": "Raiz CNPJ 38343508",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:3e6015670f509a87de63ccfe14fc02269a881868fb94d716d7f781b655783c74:0",
+      "label": "NOEL DA SILVA VILELA FILHO",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "deputy:69871",
+      "label": "Bacelar",
+      "kind": "deputy"
+    }
+  ],
+  "edges": [
+    {
+      "id": "beedb7f756a5efb72d4f73851d43088e555a30d6f92f876158690e90e95cdd9f",
+      "source": "cnpj:39227792000177",
+      "target": "root:39227792",
+      "kind": "establishment",
+      "evidence_ids": [
+        "ad26ee8f8ac2d75000a5ecc87c8ffd32999db38b5f18bb3344bdb022e51e74cc"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "15530d2f970f912b0141d390d66d2f51037b226e1adf6d21be688e1424322e91",
+      "source": "cnpj:38343508000165",
+      "target": "root:38343508",
+      "kind": "establishment",
+      "evidence_ids": [
+        "3e6015670f509a87de63ccfe14fc02269a881868fb94d716d7f781b655783c74"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "5268e6d0a0e80f2929be2aea653d82beedcc8f204e9d6fd0113c0934a1292f06",
+      "source": "qsa:3e6015670f509a87de63ccfe14fc02269a881868fb94d716d7f781b655783c74:0",
+      "target": "cnpj:38343508000165",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "3e6015670f509a87de63ccfe14fc02269a881868fb94d716d7f781b655783c74"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "eaeba5c29ccb5009cef012b419dc8135645da967d90997ae84eb335ac7b2225c",
+      "source": "deputy:69871",
+      "target": "cnpj:39227792000177",
+      "kind": "payment",
+      "evidence_ids": [
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+      ],
+      "amount_cents": 13500000,
+      "label": "CEAP 2024,2025"
+    },
+    {
+      "id": "6794706e7d0714d474c1d9835a3a073446fd4d950e6b1a1741f0c662970b789e",
+      "source": "deputy:69871",
+      "target": "cnpj:38343508000165",
+      "kind": "payment",
+      "evidence_ids": [
+        "2600a5a1d0e33654dcfbe8a3ea133dc1a5617118727439db10188a8bb2281d21"
+      ],
+      "amount_cents": 10804650,
+      "label": "CEAP 2024,2025"
+    }
+  ]
+}

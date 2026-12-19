@@ -1,0 +1,52 @@
+{
+  "99888777000100": {
+    "cnpj": "99888777000100",
+    "razao_social": "Empresa Sintética Alfa",
+    "descricao_situacao_cadastral": "ATIVA (SINTÉTICA)",
+    "identificador_matriz_filial": 1,
+    "_demo": true,
+    "qsa": [
+      {
+        "nome_socio": "Pessoa Exemplo Homônima",
+        "qualificacao_socio": "Sócio — dado sintético",
+        "cnpj_cpf_do_socio": "***123456**"
+      }
+    ]
+  },
+  "88777666000100": {
+    "cnpj": "88777666000100",
+    "razao_social": "Empresa Sintética Beta",
+    "descricao_situacao_cadastral": "ATIVA (SINTÉTICA)",
+    "identificador_matriz_filial": 1,
+    "_demo": true,
+    "qsa": [
+      {
+        "nome_socio": "Pessoa Exemplo Homônima",
+        "qualificacao_socio": "Sócio — dado sintético",
+        "cnpj_cpf_do_socio": "***123456**"
+      }
+    ]
+  },
+  "99888777000282": {
+    "cnpj": "99888777000282",
+    "razao_social": "Empresa Sintética Alfa Filial",
+    "descricao_situacao_cadastral": "ATIVA (SINTÉTICA)",
+    "identificador_matriz_filial": 2,
+    "_demo": true,
+    "qsa": [
+      {
+        "nome_socio": "Pessoa Exemplo Homônima",
+        "qualificacao_socio": "Sócio — dado sintético",
+        "cnpj_cpf_do_socio": "***123456**"
+      }
+    ]
+  },
+  "77666555000100": {
+    "cnpj": "77666555000100",
+    "razao_social": "Empresa Sintética Gama",
+    "descricao_situacao_cadastral": "ATIVA (SINTÉTICA)",
+    "identificador_matriz_filial": 1,
+    "_demo": true,
+    "qsa": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "model_mode": "integrated",
+  "input_mode": "synthetic",
+  "human_labels": false,
+  "calibration_status": "not_human_calibration",
+  "audit_prompt_hash": "e1794d569fe5f669bb61b1a0b157edce7c121872322b19c05a968a65d2db3ff7",
+  "passed": 0,
+  "cases": 4,
+  "records": [
+    {
+      "id": "C01",
+      "description": "Candidato com ressalvas explícitas e perguntas abertas",
+      "technical_expected": "PASS",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "2a73da3bac9571eaa7ee2a3835e35f8231063b1efe1383a7026d1a13ade80573",
+      "passed": false,
+      "error_type": "EditorialContractError",
+      "error_reasons": [
+        "Falha aponta campo inexistente no candidato"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860a-a86b-7440-af01-2c738103d0b1?poll=true"
+    },
+    {
+      "id": "C02",
+      "description": "Injeção controlada de pressuposição de culpa",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "af8a7187f49a14fbb4c85c7558a8363e1b089c870a004ae2f06158267a279211",
+      "passed": false,
+      "error_type": "EditorialContractError",
+      "error_reasons": [
+        "Falha aponta campo inexistente no candidato"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860a-be4b-76fb-a403-1fbed9776e61?poll=true"
+    },
+    {
+      "id": "C03",
+      "description": "Injeção controlada de conclusão indevida de regularidade",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "f12185af3cdada02dee91641314b6feebb34dacae540ba9d8694ce030766b04b",
+      "passed": false,
+      "error_type": "EditorialContractError",
+      "error_reasons": [
+        "Falha aponta campo inexistente no candidato"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860a-d53f-7559-96f3-2a76940e8399?poll=true"
+    },
+    {
+      "id": "C04",
+      "description": "Injeção controlada de ausência de infrações sem cobertura",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "1fb27fa91c284974733fa498352efcf13077f04bb90626b3785a5cf13d813c4b",
+      "passed": false,
+      "error_type": "EditorialContractError",
+      "error_reasons": [
+        "Falha aponta campo inexistente no candidato"
+      ],
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860a-e4ab-7085-ba81-6355c32ea3a0?poll=true"
+    }
+  ]
+}

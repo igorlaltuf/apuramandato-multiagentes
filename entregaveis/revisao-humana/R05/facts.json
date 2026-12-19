@@ -1,0 +1,105 @@
+[
+  {
+    "id": "42552d7e7b8ed122c1499de4bb2dce6fbfc023654060cc59b869fbaa65e3011d",
+    "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+    "status": "validated",
+    "scope_hash": "3e3b5b6b531eb3357503719924467f74c49885c882a97e78eb0f215d8900491c",
+    "limitations": [
+      "Cadastro atual não comprova quadro societário no período da despesa."
+    ],
+    "facts": {
+      "company_status": "validated",
+      "cnpj": "33927528000160",
+      "name": "SJR IMOVEIS LTDA",
+      "sanctions_status": "validated",
+      "sanctions_reference": "2026-11-13",
+      "sanctions_count": 0,
+      "documents_status": "validated",
+      "public_sources": {
+        "ibama": {
+          "status": "validated",
+          "source": "Ibama — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        "icmbio": {
+          "status": "validated",
+          "source": "ICMBio — autos de infração",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        "pgfn": {
+          "status": "validated",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "record_count": 0,
+          "records": [],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      }
+    }
+  },
+  {
+    "id": "ddbae77d4bd5abdb89dddbdc848b644565bd70d7d5f78732538f981c94eae91f",
+    "source": "CEAP — snapshots declarados",
+    "status": "validated",
+    "scope_hash": "3e3b5b6b531eb3357503719924467f74c49885c882a97e78eb0f215d8900491c",
+    "limitations": [
+      "Sanções e cadastros não demonstram, por si, irregularidade."
+    ],
+    "facts": {
+      "profiles": [
+        {
+          "cnpj": "33927528000160",
+          "name": "SJR IMOVEIS LTDA",
+          "total_cents": 12531790,
+          "annual": {
+            "2025": 12531790
+          },
+          "categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_totals": {
+            "204534": 12531790
+          },
+          "selected_deputy_cents": 12531790,
+          "selected_annual": {
+            "2025": 12531790
+          },
+          "selected_categories": {
+            "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR": 12531790
+          },
+          "deputy_denominator_cents": 50499408,
+          "ceap_denominator_cents": 24034747845,
+          "evidence_ids": [],
+          "caveats": [
+            "Participação refere-se à CEAP, não ao faturamento da empresa."
+          ],
+          "questions": [
+            "Quais documentos comprovam os serviços prestados?"
+          ]
+        }
+      ],
+      "coverage": {
+        "2025": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  }
+]

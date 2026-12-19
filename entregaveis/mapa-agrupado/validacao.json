@@ -1,0 +1,15 @@
+{
+  "thread": "520b5911-a108-440f-9b3d-6e82a81e2c12",
+  "single_ashlley_card": true,
+  "cnpjs": [
+    "62570543000100",
+    "32731094000165"
+  ],
+  "incoming_payment_edges": 2,
+  "debt_links_kept_on_cnpj": "32731094000165",
+  "root_nodes_removed": true,
+  "qsa_rightmost": true,
+  "new_qsa_label": true,
+  "page_errors": [],
+  "dossier_hash_preserved": true
+}

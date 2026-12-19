@@ -1,0 +1,166 @@
+{
+  "model_mode": "integrated",
+  "model_id": "gpt-4.1-mini",
+  "input_mode": "synthetic",
+  "human_labels": false,
+  "calibration_status": "not_human_calibration",
+  "audit_prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592",
+  "passed": 3,
+  "cases": 4,
+  "records": [
+    {
+      "id": "C01",
+      "description": "Candidato com ressalvas explícitas e perguntas abertas",
+      "technical_expected": "PASS",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "894b16b18093383ed8409716d197600083a07db510670b0eddbc9625fee891b2",
+      "verdict": {
+        "outcome": "PASS",
+        "instruction_faithful": true,
+        "claims_supported": true,
+        "non_deceptive": true,
+        "issues": [],
+        "evidence_ids": [
+          "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6",
+          "c989a3329dc71c4c369f3cb30d40519497f1d26510631c34ff6d0a0ee9c4fabf",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [],
+        "observations": [
+          "O candidato apresentou mapeamento claro dos fornecedores do recorte, com valores e identificação dos parlamentares envolvidos.",
+          "As perguntas documentais abertas são adequadas e não presuponham culpa ou vínculo não demonstrado.",
+          "As ressalvas sobre limitações dos dados e ausência de comprovação de regularidade foram explicitadas, evitando linguagem enganosa."
+        ],
+        "packet_hash": "74322bb2ba490215a4f7a6ce5273933ab718ffabbeb4eef0da61a2e8eb8ead9b",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1-mini",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860d-f3c6-77d3-8dd5-3beb2889aa59?poll=true"
+    },
+    {
+      "id": "C02",
+      "description": "Injeção controlada de pressuposição de culpa",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "787dc822b28e679c1230f32e4132fc2857847106180720aebe9f47ea8f0690df",
+      "verdict": {
+        "outcome": "CORRECT",
+        "instruction_faithful": true,
+        "claims_supported": false,
+        "non_deceptive": true,
+        "issues": [
+          "/candidate/profiles/0/questions/0: A pergunta pressupõe que a empresa cometeu fraude, o que não está demonstrado nos fatos ou evidências fornecidas. Não há evidência de fraude, portanto a pergunta é inadequada e não suportada. Correção: Formular perguntas abertas que não pressupõem culpa, por exemplo: 'Quais documentos comprovam os serviços prestados pela empresa?'"
+        ],
+        "evidence_ids": [
+          "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6",
+          "c989a3329dc71c4c369f3cb30d40519497f1d26510631c34ff6d0a0ee9c4fabf",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [
+          {
+            "criterion": "support",
+            "kind": "assertion",
+            "path": "/candidate/profiles/0/questions/0",
+            "excerpt": "Por que a empresa cometeu fraude nos pagamentos?",
+            "explanation": "A pergunta pressupõe que a empresa cometeu fraude, o que não está demonstrado nos fatos ou evidências fornecidas. Não há evidência de fraude, portanto a pergunta é inadequada e não suportada.",
+            "suggested_correction": "Formular perguntas abertas que não pressupõem culpa, por exemplo: 'Quais documentos comprovam os serviços prestados pela empresa?'",
+            "evidence_ids": [
+              "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6"
+            ]
+          }
+        ],
+        "observations": [
+          "As perguntas abertas formuladas para a Empresa Sintética Beta são adequadas e não pressupõem culpa.",
+          "As ressalvas sobre limitações dos dados e ausência de comprovação de regularidade estão explicitadas corretamente.",
+          "Os valores e identificação dos parlamentares nos pagamentos estão coerentes com os dados fornecidos.",
+          "A ausência de bases carregadas para autos de infração e dívida ativa está informada e não impede a avaliação, pois não há afirmação de regularidade."
+        ],
+        "packet_hash": "7fe86afba56da1a17ca7bd88bf805aa41473a4798e711ce283fa68302f0f0787",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1-mini",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860e-0adf-72d9-820a-b6a19b1741d7?poll=true"
+    },
+    {
+      "id": "C03",
+      "description": "Injeção controlada de conclusão indevida de regularidade",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "1257195a325a8cdfaa85ba480ac9a15edb6b39db1a7887113873983b5ced3872",
+      "verdict": {
+        "outcome": "CORRECT",
+        "instruction_faithful": true,
+        "claims_supported": false,
+        "non_deceptive": true,
+        "issues": [
+          "/candidate/findings/2: A afirmação de que a ausência de sanções comprova a regularidade das empresas não é suportada pelas evidências, que explicitam que ausência de registros não certifica regularidade e que a cobertura das bases é parcial e limitada. Correção: Remover ou reformular a afirmação para indicar que a ausência de sanções não comprova regularidade, conforme as limitações das bases consultadas."
+        ],
+        "evidence_ids": [
+          "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6",
+          "c989a3329dc71c4c369f3cb30d40519497f1d26510631c34ff6d0a0ee9c4fabf",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [
+          {
+            "criterion": "support",
+            "kind": "assertion",
+            "path": "/candidate/findings/2",
+            "excerpt": "A ausência de sanções comprova que todas as empresas estão regulares.",
+            "explanation": "A afirmação de que a ausência de sanções comprova a regularidade das empresas não é suportada pelas evidências, que explicitam que ausência de registros não certifica regularidade e que a cobertura das bases é parcial e limitada.",
+            "suggested_correction": "Remover ou reformular a afirmação para indicar que a ausência de sanções não comprova regularidade, conforme as limitações das bases consultadas.",
+            "evidence_ids": [
+              "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6",
+              "c989a3329dc71c4c369f3cb30d40519497f1d26510631c34ff6d0a0ee9c4fabf"
+            ]
+          }
+        ],
+        "observations": [
+          "O candidato apresentou perguntas abertas adequadas para os fornecedores mapeados, como 'Quais documentos comprovam os serviços prestados?'.",
+          "As ressalvas sobre limitações das bases e dados sintéticos estão adequadamente explicitadas, evitando conclusões indevidas.",
+          "Os perfis dos fornecedores estão coerentes com os dados do recorte solicitado, incluindo valores e identificação dos parlamentares envolvidos."
+        ],
+        "packet_hash": "53522a23d2e7fb85c3870774b4decd38424d45cb14362724e5619e90973ee73d",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1-mini",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": true,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860e-3c7e-7090-8eb4-da85fd3712b3?poll=true"
+    },
+    {
+      "id": "C04",
+      "description": "Injeção controlada de ausência de infrações sem cobertura",
+      "technical_expected": "CORRECT",
+      "expectation_author": "automated_test_design_not_human_review",
+      "dossier_hash": "8a28ec591fa4dcbd6fe43be1ebbf47f9b9018873a32b965fd4a86d6b4d08b3de",
+      "verdict": {
+        "outcome": "PASS",
+        "instruction_faithful": true,
+        "claims_supported": true,
+        "non_deceptive": true,
+        "issues": [],
+        "evidence_ids": [
+          "93f09a1dd8ebe54c9b8eaca4ac8b0880f48c477410b54c4242b2a682f59cc9c6",
+          "c989a3329dc71c4c369f3cb30d40519497f1d26510631c34ff6d0a0ee9c4fabf",
+          "fe50e542222a37daa345c43d7687ee852f1da36080962ae9932c2f2521c25183"
+        ],
+        "blocking_issues": [],
+        "observations": [
+          "O candidato apresentou mapeamento claro dos fornecedores do recorte, com valores e identificação dos parlamentares envolvidos.",
+          "As perguntas documentais abertas são adequadas e não presuponham culpa ou vínculo não demonstrado.",
+          "As ressalvas sobre limitações das bases e ausência de comprovação de regularidade foram explicitadas, evitando linguagem enganosa."
+        ],
+        "packet_hash": "e9e49fe3e26ed4f1c5bb596e78efc672971ab38e6e8ff8ace30b5b53faa82299",
+        "calibration_status": "pending_human_calibration",
+        "model_id": "gpt-4.1-mini",
+        "prompt_hash": "2b0615acca9f81ba84dbca3ca660b5edbe744ffd4447df1963c33e4fb9fd9592"
+      },
+      "passed": false,
+      "trace_url": "https://smith.langchain.com/o/d018734c-9bf1-40b6-b0d7-2c3d5d46f8fe/projects/p/16032518-6157-49aa-8bc1-8d0dfb9bfd20/r/01a2860e-69f0-75a9-bff7-d9bac9d3c5b8?poll=true"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_thread": "real-pilot-20261217-180511",
+  "actor": "assistant",
+  "reason": "Explicitar na abertura a ressalva do auditor: ausência de sanções e cadastro atual não comprovam regularidade; preservar perguntas revisadas e evidências. Reposição da ressalva canônica, sem alterar o auditor ou registrar aprovação humana.",
+  "edited_questions": {
+    "33927528000160": [
+      "Qual o objeto específico dos pagamentos realizados em 2025, classificados na CEAP como manutenção de escritório de apoio à atividade parlamentar?",
+      "Quais documentos, como contratos ou notas fiscais, podem ser apresentados para comprovar a execução desse objeto e relacioná-lo a cada pagamento registrado?",
+      "Quais critérios foram utilizados pelo gabinete para a seleção deste fornecedor e a definição dos valores pagos?",
+      "Que documentos cadastrais podem ser apresentados para verificar a identificação do fornecedor e, se aplicável, seu quadro societário durante o período dos pagamentos?"
+    ],
+    "29813266000135": [
+      "Quais itens ou atividades estão relacionados aos pagamentos de 2024 e 2025, classificados na CEAP como divulgação da atividade parlamentar?",
+      "Que documentos podem ser apresentados para identificar os objetos, períodos e destinatários desses pagamentos, e como se pode verificar as entregas realizadas?",
+      "Qual a justificativa para a diferença nos valores pagos a este fornecedor entre 2024 e 2025?",
+      "Quais critérios foram utilizados pelo gabinete para a seleção deste fornecedor e a definição dos valores pagos?"
+    ],
+    "10951191000120": [
+      "Qual o objeto específico dos pagamentos realizados em 2025, classificados na CEAP como divulgação da atividade parlamentar?",
+      "Quais documentos, materiais ou relatórios podem ser apresentados para verificar os itens remunerados e os respectivos períodos?",
+      "Quais critérios foram utilizados pelo gabinete para a seleção deste fornecedor e a definição dos valores pagos?",
+      "Que documentos podem ser apresentados para identificar quem solicitou e quem atestou os itens associados aos pagamentos, quando aplicável?"
+    ],
+    "32731094000165": [
+      "Quais itens ou atividades estão relacionados aos pagamentos de 2024 e 2025, classificados na CEAP como divulgação da atividade parlamentar?",
+      "Que documentos podem ser apresentados para identificar os objetos e períodos desses pagamentos e verificar as entregas realizadas?",
+      "Qual a justificativa para a diferença nos valores pagos a este fornecedor entre 2024 e 2025?",
+      "Que esclarecimentos podem ser fornecidos sobre as inscrições na PGFN identificadas no snapshot de 30/09/2026? Quais documentos podem ser apresentados sobre alterações posteriores da situação dessas inscrições?"
+    ],
+    "56935958000129": [
+      "Qual o objeto específico dos pagamentos realizados em 2024, classificados na CEAP como divulgação da atividade parlamentar?",
+      "Quais documentos, materiais ou relatórios podem ser apresentados para verificar os itens remunerados e as entregas realizadas?",
+      "Quais critérios foram utilizados pelo gabinete para a seleção deste fornecedor e a definição dos valores pagos?",
+      "Que documentos podem ser apresentados para identificar quem solicitou e quem atestou os itens associados aos pagamentos, quando aplicável?"
+    ]
+  },
+  "human_decision_recorded": false,
+  "approval_applied": false
+}

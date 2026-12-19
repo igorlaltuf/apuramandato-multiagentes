@@ -1,0 +1,1324 @@
+{
+  "title": "Mapa de Fornecedores da Câmara",
+  "instruction": "Apure os dois maiores fornecedores de Danilo Forte, ID 62881, na CEAP de 2024. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+  "scope": {
+    "years": [
+      2024
+    ],
+    "deputy_id": 62881,
+    "cnpjs": [],
+    "category": null,
+    "limit": 2,
+    "enrich_limit": 2,
+    "version": 1
+  },
+  "profiles": [
+    {
+      "cnpj": "20390376000167",
+      "name": "CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP",
+      "total_cents": 18232652,
+      "annual": {
+        "2024": 18232652
+      },
+      "categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 18232652
+      },
+      "selected_annual": {
+        "2024": 7532652
+      },
+      "selected_categories": {
+        "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7532652
+      },
+      "deputy_totals": {
+        "62881": 7532652,
+        "160635": 2200000,
+        "178972": 4500000,
+        "220650": 4000000
+      },
+      "selected_deputy_cents": 7532652,
+      "deputy_denominator_cents": 50259042,
+      "ceap_denominator_cents": 21143706903,
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+        "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos comprovam os serviços prestados pela CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP no ano de 2024?",
+        "Quem foram os responsáveis pela seleção da CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP para a prestação de serviços?",
+        "Qual foi o objeto contratado com a CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP e como ele se relaciona com a categoria de 'Divulgação da Atividade Parlamentar'?",
+        "Pode detalhar a evolução dos pagamentos feitos à CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP ao longo do ano de 2024?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:33:11.820776+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:33:12.153869+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:33:12.084847+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:33:12.086443+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    },
+    {
+      "cnpj": "02286479000108",
+      "name": "LOCALIZA FLEET SA",
+      "total_cents": 37798033,
+      "annual": {
+        "2024": 37798033
+      },
+      "categories": {
+        "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 37798033
+      },
+      "selected_annual": {
+        "2024": 6505060
+      },
+      "selected_categories": {
+        "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 6505060
+      },
+      "deputy_totals": {
+        "62881": 6505060,
+        "98057": 11043300,
+        "141391": 1302193,
+        "178972": 1715800,
+        "220550": 7565754,
+        "220589": 1708300,
+        "220596": 1846400,
+        "220632": 4611826,
+        "228941": 1499400
+      },
+      "selected_deputy_cents": 6505060,
+      "deputy_denominator_cents": 50259042,
+      "ceap_denominator_cents": 21143706903,
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "caveats": [
+        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa.",
+        "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações.",
+        "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio.",
+        "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+      ],
+      "questions": [
+        "Quais documentos comprovam os serviços prestados pela LOCALIZA FLEET SA no ano de 2024?",
+        "Quem foram os responsáveis pela seleção da LOCALIZA FLEET SA para a prestação de serviços?",
+        "Qual foi o objeto contratado com a LOCALIZA FLEET SA e como ele se relaciona com a categoria de 'Locação ou Fretamento de Veículos Automotores'?",
+        "Pode detalhar a evolução dos pagamentos feitos à LOCALIZA FLEET SA ao longo do ano de 2024?",
+        "Como a LOCALIZA FLEET SA está lidando com as inscrições em dívida ativa registradas na PGFN?"
+      ],
+      "source_checks": [
+        {
+          "base": "company",
+          "source": "BrasilAPI / Minha Receita — cadastro consultado no presente",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": "2026-12-17T22:33:12.957209+00:00",
+          "record_count": 1,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+        },
+        {
+          "base": "sanctions",
+          "source": "CEIS/CNEP — Portal da Transparência/CGU; snapshots reaproveitados",
+          "status": "no_records",
+          "reference_dates": [
+            "2026-11-13"
+          ],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+        },
+        {
+          "base": "documents",
+          "source": "Normas CEAP",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [],
+          "consulted_at": null,
+          "record_count": 3,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": ""
+        },
+        {
+          "base": "ibama",
+          "source": "Ibama — autos de infração",
+          "status": "no_records",
+          "reference_dates": [],
+          "source_urls": [
+            "https://pamgia.ibama.gov.br/server/rest/services/app_dadosabertos/adm_auto_infracao_p/FeatureServer/0"
+          ],
+          "consulted_at": "2026-12-17T22:33:13.296760+00:00",
+          "record_count": 0,
+          "records": [],
+          "truncated": false,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir situação e julgamento; a exportação pode não cobrir todos os sistemas e períodos do Ibama. Fonte: camada de autos da Pamgia; pode haver autos sem georreferenciamento ausentes desta camada. A fonte informa repetição de autos por pontos ou atributos; atributos idênticos são deduplicados, e a contagem não é certificado de total de infrações."
+        },
+        {
+          "base": "icmbio",
+          "source": "ICMBio — autos de infração",
+          "status": "records_found",
+          "reference_dates": [],
+          "source_urls": [
+            "https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/autos_infracao_icmbio.xlsx"
+          ],
+          "consulted_at": "2026-12-17T22:33:13.227433+00:00",
+          "record_count": 1,
+          "records": [
+            {
+              "record_id": "WO5HEXT9",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "2023-05-11T00:00:00",
+              "judgment": null,
+              "description": "Estacionar veículo do modelo FORD/KA SE 1.0 SD C, placa QPW0689, BELO HORIZONTE/MG, na Praia da Barra Velha, no interior da Reserva Extrativista Marinha de Soure, no dia 29 de abril de 2023,  em desacordo com os objetivos do plano de manejo da UC e com a lei 3.161/2009 que dispõe sobre o acesso de veículos motorizados e animais nas Praias do Município de Soure e dá providências",
+              "municipality": "Soure",
+              "uf": "PA",
+              "process": "02121002252202327",
+              "series": null,
+              "amount_cents": 360000,
+              "cnpj": "02286479000108",
+              "dataset": "icmbio",
+              "partition": "vw_4_divulgacao_autos_infracao_"
+            }
+          ],
+          "truncated": false,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": "Auto de infração não equivale a condenação definitiva. Conferir julgamento; a cobertura é a da exportação publicada pelo ICMBio."
+        },
+        {
+          "base": "pgfn",
+          "source": "PGFN — dívida ativa da União (SIDA e previdenciária)",
+          "status": "records_found",
+          "reference_dates": [
+            "2026-09-30"
+          ],
+          "source_urls": [
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Previdenciario.zip",
+            "https://dadosabertos.pgfn.gov.br/2026_trimestre_03/Dados_abertos_Sistema_SIDA.zip"
+          ],
+          "consulted_at": "2026-12-17T22:33:13.228955+00:00",
+          "record_count": 28,
+          "records": [
+            {
+              "record_id": "152152288",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 14364420,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "117972550",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 14358220,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "121195716",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 1055652,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "121320197",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 2612082,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "123287626",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 10919732,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "123287707",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 3182368,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "126781001",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 16359372,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "140497838",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 14630189,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "149082916",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 1820164,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "149083769",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 23705444,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "154228222",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 12134066,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "154272779",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 3966557,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "399354662",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 8497944,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "399596720",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 3864866,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "399596925",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 2537969,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "399763066",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 1652854,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "402513037",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 1542151,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "402513061",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 9829384,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "402513070",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 1915000,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            },
+            {
+              "record_id": "408133090",
+              "name": "LOCALIZA FLEET S.A.",
+              "date": "03/02/2024",
+              "status": "PENHORA REGULAR E SUFICIENTE",
+              "status_type": "Garantia",
+              "uf": "MG",
+              "debtor_role": "Principal",
+              "credit_type": "OUTROS",
+              "sued": "SIM",
+              "amount_cents": 7375240,
+              "cnpj": "02286479000108",
+              "dataset": "pgfn_previdenciario",
+              "partition": "arquivo_lai_PREV_6_202609.csv"
+            }
+          ],
+          "truncated": true,
+          "evidence_ids": [
+            "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+          ],
+          "reason": null,
+          "limitation": "Inscrição em dívida ativa não demonstra irregularidade na despesa parlamentar. Conferir situação da inscrição e tipo de devedor; não somar corresponsáveis como dívidas distintas. Cobertura: SIDA e previdenciária, sem FGTS; snapshot não comprova situação histórica ou atual."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "a000f39c9cbf646abbd0c9c438073fc17594f8190c32533a536c593d87d4a6c5",
+      "source": "cnpj:20390376000167",
+      "target": "root:20390376",
+      "kind": "establishment",
+      "evidence_ids": [
+        "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "1bb48b4a44c477c7dade9aff4833ad04c081775d4f57a78f360bed5d8a124fab",
+      "source": "qsa:550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9:0",
+      "target": "cnpj:20390376000167",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "4ffb331f015e2a250336390f2baba9329253a436c6362b45d60c48e3c0d3367a",
+      "source": "qsa:550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9:1",
+      "target": "cnpj:20390376000167",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "b58aecd7c9614021f2c1b7efd1e4a2d56b5efcc9a33af3d89e2e9f09c5c46ac2",
+      "source": "cnpj:02286479000108",
+      "target": "root:02286479",
+      "kind": "establishment",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+    },
+    {
+      "id": "b8d78b280078e48c0b81e9dc620b9c51f12cfeb046a392621570b3baab968101",
+      "source": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:0",
+      "target": "cnpj:02286479000108",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "9139cb519a53717e907e2ada0b1cad44d11f5a23379d8485c7e7e95aa262257b",
+      "source": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:1",
+      "target": "cnpj:02286479000108",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "ebfc04d18d662a661781dea3d4ba170862b4f9b20bbca5a073eed8c720ef0e92",
+      "source": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:2",
+      "target": "cnpj:02286479000108",
+      "kind": "qsa_occurrence",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+    },
+    {
+      "id": "83525e853de472cbead2ad42112b8f45889de61e42f12ef2cdb33214643e57d1",
+      "source": "cnpj:02286479000108",
+      "target": "environmental_record:29c2d919d507f06c4d81b2ca655861d03de8bf7cc34c765e94abd12f452ca81b",
+      "kind": "environmental_record",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "cea9a3a85f8b9ec41d122d1ccfb1fbed4aeb41bdc48ca06ea8a46978bed4bd3a",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:72fa0a5d492f266c9cf4144b53657443882f9d2ff95f1501249768358919c575",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "83d8034ac5d7ef65e211649f07d6b0ddd993243ca3bed740e88e3d608e046470",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:f7a04b6e63c45716c36971018c4ad4957ac6d63a8df5e778b2b2fe4e8016b67d",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "ab6353cdab60a16a986b43d839490dd97091083f50388b6ea4530f5e5a7dfb83",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:627f547283928ca8508f1c4ca4d4c3fa6625ece85fc44877a63607e0242dd7e2",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "1abeda9909f35005253c98663a4e89fd2f4fd3447de8051edb07999c66236a00",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:0014e0f915948576c0a08e858844443b0c2f24a6f08aacf3b42b5e86af2e96df",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "8f75a5eef3bb693583cdd845281ac22b5c419f9e5cfe1ef77d6257e3b01451cb",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:540a216d9648e0f0bcd5b3eb123a4fb2570403ee14efbaabc6f7b69f928f1f81",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "e7d01fd3700d625d4b76dc58a28ebf2e7231138bb7276d56305bf4b23c4e732d",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:4f4dafbe81da9f09a917427c34f782839f769ff26489f3cf60bdb765e04eb135",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "7e0b053ee1f747ff1f71e085ecbf41dc1d270913f028b11aae53fd4a1c2aa0f7",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:dbaa3f47cf4b68a319e15ebf109614e334b9fc31198d3c679d9bd2dcb007fedf",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "a8d238d108283b17998bad3604e6979945a5a4a36e3d76cc5e648f8837fd25d1",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:240c64830663fc11e416da33dc301d9d977e706e1df8390f718f141e20d06ef6",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "952b52945e51e9d58786aa3cb59c33931a4cb4e0f6d2e5f445e359262d7eecc5",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:924fd4aa0fbcd618b2ead613ca9b40fe82f252a39099204f5f57bdf91d39f737",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "1aff8ce3ef00dd5a66ec8ff2c75953e069052be3817ca428561ea357b6258026",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:fcbe88dc0b1041bebc7db91d79db796068b927dd98900191f00af377db6d7076",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "f70ad185f2a7b0b13d9c7cd58c17ddec90ee95528cf9904845c49bddbea96154",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:e2bd9c1fdfd5c98fa0686945edeec7d2f23435c25c75afb830a21ba454b8c18d",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "fef3ff5b417f68ceb54d77134a4736612c6a691ca47096052b95e1b8b61ab704",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:0cea0350d94010bc6ad7f2d15823af6ba45ce35bf9fad1eba2a9a7cb10b93853",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "1c1d0fa8c414021b6589e4b04ad5415403b85fba59e8e9cde6141bfb3e244f7a",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:6ea4d4f210d6102df3c3ee26773c1a3aa89d82c0fe394a38cc0a37ff34fb1f94",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "d728d9dbb5ff272600924f608a3a496230fa9d2bf5334370a0ea956db5ff46f7",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:c943e03bb5518942713b3addbde0f66716214aef256af5d604b35e45d6de357d",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "43692689168cf4e47ba9723df11408a841ba11e15d2a2015d5977b94fa2a2847",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:c0b500f6f8882be958243fb2e1bf9915cadf0887e5765a4164c951864419a2c5",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "e501ba245b5f6ac76339d16ff3407b6b0901e011e8e321a1c410df41ca30f53d",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:ad40d1a4292a187ced7e2038572a48709893f3f8195dc13ef8a8ea9cfc9fd30e",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "0fc763d63214fd602aab8cd0dd4a2a4bc23425e07fbfbea14aafd25adf4533ac",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:0bf8b52a6f7f1a8a09d9a95c59340dcc4072e1a5a8fc181e0eecbf89aa504c87",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "20004664f3193c5f539bf80014e7fca881d2ddc151e0f3fc553c252ed02f0a70",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:2d154329d4dbc8dce1b6d515b57ba076654a33270e2136ba9f4c91e5066fe927",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "baec47243c4e00149991df5a5ca95b23cf95e3d55361029e5227f5c5c3d5cff1",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:d0c3199e16ca75b1b75f78a02f26b09a70609b85a6d2620d76723f1c4eddc0cb",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "a935100f460b8443e1ee79085be450f6c85e745f2bd455503a8d4ee5ef212ce5",
+      "source": "cnpj:02286479000108",
+      "target": "federal_debt:d2c14c93f58dc4d309a4cd64509e9ddf5a6eaed78c89563f64a2f577b0fb6315",
+      "kind": "federal_debt",
+      "evidence_ids": [
+        "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+      ],
+      "amount_cents": null,
+      "label": "Registro por CNPJ na exportação consultada; conferir situação e datas"
+    },
+    {
+      "id": "4752d8a40ff8cd14c8b5b43d0cc28638c4351259061644ce6f029548806df57d",
+      "source": "deputy:62881",
+      "target": "cnpj:20390376000167",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 7532652,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "d43770f83475f6f3ec403a05fd419ed85e8e9846aa17830144ab25bcb9f322f0",
+      "source": "deputy:160635",
+      "target": "cnpj:20390376000167",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 2200000,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "5625d372c4e47cf20872d85023aaa721df0b4bf4cf82951ea6ec435d9d39ed0d",
+      "source": "deputy:178972",
+      "target": "cnpj:20390376000167",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 4500000,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "1918e8bd13acfc0545155e70ab61442ccbb7e81f6da8f74049b451f44129ce6b",
+      "source": "deputy:220650",
+      "target": "cnpj:20390376000167",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 4000000,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "dc579c824f8af26b916a79f8ea0afef31d3e25dfff9165f5f8dcf98057751080",
+      "source": "deputy:62881",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 6505060,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "51297751577e3c60723eaae2721a45f2b5af171483e5170908421c8a78b84b82",
+      "source": "deputy:98057",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 11043300,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "7e86f276178cf215b190a9aeae8f23fcb066998aaf39ff3b078f395a08249930",
+      "source": "deputy:141391",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 1302193,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "fbe40f329c0ec077d592e5e188d4a067bc5f9379349c829000ddb54e8204c40c",
+      "source": "deputy:178972",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 1715800,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "9980661ff54998ce7db921e23a4c2760b081dc3bae1970bfa2da8505caae2648",
+      "source": "deputy:220550",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 7565754,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "efa0b0eebfc6422011daca9827b1dad815d11418c07983b286f4ddf31dbd0894",
+      "source": "deputy:220589",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 1708300,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "84841db66536f0dc7218414116c554527b1c9ef79b35a43fba36ca9a4b778383",
+      "source": "deputy:220596",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 1846400,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "e2970abe82ad6a3049295091170f31d1cd0b1b523a8c2b7bcbb1340b50b2aa87",
+      "source": "deputy:220632",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 4611826,
+      "label": "CEAP 2024"
+    },
+    {
+      "id": "636715cc10f2e7fb467a8ef5bd6dc2bfae75891aaaf5b3b40aba4dfa0df488ef",
+      "source": "deputy:228941",
+      "target": "cnpj:02286479000108",
+      "kind": "payment",
+      "evidence_ids": [
+        "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc"
+      ],
+      "amount_cents": 1499400,
+      "label": "CEAP 2024"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnpj:20390376000167",
+      "label": "CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP",
+      "kind": "company"
+    },
+    {
+      "id": "root:20390376",
+      "label": "Raiz CNPJ 20390376",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9:0",
+      "label": "LUIZ OTAVIO BUENO CABRAL",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9:1",
+      "label": "TIAGO PARIZ LORENZONI DE OLIVEIRA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "cnpj:02286479000108",
+      "label": "LOCALIZA FLEET SA",
+      "kind": "company"
+    },
+    {
+      "id": "root:02286479",
+      "label": "Raiz CNPJ 02286479",
+      "kind": "root"
+    },
+    {
+      "id": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:0",
+      "label": "BRENO DAVIS CAMPOLINA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:1",
+      "label": "BRUNO SEBASTIAN LASANSKY",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "qsa:9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9:2",
+      "label": "RODRIGO TAVARES GONCALVES DE SOUSA",
+      "kind": "qsa_occurrence"
+    },
+    {
+      "id": "environmental_record:29c2d919d507f06c4d81b2ca655861d03de8bf7cc34c765e94abd12f452ca81b",
+      "label": "ICMBio — autos de infração: WO5HEXT9",
+      "kind": "environmental_record"
+    },
+    {
+      "id": "federal_debt:72fa0a5d492f266c9cf4144b53657443882f9d2ff95f1501249768358919c575",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 152152288",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:f7a04b6e63c45716c36971018c4ad4957ac6d63a8df5e778b2b2fe4e8016b67d",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 117972550",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:627f547283928ca8508f1c4ca4d4c3fa6625ece85fc44877a63607e0242dd7e2",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 121195716",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:0014e0f915948576c0a08e858844443b0c2f24a6f08aacf3b42b5e86af2e96df",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 121320197",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:540a216d9648e0f0bcd5b3eb123a4fb2570403ee14efbaabc6f7b69f928f1f81",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 123287626",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:4f4dafbe81da9f09a917427c34f782839f769ff26489f3cf60bdb765e04eb135",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 123287707",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:dbaa3f47cf4b68a319e15ebf109614e334b9fc31198d3c679d9bd2dcb007fedf",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 126781001",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:240c64830663fc11e416da33dc301d9d977e706e1df8390f718f141e20d06ef6",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 140497838",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:924fd4aa0fbcd618b2ead613ca9b40fe82f252a39099204f5f57bdf91d39f737",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 149082916",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:fcbe88dc0b1041bebc7db91d79db796068b927dd98900191f00af377db6d7076",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 149083769",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:e2bd9c1fdfd5c98fa0686945edeec7d2f23435c25c75afb830a21ba454b8c18d",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 154228222",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:0cea0350d94010bc6ad7f2d15823af6ba45ce35bf9fad1eba2a9a7cb10b93853",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 154272779",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:6ea4d4f210d6102df3c3ee26773c1a3aa89d82c0fe394a38cc0a37ff34fb1f94",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 399354662",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:c943e03bb5518942713b3addbde0f66716214aef256af5d604b35e45d6de357d",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 399596720",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:c0b500f6f8882be958243fb2e1bf9915cadf0887e5765a4164c951864419a2c5",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 399596925",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:ad40d1a4292a187ced7e2038572a48709893f3f8195dc13ef8a8ea9cfc9fd30e",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 399763066",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:0bf8b52a6f7f1a8a09d9a95c59340dcc4072e1a5a8fc181e0eecbf89aa504c87",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 402513037",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:2d154329d4dbc8dce1b6d515b57ba076654a33270e2136ba9f4c91e5066fe927",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 402513061",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:d0c3199e16ca75b1b75f78a02f26b09a70609b85a6d2620d76723f1c4eddc0cb",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 402513070",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "federal_debt:d2c14c93f58dc4d309a4cd64509e9ddf5a6eaed78c89563f64a2f577b0fb6315",
+      "label": "PGFN — dívida ativa da União (SIDA e previdenciária): 408133090",
+      "kind": "federal_debt"
+    },
+    {
+      "id": "deputy:62881",
+      "label": "Danilo Forte",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:160635",
+      "label": "Ruy Carneiro",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:178972",
+      "label": "Alex Manente",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220650",
+      "label": "Paulo Alexandre Barbosa",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:98057",
+      "label": "Lafayette de Andrada",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:141391",
+      "label": "Arnaldo Jardim",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220550",
+      "label": "Mauricio Marcon",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220589",
+      "label": "Eduardo Velloso",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220596",
+      "label": "Amália Barros",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:220632",
+      "label": "Ana Pimentel",
+      "kind": "deputy"
+    },
+    {
+      "id": "deputy:228941",
+      "label": "Daniel José",
+      "kind": "deputy"
+    }
+  ],
+  "findings": [
+    "CARAVELAS CONSULTORIA E COMUNICACAO LTDA - EPP: R$ 182326.52 na CEAP do recorte; 4 parlamentares identificados.",
+    "LOCALIZA FLEET SA: R$ 377980.33 na CEAP do recorte; 9 parlamentares identificados."
+  ],
+  "caveats": [
+    "Sanções e cadastros não demonstram, por si, irregularidade.",
+    "A ausência de registros de sanções e a situação cadastral atual não comprovam a regularidade dos fornecedores. Os resultados das consultas, por si só, também não demonstram irregularidade na despesa parlamentar."
+  ],
+  "status": "review",
+  "revision": 1,
+  "evidence_ids": [
+    "407287a7b3eded9ad5f9b1cbc127fae5023dbeca0dfa87a52f959ab94e698ccc",
+    "550d43530a6302b7024b3b584fa241b76765996fc6880e2649cd5718f82282e9",
+    "9ee43c7a7c070029371c36e03f4164a6337a4e850d82711eadf2a1d9289d39a9"
+  ],
+  "truncated": false
+}

@@ -1,0 +1,590 @@
+[
+  {
+    "id": "M01",
+    "question": "Mapeie fornecedores no biênio",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 66030
+    },
+    "split": "development"
+  },
+  {
+    "id": "M02",
+    "question": "Mapeie fornecedores em 2024",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 101
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 31530
+    },
+    "split": "development"
+  },
+  {
+    "id": "M03",
+    "question": "Mapeie fornecedores em 2025",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 101
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": 34500
+    },
+    "split": "development"
+  },
+  {
+    "id": "M04",
+    "question": "Mapeie fornecedores de outro parlamentar",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 202
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "77666555000100": 6000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 26000
+    },
+    "split": "development"
+  },
+  {
+    "id": "M05",
+    "question": "Empresas pagas por vários deputados",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": null
+    },
+    "split": "development"
+  },
+  {
+    "id": "M06",
+    "question": "Concentração sem truncar denominador",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101,
+      "limit": 1
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 66030
+    },
+    "split": "development"
+  },
+  {
+    "id": "M07",
+    "question": "Fornecedores em combustíveis",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101,
+      "category": "COMBUSTÍVEIS"
+    },
+    "reference": {
+      "companies": {
+        "88777666000100": 20000
+      },
+      "ceap_total_cents": 20000,
+      "deputy_total_cents": 20000
+    },
+    "split": "development"
+  },
+  {
+    "id": "M08",
+    "question": "Parlamentar sem registros no recorte",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 999
+    },
+    "reference": {
+      "companies": {},
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "M09",
+    "question": "Outro parlamentar em 2024",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 202
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 8000
+    },
+    "split": "development"
+  },
+  {
+    "id": "M10",
+    "question": "Outro parlamentar em 2025",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 202
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 30000,
+        "77666555000100": 6000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": 18000
+    },
+    "split": "development"
+  },
+  {
+    "id": "M11",
+    "question": "Fornecedores compartilhados em 2024",
+    "scope": {
+      "years": [
+        2024
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": null
+    },
+    "split": "development"
+  },
+  {
+    "id": "M12",
+    "question": "Fornecedores compartilhados em 2025",
+    "scope": {
+      "years": [
+        2025
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 30000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": null
+    },
+    "split": "development"
+  },
+  {
+    "id": "M13",
+    "question": "Compartilhamento em divulgação",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "category": "DIVULGAÇÃO"
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030
+      },
+      "ceap_total_cents": 57030,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M14",
+    "question": "Combustíveis sem fornecedor compartilhado",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "category": "COMBUSTÍVEIS"
+    },
+    "reference": {
+      "companies": {},
+      "ceap_total_cents": 20000,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M15",
+    "question": "Perfil de empresa explícita",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "cnpjs": [
+        "99888777000100"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M16",
+    "question": "Empresa sem compartilhamento em 2024",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "cnpjs": [
+        "88777666000100"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "88777666000100": 7500
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M17",
+    "question": "Perfil de filial",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "cnpjs": [
+        "99888777000282"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M18",
+    "question": "Empresa sem QSA",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "cnpjs": [
+        "77666555000100"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "77666555000100": 6000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M19",
+    "question": "CNPJ e deputado explícitos em 2024",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 202,
+      "cnpjs": [
+        "99888777000100"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 8000
+    },
+    "split": "test"
+  },
+  {
+    "id": "M20",
+    "question": "Outro recorte por CNPJ e deputado",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 101,
+      "cnpjs": [
+        "99888777000100"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 31530
+    },
+    "split": "test"
+  },
+  {
+    "id": "M21",
+    "question": "Ranking limitado a duas empresas",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101,
+      "limit": 2
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "88777666000100": 20000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 66030
+    },
+    "split": "test"
+  },
+  {
+    "id": "M22",
+    "question": "Ranking e estornos em ano isolado",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 101,
+      "limit": 3
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 30000,
+        "88777666000100": 12500,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 52500,
+      "deputy_total_cents": 34500
+    },
+    "split": "test"
+  },
+  {
+    "id": "M23",
+    "question": "Ranking com denominador pessoa física",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 101,
+      "limit": 2
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 31530
+    },
+    "split": "test"
+  },
+  {
+    "id": "M24",
+    "question": "Categoria somente pessoa física",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 101,
+      "category": "CONSULTORIA"
+    },
+    "reference": {
+      "companies": {},
+      "ceap_total_cents": 9000,
+      "deputy_total_cents": 9000
+    },
+    "split": "test"
+  },
+  {
+    "id": "M25",
+    "question": "Telefonia sem compartilhamento",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "category": "TELEFONIA"
+    },
+    "reference": {
+      "companies": {},
+      "ceap_total_cents": 6000,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M26",
+    "question": "Eventos de valor igual preservados",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "cnpjs": [
+        "77666555000100"
+      ],
+      "category": "TELEFONIA"
+    },
+    "reference": {
+      "companies": {
+        "77666555000100": 6000
+      },
+      "ceap_total_cents": 6000,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  },
+  {
+    "id": "M27",
+    "question": "Anos repetidos normalizados",
+    "scope": {
+      "years": [
+        2024,
+        2024
+      ],
+      "deputy_id": 101
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 23030,
+        "88777666000100": 7500
+      },
+      "ceap_total_cents": 39530,
+      "deputy_total_cents": 31530
+    },
+    "split": "test"
+  },
+  {
+    "id": "M28",
+    "question": "Enriquecimento limitado a uma empresa",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101,
+      "enrich_limit": 1
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 66030
+    },
+    "split": "test"
+  },
+  {
+    "id": "M29",
+    "question": "Enriquecimento limitado a duas empresas",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 101,
+      "enrich_limit": 2
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "88777666000100": 20000,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": 66030
+    },
+    "split": "test"
+  },
+  {
+    "id": "M30",
+    "question": "Matriz e filial sem fusão de estabelecimentos",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "cnpjs": [
+        "99888777000100",
+        "99888777000282"
+      ]
+    },
+    "reference": {
+      "companies": {
+        "99888777000100": 53030,
+        "99888777000282": 4000
+      },
+      "ceap_total_cents": 92030,
+      "deputy_total_cents": null
+    },
+    "split": "test"
+  }
+]

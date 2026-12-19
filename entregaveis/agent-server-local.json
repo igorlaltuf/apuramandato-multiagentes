@@ -1,0 +1,2343 @@
+{
+  "environment": "local_development",
+  "thread": "01a281fb-4251-7023-8d2a-6ce3981690bf",
+  "assistants": 1,
+  "events": [
+    {
+      "event": "metadata",
+      "data": {
+        "run_id": "01a281fb-42aa-775a-9aca-a7b2dbf4d401",
+        "attempt": 1
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "router": {
+          "route": {
+            "action": "investigate",
+            "resource": "deputy",
+            "rationale": "Roteamento determinístico de demonstração"
+          },
+          "status": "running",
+          "next": "supervisor",
+          "analysis": null,
+          "research": null,
+          "dossier": null,
+          "verdict": null,
+          "consensus": null,
+          "board": null,
+          "error": "",
+          "evidence_ids": [],
+          "correction_rounds": 0,
+          "human_decision": null,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "analyst",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "analyst",
+              "task_id": "analyst:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:57.211627+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "analyst": {
+          "analysis": {
+            "operations": [
+              {
+                "purpose": "ranking",
+                "query": "SELECT cnpj, MAX(supplier) AS name, SUM(amount_cents) AS ranking_cents, COUNT(DISTINCT deputy_id) AS deputies FROM payments WHERE year IN (?,?) AND deputy_id=? AND valid_cnpj(cnpj)=1 GROUP BY cnpj  ORDER BY ranking_cents DESC,cnpj LIMIT ?",
+                "parameters": [
+                  2024,
+                  2025,
+                  101,
+                  5
+                ]
+              },
+              {
+                "purpose": "ceap_denominator",
+                "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?)",
+                "parameters": [
+                  2024,
+                  2025
+                ]
+              },
+              {
+                "purpose": "deputy_denominator",
+                "query": "SELECT COALESCE(SUM(amount_cents),0) FROM payments WHERE year IN (?,?) AND deputy_id=?",
+                "parameters": [
+                  2024,
+                  2025,
+                  101
+                ]
+              },
+              {
+                "purpose": "supplier_details",
+                "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+                "parameters": [
+                  2024,
+                  2025,
+                  "99888777000100"
+                ]
+              },
+              {
+                "purpose": "supplier_details",
+                "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+                "parameters": [
+                  2024,
+                  2025,
+                  "88777666000100"
+                ]
+              },
+              {
+                "purpose": "supplier_details",
+                "query": "SELECT deputy_id, MAX(deputy_name) AS deputy_name,year,category,SUM(amount_cents) AS cents, COUNT(*) AS records FROM payments WHERE year IN (?,?) AND cnpj=? GROUP BY deputy_id,year,category ORDER BY deputy_id,year,category",
+                "parameters": [
+                  2024,
+                  2025,
+                  "99888777000282"
+                ]
+              }
+            ],
+            "ranking": [
+              {
+                "cnpj": "99888777000100",
+                "name": "Empresa Sintética Alfa",
+                "ranking_cents": 33030,
+                "deputies": 1
+              },
+              {
+                "cnpj": "88777666000100",
+                "name": "Empresa Sintética Beta",
+                "ranking_cents": 20000,
+                "deputies": 1
+              },
+              {
+                "cnpj": "99888777000282",
+                "name": "Empresa Sintética Alfa Filial",
+                "ranking_cents": 4000,
+                "deputies": 1
+              }
+            ],
+            "profiles": [
+              {
+                "cnpj": "99888777000100",
+                "name": "Empresa Sintética Alfa",
+                "total_cents": 53030,
+                "annual": {
+                  "2024": 23030,
+                  "2025": 30000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 53030
+                },
+                "deputy_totals": {
+                  "101": 33030,
+                  "202": 20000
+                },
+                "selected_deputy_cents": 33030,
+                "selected_annual": {
+                  "2024": 15030,
+                  "2025": 18000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 33030
+                },
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "88777666000100",
+                "name": "Empresa Sintética Beta",
+                "total_cents": 20000,
+                "annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "deputy_totals": {
+                  "101": 20000
+                },
+                "selected_deputy_cents": 20000,
+                "selected_annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "selected_categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "99888777000282",
+                "name": "Empresa Sintética Alfa Filial",
+                "total_cents": 4000,
+                "annual": {
+                  "2025": 4000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "deputy_totals": {
+                  "101": 4000
+                },
+                "selected_deputy_cents": 4000,
+                "selected_annual": {
+                  "2025": 4000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              }
+            ],
+            "payments": [
+              {
+                "deputy_id": "101",
+                "deputy_name": "Deputada Exemplo A",
+                "cnpj": "99888777000100",
+                "amount_cents": 33030
+              },
+              {
+                "deputy_id": "202",
+                "deputy_name": "Deputado Exemplo B",
+                "cnpj": "99888777000100",
+                "amount_cents": 20000
+              },
+              {
+                "deputy_id": "101",
+                "deputy_name": "Deputada Exemplo A",
+                "cnpj": "88777666000100",
+                "amount_cents": 20000
+              },
+              {
+                "deputy_id": "101",
+                "deputy_name": "Deputada Exemplo A",
+                "cnpj": "99888777000282",
+                "amount_cents": 4000
+              }
+            ],
+            "ceap_total_cents": 92030,
+            "deputy_total_cents": 66030,
+            "coverage": {
+              "2024": [
+                1,
+                2
+              ],
+              "2025": [
+                1,
+                2
+              ]
+            },
+            "snapshots": [
+              "7a9e0ec1d0bcb9e1525dbb6e7a36c0ac1d9a676819298b0cc8de6bde83787b1e"
+            ],
+            "mode": "dummy",
+            "caveats": [
+              "Sanções e cadastros não demonstram, por si, irregularidade.",
+              "Cobertura parcial de meses nos anos [2024, 2025].",
+              "DEMONSTRAÇÃO: dados integralmente sintéticos."
+            ]
+          },
+          "evidence_ids": [
+            "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+          ],
+          "events": [
+            {
+              "sender": "analyst",
+              "recipient": "supervisor",
+              "task_id": "analyst:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "done",
+              "payload": {
+                "fields": [
+                  "analysis"
+                ]
+              },
+              "evidence_ids": [
+                "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+              ],
+              "timestamp": "2026-12-17T03:10:57.367062+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "researcher",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "researcher",
+              "task_id": "researcher:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:57.370388+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "researcher": {
+          "research": {
+            "99888777000100": {
+              "company": {
+                "status": "validated",
+                "cnpj": "99888777000100",
+                "source": "Cadastro sintético — demonstração",
+                "consulted_at": "2026-12-17T03:10:57.385465+00:00",
+                "name": "Empresa Sintética Alfa",
+                "establishment_type": 1,
+                "qsa_available": true,
+                "qsa": [
+                  {
+                    "name": "Pessoa Exemplo Homônima",
+                    "role": "Sócio — dado sintético",
+                    "identity_confirmed": false
+                  }
+                ],
+                "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+              },
+              "sanctions": {
+                "status": "validated",
+                "cnpj": "99888777000100",
+                "source": "CEIS/CNEP sintéticos",
+                "snapshot_hash": "09e7ff0411b1ce0412c4e95724c8383bc2980b52033d4c169dd6f41b4472f25b",
+                "reference_date": "2026-12-16",
+                "records": [],
+                "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+              },
+              "documents": {
+                "status": "validated",
+                "backend": "dummy",
+                "documents": [
+                  {
+                    "id": "SYN-NORMA-1",
+                    "text": "A CEAP é uma cota de despesas parlamentares. A apuração exige documento, período e categoria.",
+                    "source": "Norma SINTÉTICA para testes, sem validade normativa",
+                    "version": "demo-v1"
+                  },
+                  {
+                    "id": "SYN-METODO-1",
+                    "text": "Ausência de dados não é gasto zero. Participação na CEAP não é faturamento empresarial. Cadastro atual não prova o quadro societário no passado.",
+                    "source": "Metodologia demonstrativa do projeto",
+                    "version": "demo-v1"
+                  }
+                ]
+              }
+            },
+            "88777666000100": {
+              "company": {
+                "status": "validated",
+                "cnpj": "88777666000100",
+                "source": "Cadastro sintético — demonstração",
+                "consulted_at": "2026-12-17T03:10:57.520741+00:00",
+                "name": "Empresa Sintética Beta",
+                "establishment_type": 1,
+                "qsa_available": true,
+                "qsa": [
+                  {
+                    "name": "Pessoa Exemplo Homônima",
+                    "role": "Sócio — dado sintético",
+                    "identity_confirmed": false
+                  }
+                ],
+                "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+              },
+              "sanctions": {
+                "status": "validated",
+                "cnpj": "88777666000100",
+                "source": "CEIS/CNEP sintéticos",
+                "snapshot_hash": "09e7ff0411b1ce0412c4e95724c8383bc2980b52033d4c169dd6f41b4472f25b",
+                "reference_date": "2026-12-16",
+                "records": [
+                  {
+                    "id": "SYN-001",
+                    "cnpj": "88777666000100",
+                    "cadastro": "ceis",
+                    "categoria": "Exemplo didático",
+                    "inicio": "2024-01-01",
+                    "fim": "2024-06-01",
+                    "observacoes": "Registro sintético; não representa sanção real."
+                  }
+                ],
+                "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+              },
+              "documents": {
+                "status": "validated",
+                "backend": "dummy",
+                "documents": [
+                  {
+                    "id": "SYN-NORMA-1",
+                    "text": "A CEAP é uma cota de despesas parlamentares. A apuração exige documento, período e categoria.",
+                    "source": "Norma SINTÉTICA para testes, sem validade normativa",
+                    "version": "demo-v1"
+                  },
+                  {
+                    "id": "SYN-METODO-1",
+                    "text": "Ausência de dados não é gasto zero. Participação na CEAP não é faturamento empresarial. Cadastro atual não prova o quadro societário no passado.",
+                    "source": "Metodologia demonstrativa do projeto",
+                    "version": "demo-v1"
+                  }
+                ]
+              }
+            },
+            "99888777000282": {
+              "company": {
+                "status": "validated",
+                "cnpj": "99888777000282",
+                "source": "Cadastro sintético — demonstração",
+                "consulted_at": "2026-12-17T03:10:57.810493+00:00",
+                "name": "Empresa Sintética Alfa Filial",
+                "establishment_type": 2,
+                "qsa_available": true,
+                "qsa": [
+                  {
+                    "name": "Pessoa Exemplo Homônima",
+                    "role": "Sócio — dado sintético",
+                    "identity_confirmed": false
+                  }
+                ],
+                "limitation": "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos."
+              },
+              "sanctions": {
+                "status": "validated",
+                "cnpj": "99888777000282",
+                "source": "CEIS/CNEP sintéticos",
+                "snapshot_hash": "09e7ff0411b1ce0412c4e95724c8383bc2980b52033d4c169dd6f41b4472f25b",
+                "reference_date": "2026-12-16",
+                "records": [],
+                "limitation": "Ausência de registro não certifica regularidade; snapshot não é histórico completo."
+              },
+              "documents": {
+                "status": "validated",
+                "backend": "dummy",
+                "documents": [
+                  {
+                    "id": "SYN-NORMA-1",
+                    "text": "A CEAP é uma cota de despesas parlamentares. A apuração exige documento, período e categoria.",
+                    "source": "Norma SINTÉTICA para testes, sem validade normativa",
+                    "version": "demo-v1"
+                  },
+                  {
+                    "id": "SYN-METODO-1",
+                    "text": "Ausência de dados não é gasto zero. Participação na CEAP não é faturamento empresarial. Cadastro atual não prova o quadro societário no passado.",
+                    "source": "Metodologia demonstrativa do projeto",
+                    "version": "demo-v1"
+                  }
+                ]
+              }
+            }
+          },
+          "evidence_ids": [
+            "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+            "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+            "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+            "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+          ],
+          "events": [
+            {
+              "sender": "researcher",
+              "recipient": "supervisor",
+              "task_id": "researcher:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "done",
+              "payload": {
+                "fields": [
+                  "research"
+                ]
+              },
+              "evidence_ids": [
+                "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+              ],
+              "timestamp": "2026-12-17T03:10:58.065850+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "blackboard"
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "blackboard": {
+          "board": {
+            "facts": [
+              {
+                "id": "936cc2685e0a4592891b7b3dd15f6c325e0b2dd6cb5b887f3a80704b09b29788",
+                "kind": "payment_summary",
+                "payload": {
+                  "companies": [
+                    "99888777000100",
+                    "88777666000100",
+                    "99888777000282"
+                  ]
+                },
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "agent": "analyst",
+                "confidence": 1.0
+              },
+              {
+                "id": "267a310aafbccdac56f1b19a8dc32aef6fe1872e073d13febb6d983e49091435",
+                "kind": "registration_context",
+                "payload": {
+                  "ambiguities": {
+                    "Pessoa Exemplo Homônima": [
+                      "99888777000100",
+                      "88777666000100",
+                      "99888777000282"
+                    ]
+                  }
+                },
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "agent": "researcher",
+                "confidence": 1.0
+              },
+              {
+                "id": "8c703354df3c19099cc2e3f58d4ac56804db181b285662c00bf469d54ff8b7f6",
+                "kind": "identity_context",
+                "payload": {
+                  "ambiguous_names": [
+                    "Pessoa Exemplo Homônima"
+                  ],
+                  "decision": "Preservar ocorrências QSA separadas; nome não confirma identidade."
+                },
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "agent": "auditor",
+                "confidence": 1.0
+              }
+            ],
+            "gaps": [],
+            "attempted": [
+              "payments",
+              "registry",
+              "identity"
+            ],
+            "next": "__end__",
+            "round": 3,
+            "status": "resolved"
+          }
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "editor",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "editor",
+              "task_id": "editor:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:58.098566+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "editor": {
+          "dossier": {
+            "title": "Mapa de Fornecedores da Câmara",
+            "instruction": "Mapeie fornecedores e fontes",
+            "scope": {
+              "years": [
+                2024,
+                2025
+              ],
+              "deputy_id": 101,
+              "cnpjs": [],
+              "category": null,
+              "limit": 5,
+              "enrich_limit": 3,
+              "version": 1
+            },
+            "profiles": [
+              {
+                "cnpj": "99888777000100",
+                "name": "Empresa Sintética Alfa",
+                "total_cents": 53030,
+                "annual": {
+                  "2024": 23030,
+                  "2025": 30000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 53030
+                },
+                "selected_annual": {
+                  "2024": 15030,
+                  "2025": 18000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 33030
+                },
+                "deputy_totals": {
+                  "101": 33030,
+                  "202": 20000
+                },
+                "selected_deputy_cents": 33030,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "88777666000100",
+                "name": "Empresa Sintética Beta",
+                "total_cents": 20000,
+                "annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "selected_annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "selected_categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "deputy_totals": {
+                  "101": 20000
+                },
+                "selected_deputy_cents": 20000,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "99888777000282",
+                "name": "Empresa Sintética Alfa Filial",
+                "total_cents": 4000,
+                "annual": {
+                  "2025": 4000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "selected_annual": {
+                  "2025": 4000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "deputy_totals": {
+                  "101": 4000
+                },
+                "selected_deputy_cents": 4000,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              }
+            ],
+            "relations": [
+              {
+                "id": "252d5c32855fa641645316974636ca33d96f5c1db0ca267a821cfbaae06fe5ed",
+                "source": "cnpj:99888777000100",
+                "target": "root:99888777",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "c6eb63196fab4c9d6e518da67f5a37c09785bf4d4ab8308ea19307ce31f3f342",
+                "source": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                "target": "cnpj:99888777000100",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "1a906520f3c50886e0934414e7f9184ad95793664c714403069dec4266b21433",
+                "source": "cnpj:88777666000100",
+                "target": "root:88777666",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "a1ded4de4f2bf624e7987a50a954a2418170fde34150d6b55e9d10b2d305f193",
+                "source": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                "target": "cnpj:88777666000100",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "b8561fb461222301b7e4d1a3bae69e4cebbf5ac8b0aab12de1197b1e190e7585",
+                "source": "cnpj:88777666000100",
+                "target": "sanction:ceis:SYN-001",
+                "kind": "sanction",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Registro no snapshot; consultar escopo e datas"
+              },
+              {
+                "id": "a58ad6c58686b245477e36fc8e3db9460988c4b739c6ccb9b3892e4ad83f5465",
+                "source": "cnpj:99888777000282",
+                "target": "root:99888777",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "b9048f50cf3d3cd34245332351d9afe06ed32f2ac70709ed492fee89f328eeb5",
+                "source": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                "target": "cnpj:99888777000282",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "b58b4f94eecbcd031ba024f9fd490fdaa07dd3b390986a66458704a14d5ca5c7",
+                "source": "deputy:101",
+                "target": "cnpj:99888777000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 33030,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "3ea0bf83a1b9a172f09de3bd0356d973150a8f61eb355eed4647a1a1aad598d3",
+                "source": "deputy:202",
+                "target": "cnpj:99888777000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 20000,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "8237ef66af946feb70028bbfa2ada72e63724aa9e4fc8f1a6c255a8bb508cf28",
+                "source": "deputy:101",
+                "target": "cnpj:88777666000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 20000,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "8ea5ee87308af18705fd123104bc60cd4a86c914e63ca4fbef5f16c1a833b726",
+                "source": "deputy:101",
+                "target": "cnpj:99888777000282",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 4000,
+                "label": "CEAP 2024,2025"
+              }
+            ],
+            "nodes": [
+              {
+                "id": "cnpj:99888777000100",
+                "label": "Empresa Sintética Alfa",
+                "kind": "company"
+              },
+              {
+                "id": "root:99888777",
+                "label": "Raiz CNPJ 99888777",
+                "kind": "root"
+              },
+              {
+                "id": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "cnpj:88777666000100",
+                "label": "Empresa Sintética Beta",
+                "kind": "company"
+              },
+              {
+                "id": "root:88777666",
+                "label": "Raiz CNPJ 88777666",
+                "kind": "root"
+              },
+              {
+                "id": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "sanction:ceis:SYN-001",
+                "label": "ceis SYN-001",
+                "kind": "sanction"
+              },
+              {
+                "id": "cnpj:99888777000282",
+                "label": "Empresa Sintética Alfa Filial",
+                "kind": "company"
+              },
+              {
+                "id": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "deputy:101",
+                "label": "Deputada Exemplo A",
+                "kind": "deputy"
+              },
+              {
+                "id": "deputy:202",
+                "label": "Deputado Exemplo B",
+                "kind": "deputy"
+              }
+            ],
+            "findings": [
+              "Empresa Sintética Alfa: R$ 530.30 na CEAP do recorte; 2 parlamentares identificados.",
+              "Empresa Sintética Beta: R$ 200.00 na CEAP do recorte; 1 parlamentares identificados.",
+              "Empresa Sintética Alfa Filial: R$ 40.00 na CEAP do recorte; 1 parlamentares identificados."
+            ],
+            "caveats": [
+              "Sanções e cadastros não demonstram, por si, irregularidade.",
+              "Cobertura parcial de meses nos anos [2024, 2025].",
+              "DEMONSTRAÇÃO: dados integralmente sintéticos."
+            ],
+            "status": "draft",
+            "revision": 1,
+            "evidence_ids": [
+              "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+              "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+              "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+              "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+            ],
+            "truncated": false
+          },
+          "evidence_ids": [
+            "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+            "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+            "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+            "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+          ],
+          "events": [
+            {
+              "sender": "editor",
+              "recipient": "supervisor",
+              "task_id": "editor:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "done",
+              "payload": {
+                "fields": [
+                  "dossier"
+                ]
+              },
+              "evidence_ids": [
+                "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+              ],
+              "timestamp": "2026-12-17T03:10:58.109699+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "auditor",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "auditor",
+              "task_id": "auditor:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:58.113183+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "auditor": {
+          "verdict": {
+            "outcome": "PASS",
+            "issues": [],
+            "evidence_ids": [
+              "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+              "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+              "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4",
+              "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+            ]
+          },
+          "evidence_ids": [
+            "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+            "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+            "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+            "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+          ],
+          "events": [
+            {
+              "sender": "auditor",
+              "recipient": "supervisor",
+              "task_id": "auditor:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "done",
+              "payload": {
+                "fields": [
+                  "verdict"
+                ]
+              },
+              "evidence_ids": [
+                "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+              ],
+              "timestamp": "2026-12-17T03:10:58.128895+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "consensus",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "consensus",
+              "task_id": "consensus:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:58.132524+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "consensus": {
+          "consensus": {
+            "summary": {
+              "profiles": [
+                {
+                  "cnpj": "99888777000100",
+                  "name": "Empresa Sintética Alfa",
+                  "total_cents": 53030,
+                  "annual": {
+                    "2024": 23030,
+                    "2025": 30000
+                  },
+                  "categories": {
+                    "DIVULGAÇÃO": 53030
+                  },
+                  "selected_annual": {
+                    "2024": 15030,
+                    "2025": 18000
+                  },
+                  "selected_categories": {
+                    "DIVULGAÇÃO": 33030
+                  },
+                  "deputy_totals": {
+                    "101": 33030,
+                    "202": 20000
+                  },
+                  "selected_deputy_cents": 33030,
+                  "deputy_denominator_cents": 66030,
+                  "ceap_denominator_cents": 92030,
+                  "evidence_ids": [
+                    "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                    "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                  ],
+                  "caveats": [
+                    "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                    "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                    "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                    "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                  ],
+                  "questions": [
+                    "Quais documentos comprovam os serviços prestados?"
+                  ]
+                },
+                {
+                  "cnpj": "88777666000100",
+                  "name": "Empresa Sintética Beta",
+                  "total_cents": 20000,
+                  "annual": {
+                    "2024": 7500,
+                    "2025": 12500
+                  },
+                  "categories": {
+                    "COMBUSTÍVEIS": 20000
+                  },
+                  "selected_annual": {
+                    "2024": 7500,
+                    "2025": 12500
+                  },
+                  "selected_categories": {
+                    "COMBUSTÍVEIS": 20000
+                  },
+                  "deputy_totals": {
+                    "101": 20000
+                  },
+                  "selected_deputy_cents": 20000,
+                  "deputy_denominator_cents": 66030,
+                  "ceap_denominator_cents": 92030,
+                  "evidence_ids": [
+                    "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                    "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                  ],
+                  "caveats": [
+                    "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                    "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                    "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                    "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                  ],
+                  "questions": [
+                    "Quais documentos comprovam os serviços prestados?"
+                  ]
+                },
+                {
+                  "cnpj": "99888777000282",
+                  "name": "Empresa Sintética Alfa Filial",
+                  "total_cents": 4000,
+                  "annual": {
+                    "2025": 4000
+                  },
+                  "categories": {
+                    "DIVULGAÇÃO": 4000
+                  },
+                  "selected_annual": {
+                    "2025": 4000
+                  },
+                  "selected_categories": {
+                    "DIVULGAÇÃO": 4000
+                  },
+                  "deputy_totals": {
+                    "101": 4000
+                  },
+                  "selected_deputy_cents": 4000,
+                  "deputy_denominator_cents": 66030,
+                  "ceap_denominator_cents": 92030,
+                  "evidence_ids": [
+                    "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                    "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                  ],
+                  "caveats": [
+                    "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                    "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                    "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                    "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                  ],
+                  "questions": [
+                    "Quais documentos comprovam os serviços prestados?"
+                  ]
+                }
+              ],
+              "evidence_ids": [
+                "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+              ]
+            },
+            "round": 2,
+            "votes": [
+              {
+                "agent": "analyst",
+                "score": 2.0,
+                "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ]
+              },
+              {
+                "agent": "researcher",
+                "score": 2.0,
+                "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ]
+              },
+              {
+                "agent": "editor",
+                "score": 2.0,
+                "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ]
+              }
+            ],
+            "history": [
+              {
+                "round": 1,
+                "votes": [
+                  {
+                    "agent": "analyst",
+                    "score": 3.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "researcher",
+                    "score": 1.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "editor",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  }
+                ],
+                "weights": {
+                  "analyst": 0.4,
+                  "researcher": 0.35,
+                  "editor": 0.25
+                },
+                "mean": 2.0500000000000003,
+                "dispersion": 2.0
+              },
+              {
+                "round": 2,
+                "votes": [
+                  {
+                    "agent": "analyst",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "researcher",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "editor",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  }
+                ],
+                "weights": {
+                  "analyst": 0.4,
+                  "researcher": 0.35,
+                  "editor": 0.25
+                },
+                "mean": 2.0,
+                "dispersion": 0.0
+              }
+            ],
+            "weights": {
+              "analyst": 0.4,
+              "researcher": 0.35,
+              "editor": 0.25
+            },
+            "mean": 2.0,
+            "dispersion": 0.0,
+            "status": "consensus"
+          },
+          "dossier": {
+            "title": "Mapa de Fornecedores da Câmara",
+            "instruction": "Mapeie fornecedores e fontes",
+            "scope": {
+              "years": [
+                2024,
+                2025
+              ],
+              "deputy_id": 101,
+              "cnpjs": [],
+              "category": null,
+              "limit": 5,
+              "enrich_limit": 3,
+              "version": 1
+            },
+            "profiles": [
+              {
+                "cnpj": "99888777000100",
+                "name": "Empresa Sintética Alfa",
+                "total_cents": 53030,
+                "annual": {
+                  "2024": 23030,
+                  "2025": 30000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 53030
+                },
+                "selected_annual": {
+                  "2024": 15030,
+                  "2025": 18000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 33030
+                },
+                "deputy_totals": {
+                  "101": 33030,
+                  "202": 20000
+                },
+                "selected_deputy_cents": 33030,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "88777666000100",
+                "name": "Empresa Sintética Beta",
+                "total_cents": 20000,
+                "annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "selected_annual": {
+                  "2024": 7500,
+                  "2025": 12500
+                },
+                "selected_categories": {
+                  "COMBUSTÍVEIS": 20000
+                },
+                "deputy_totals": {
+                  "101": 20000
+                },
+                "selected_deputy_cents": 20000,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              },
+              {
+                "cnpj": "99888777000282",
+                "name": "Empresa Sintética Alfa Filial",
+                "total_cents": 4000,
+                "annual": {
+                  "2025": 4000
+                },
+                "categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "selected_annual": {
+                  "2025": 4000
+                },
+                "selected_categories": {
+                  "DIVULGAÇÃO": 4000
+                },
+                "deputy_totals": {
+                  "101": 4000
+                },
+                "selected_deputy_cents": 4000,
+                "deputy_denominator_cents": 66030,
+                "ceap_denominator_cents": 92030,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "caveats": [
+                  "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                  "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                  "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                  "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                ],
+                "questions": [
+                  "Quais documentos comprovam os serviços prestados?"
+                ]
+              }
+            ],
+            "relations": [
+              {
+                "id": "252d5c32855fa641645316974636ca33d96f5c1db0ca267a821cfbaae06fe5ed",
+                "source": "cnpj:99888777000100",
+                "target": "root:99888777",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "c6eb63196fab4c9d6e518da67f5a37c09785bf4d4ab8308ea19307ce31f3f342",
+                "source": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                "target": "cnpj:99888777000100",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "1a906520f3c50886e0934414e7f9184ad95793664c714403069dec4266b21433",
+                "source": "cnpj:88777666000100",
+                "target": "root:88777666",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "a1ded4de4f2bf624e7987a50a954a2418170fde34150d6b55e9d10b2d305f193",
+                "source": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                "target": "cnpj:88777666000100",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "b8561fb461222301b7e4d1a3bae69e4cebbf5ac8b0aab12de1197b1e190e7585",
+                "source": "cnpj:88777666000100",
+                "target": "sanction:ceis:SYN-001",
+                "kind": "sanction",
+                "evidence_ids": [
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ],
+                "amount_cents": null,
+                "label": "Registro no snapshot; consultar escopo e datas"
+              },
+              {
+                "id": "a58ad6c58686b245477e36fc8e3db9460988c4b739c6ccb9b3892e4ad83f5465",
+                "source": "cnpj:99888777000282",
+                "target": "root:99888777",
+                "kind": "establishment",
+                "evidence_ids": [
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "amount_cents": null,
+                "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+              },
+              {
+                "id": "b9048f50cf3d3cd34245332351d9afe06ed32f2ac70709ed492fee89f328eeb5",
+                "source": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                "target": "cnpj:99888777000282",
+                "kind": "qsa_occurrence",
+                "evidence_ids": [
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "amount_cents": null,
+                "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+              },
+              {
+                "id": "b58b4f94eecbcd031ba024f9fd490fdaa07dd3b390986a66458704a14d5ca5c7",
+                "source": "deputy:101",
+                "target": "cnpj:99888777000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 33030,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "3ea0bf83a1b9a172f09de3bd0356d973150a8f61eb355eed4647a1a1aad598d3",
+                "source": "deputy:202",
+                "target": "cnpj:99888777000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 20000,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "8237ef66af946feb70028bbfa2ada72e63724aa9e4fc8f1a6c255a8bb508cf28",
+                "source": "deputy:101",
+                "target": "cnpj:88777666000100",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 20000,
+                "label": "CEAP 2024,2025"
+              },
+              {
+                "id": "8ea5ee87308af18705fd123104bc60cd4a86c914e63ca4fbef5f16c1a833b726",
+                "source": "deputy:101",
+                "target": "cnpj:99888777000282",
+                "kind": "payment",
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                ],
+                "amount_cents": 4000,
+                "label": "CEAP 2024,2025"
+              }
+            ],
+            "nodes": [
+              {
+                "id": "cnpj:99888777000100",
+                "label": "Empresa Sintética Alfa",
+                "kind": "company"
+              },
+              {
+                "id": "root:99888777",
+                "label": "Raiz CNPJ 99888777",
+                "kind": "root"
+              },
+              {
+                "id": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "cnpj:88777666000100",
+                "label": "Empresa Sintética Beta",
+                "kind": "company"
+              },
+              {
+                "id": "root:88777666",
+                "label": "Raiz CNPJ 88777666",
+                "kind": "root"
+              },
+              {
+                "id": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "sanction:ceis:SYN-001",
+                "label": "ceis SYN-001",
+                "kind": "sanction"
+              },
+              {
+                "id": "cnpj:99888777000282",
+                "label": "Empresa Sintética Alfa Filial",
+                "kind": "company"
+              },
+              {
+                "id": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                "label": "Pessoa Exemplo Homônima",
+                "kind": "qsa_occurrence"
+              },
+              {
+                "id": "deputy:101",
+                "label": "Deputada Exemplo A",
+                "kind": "deputy"
+              },
+              {
+                "id": "deputy:202",
+                "label": "Deputado Exemplo B",
+                "kind": "deputy"
+              }
+            ],
+            "findings": [
+              "Empresa Sintética Alfa: R$ 530.30 na CEAP do recorte; 2 parlamentares identificados.",
+              "Empresa Sintética Beta: R$ 200.00 na CEAP do recorte; 1 parlamentares identificados.",
+              "Empresa Sintética Alfa Filial: R$ 40.00 na CEAP do recorte; 1 parlamentares identificados."
+            ],
+            "caveats": [
+              "Sanções e cadastros não demonstram, por si, irregularidade.",
+              "Cobertura parcial de meses nos anos [2024, 2025].",
+              "DEMONSTRAÇÃO: dados integralmente sintéticos."
+            ],
+            "status": "review",
+            "revision": 1,
+            "evidence_ids": [
+              "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+              "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+              "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+              "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+            ],
+            "truncated": false
+          },
+          "status": "awaiting_review"
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "supervisor": {
+          "next": "human",
+          "events": [
+            {
+              "sender": "supervisor",
+              "recipient": "human",
+              "task_id": "human:1",
+              "scope_hash": "9669db49eeda17cc45e3b53b137b430b92147b4fd938b7425618a34474b25f4b",
+              "status": "pending",
+              "payload": {
+                "reason": "Próxima lacuna obrigatória do protocolo"
+              },
+              "evidence_ids": [],
+              "timestamp": "2026-12-17T03:10:58.154578+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "updates",
+      "data": {
+        "__interrupt__": [
+          {
+            "value": {
+              "type": "editorial_review",
+              "dossier_hash": "025665836e15d6535cc42d7051c01b2579d6561f9a2df58a18fd463a4d5898f4",
+              "scope": {
+                "years": [
+                  2024,
+                  2025
+                ],
+                "deputy_id": 101
+              },
+              "verdict": {
+                "outcome": "PASS",
+                "issues": [],
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                ]
+              },
+              "dossier": {
+                "title": "Mapa de Fornecedores da Câmara",
+                "instruction": "Mapeie fornecedores e fontes",
+                "scope": {
+                  "years": [
+                    2024,
+                    2025
+                  ],
+                  "deputy_id": 101,
+                  "cnpjs": [],
+                  "category": null,
+                  "limit": 5,
+                  "enrich_limit": 3,
+                  "version": 1
+                },
+                "profiles": [
+                  {
+                    "cnpj": "99888777000100",
+                    "name": "Empresa Sintética Alfa",
+                    "total_cents": 53030,
+                    "annual": {
+                      "2024": 23030,
+                      "2025": 30000
+                    },
+                    "categories": {
+                      "DIVULGAÇÃO": 53030
+                    },
+                    "selected_annual": {
+                      "2024": 15030,
+                      "2025": 18000
+                    },
+                    "selected_categories": {
+                      "DIVULGAÇÃO": 33030
+                    },
+                    "deputy_totals": {
+                      "101": 33030,
+                      "202": 20000
+                    },
+                    "selected_deputy_cents": 33030,
+                    "deputy_denominator_cents": 66030,
+                    "ceap_denominator_cents": 92030,
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                    ],
+                    "caveats": [
+                      "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                      "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                      "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                      "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                    ],
+                    "questions": [
+                      "Quais documentos comprovam os serviços prestados?"
+                    ]
+                  },
+                  {
+                    "cnpj": "88777666000100",
+                    "name": "Empresa Sintética Beta",
+                    "total_cents": 20000,
+                    "annual": {
+                      "2024": 7500,
+                      "2025": 12500
+                    },
+                    "categories": {
+                      "COMBUSTÍVEIS": 20000
+                    },
+                    "selected_annual": {
+                      "2024": 7500,
+                      "2025": 12500
+                    },
+                    "selected_categories": {
+                      "COMBUSTÍVEIS": 20000
+                    },
+                    "deputy_totals": {
+                      "101": 20000
+                    },
+                    "selected_deputy_cents": 20000,
+                    "deputy_denominator_cents": 66030,
+                    "ceap_denominator_cents": 92030,
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                    ],
+                    "caveats": [
+                      "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                      "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                      "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                      "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                    ],
+                    "questions": [
+                      "Quais documentos comprovam os serviços prestados?"
+                    ]
+                  },
+                  {
+                    "cnpj": "99888777000282",
+                    "name": "Empresa Sintética Alfa Filial",
+                    "total_cents": 4000,
+                    "annual": {
+                      "2025": 4000
+                    },
+                    "categories": {
+                      "DIVULGAÇÃO": 4000
+                    },
+                    "selected_annual": {
+                      "2025": 4000
+                    },
+                    "selected_categories": {
+                      "DIVULGAÇÃO": 4000
+                    },
+                    "deputy_totals": {
+                      "101": 4000
+                    },
+                    "selected_deputy_cents": 4000,
+                    "deputy_denominator_cents": 66030,
+                    "ceap_denominator_cents": 92030,
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ],
+                    "caveats": [
+                      "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                      "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                      "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                      "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                    ],
+                    "questions": [
+                      "Quais documentos comprovam os serviços prestados?"
+                    ]
+                  }
+                ],
+                "relations": [
+                  {
+                    "id": "252d5c32855fa641645316974636ca33d96f5c1db0ca267a821cfbaae06fe5ed",
+                    "source": "cnpj:99888777000100",
+                    "target": "root:99888777",
+                    "kind": "establishment",
+                    "evidence_ids": [
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                    ],
+                    "amount_cents": null,
+                    "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+                  },
+                  {
+                    "id": "c6eb63196fab4c9d6e518da67f5a37c09785bf4d4ab8308ea19307ce31f3f342",
+                    "source": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                    "target": "cnpj:99888777000100",
+                    "kind": "qsa_occurrence",
+                    "evidence_ids": [
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                    ],
+                    "amount_cents": null,
+                    "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+                  },
+                  {
+                    "id": "1a906520f3c50886e0934414e7f9184ad95793664c714403069dec4266b21433",
+                    "source": "cnpj:88777666000100",
+                    "target": "root:88777666",
+                    "kind": "establishment",
+                    "evidence_ids": [
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                    ],
+                    "amount_cents": null,
+                    "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+                  },
+                  {
+                    "id": "a1ded4de4f2bf624e7987a50a954a2418170fde34150d6b55e9d10b2d305f193",
+                    "source": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                    "target": "cnpj:88777666000100",
+                    "kind": "qsa_occurrence",
+                    "evidence_ids": [
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                    ],
+                    "amount_cents": null,
+                    "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+                  },
+                  {
+                    "id": "b8561fb461222301b7e4d1a3bae69e4cebbf5ac8b0aab12de1197b1e190e7585",
+                    "source": "cnpj:88777666000100",
+                    "target": "sanction:ceis:SYN-001",
+                    "kind": "sanction",
+                    "evidence_ids": [
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                    ],
+                    "amount_cents": null,
+                    "label": "Registro no snapshot; consultar escopo e datas"
+                  },
+                  {
+                    "id": "a58ad6c58686b245477e36fc8e3db9460988c4b739c6ccb9b3892e4ad83f5465",
+                    "source": "cnpj:99888777000282",
+                    "target": "root:99888777",
+                    "kind": "establishment",
+                    "evidence_ids": [
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ],
+                    "amount_cents": null,
+                    "label": "Raiz cadastral do CNPJ; não é prova de grupo econômico"
+                  },
+                  {
+                    "id": "b9048f50cf3d3cd34245332351d9afe06ed32f2ac70709ed492fee89f328eeb5",
+                    "source": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                    "target": "cnpj:99888777000282",
+                    "kind": "qsa_occurrence",
+                    "evidence_ids": [
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ],
+                    "amount_cents": null,
+                    "label": "Ocorrência QSA atual; identidade entre empresas não confirmada"
+                  },
+                  {
+                    "id": "b58b4f94eecbcd031ba024f9fd490fdaa07dd3b390986a66458704a14d5ca5c7",
+                    "source": "deputy:101",
+                    "target": "cnpj:99888777000100",
+                    "kind": "payment",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                    ],
+                    "amount_cents": 33030,
+                    "label": "CEAP 2024,2025"
+                  },
+                  {
+                    "id": "3ea0bf83a1b9a172f09de3bd0356d973150a8f61eb355eed4647a1a1aad598d3",
+                    "source": "deputy:202",
+                    "target": "cnpj:99888777000100",
+                    "kind": "payment",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                    ],
+                    "amount_cents": 20000,
+                    "label": "CEAP 2024,2025"
+                  },
+                  {
+                    "id": "8237ef66af946feb70028bbfa2ada72e63724aa9e4fc8f1a6c255a8bb508cf28",
+                    "source": "deputy:101",
+                    "target": "cnpj:88777666000100",
+                    "kind": "payment",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                    ],
+                    "amount_cents": 20000,
+                    "label": "CEAP 2024,2025"
+                  },
+                  {
+                    "id": "8ea5ee87308af18705fd123104bc60cd4a86c914e63ca4fbef5f16c1a833b726",
+                    "source": "deputy:101",
+                    "target": "cnpj:99888777000282",
+                    "kind": "payment",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db"
+                    ],
+                    "amount_cents": 4000,
+                    "label": "CEAP 2024,2025"
+                  }
+                ],
+                "nodes": [
+                  {
+                    "id": "cnpj:99888777000100",
+                    "label": "Empresa Sintética Alfa",
+                    "kind": "company"
+                  },
+                  {
+                    "id": "root:99888777",
+                    "label": "Raiz CNPJ 99888777",
+                    "kind": "root"
+                  },
+                  {
+                    "id": "qsa:388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc:0",
+                    "label": "Pessoa Exemplo Homônima",
+                    "kind": "qsa_occurrence"
+                  },
+                  {
+                    "id": "cnpj:88777666000100",
+                    "label": "Empresa Sintética Beta",
+                    "kind": "company"
+                  },
+                  {
+                    "id": "root:88777666",
+                    "label": "Raiz CNPJ 88777666",
+                    "kind": "root"
+                  },
+                  {
+                    "id": "qsa:3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46:0",
+                    "label": "Pessoa Exemplo Homônima",
+                    "kind": "qsa_occurrence"
+                  },
+                  {
+                    "id": "sanction:ceis:SYN-001",
+                    "label": "ceis SYN-001",
+                    "kind": "sanction"
+                  },
+                  {
+                    "id": "cnpj:99888777000282",
+                    "label": "Empresa Sintética Alfa Filial",
+                    "kind": "company"
+                  },
+                  {
+                    "id": "qsa:501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4:0",
+                    "label": "Pessoa Exemplo Homônima",
+                    "kind": "qsa_occurrence"
+                  },
+                  {
+                    "id": "deputy:101",
+                    "label": "Deputada Exemplo A",
+                    "kind": "deputy"
+                  },
+                  {
+                    "id": "deputy:202",
+                    "label": "Deputado Exemplo B",
+                    "kind": "deputy"
+                  }
+                ],
+                "findings": [
+                  "Empresa Sintética Alfa: R$ 530.30 na CEAP do recorte; 2 parlamentares identificados.",
+                  "Empresa Sintética Beta: R$ 200.00 na CEAP do recorte; 1 parlamentares identificados.",
+                  "Empresa Sintética Alfa Filial: R$ 40.00 na CEAP do recorte; 1 parlamentares identificados."
+                ],
+                "caveats": [
+                  "Sanções e cadastros não demonstram, por si, irregularidade.",
+                  "Cobertura parcial de meses nos anos [2024, 2025].",
+                  "DEMONSTRAÇÃO: dados integralmente sintéticos."
+                ],
+                "status": "review",
+                "revision": 1,
+                "evidence_ids": [
+                  "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                  "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                  "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                  "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                ],
+                "truncated": false
+              },
+              "choices": [
+                "approve",
+                "reject",
+                "edit"
+              ],
+              "consensus": {
+                "summary": {
+                  "profiles": [
+                    {
+                      "cnpj": "99888777000100",
+                      "name": "Empresa Sintética Alfa",
+                      "total_cents": 53030,
+                      "annual": {
+                        "2024": 23030,
+                        "2025": 30000
+                      },
+                      "categories": {
+                        "DIVULGAÇÃO": 53030
+                      },
+                      "selected_annual": {
+                        "2024": 15030,
+                        "2025": 18000
+                      },
+                      "selected_categories": {
+                        "DIVULGAÇÃO": 33030
+                      },
+                      "deputy_totals": {
+                        "101": 33030,
+                        "202": 20000
+                      },
+                      "selected_deputy_cents": 33030,
+                      "deputy_denominator_cents": 66030,
+                      "ceap_denominator_cents": 92030,
+                      "evidence_ids": [
+                        "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                        "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc"
+                      ],
+                      "caveats": [
+                        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                      ],
+                      "questions": [
+                        "Quais documentos comprovam os serviços prestados?"
+                      ]
+                    },
+                    {
+                      "cnpj": "88777666000100",
+                      "name": "Empresa Sintética Beta",
+                      "total_cents": 20000,
+                      "annual": {
+                        "2024": 7500,
+                        "2025": 12500
+                      },
+                      "categories": {
+                        "COMBUSTÍVEIS": 20000
+                      },
+                      "selected_annual": {
+                        "2024": 7500,
+                        "2025": 12500
+                      },
+                      "selected_categories": {
+                        "COMBUSTÍVEIS": 20000
+                      },
+                      "deputy_totals": {
+                        "101": 20000
+                      },
+                      "selected_deputy_cents": 20000,
+                      "deputy_denominator_cents": 66030,
+                      "ceap_denominator_cents": 92030,
+                      "evidence_ids": [
+                        "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                        "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46"
+                      ],
+                      "caveats": [
+                        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                      ],
+                      "questions": [
+                        "Quais documentos comprovam os serviços prestados?"
+                      ]
+                    },
+                    {
+                      "cnpj": "99888777000282",
+                      "name": "Empresa Sintética Alfa Filial",
+                      "total_cents": 4000,
+                      "annual": {
+                        "2025": 4000
+                      },
+                      "categories": {
+                        "DIVULGAÇÃO": 4000
+                      },
+                      "selected_annual": {
+                        "2025": 4000
+                      },
+                      "selected_categories": {
+                        "DIVULGAÇÃO": 4000
+                      },
+                      "deputy_totals": {
+                        "101": 4000
+                      },
+                      "selected_deputy_cents": 4000,
+                      "deputy_denominator_cents": 66030,
+                      "ceap_denominator_cents": 92030,
+                      "evidence_ids": [
+                        "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                        "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                      ],
+                      "caveats": [
+                        "Participação refere-se à CEAP, não ao faturamento da empresa.",
+                        "Ocorrência cadastral atual; não confirma identidade entre empresas nem sócios históricos.",
+                        "Ausência de registro não certifica regularidade; snapshot não é histórico completo.",
+                        "Documentos refletem a versão recuperada; conferir redação aplicável ao período da despesa."
+                      ],
+                      "questions": [
+                        "Quais documentos comprovam os serviços prestados?"
+                      ]
+                    }
+                  ],
+                  "evidence_ids": [
+                    "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                    "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                    "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                    "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                  ]
+                },
+                "round": 2,
+                "votes": [
+                  {
+                    "agent": "analyst",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "researcher",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  },
+                  {
+                    "agent": "editor",
+                    "score": 2.0,
+                    "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                    "evidence_ids": [
+                      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                      "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                      "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                      "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                    ]
+                  }
+                ],
+                "history": [
+                  {
+                    "round": 1,
+                    "votes": [
+                      {
+                        "agent": "analyst",
+                        "score": 3.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      },
+                      {
+                        "agent": "researcher",
+                        "score": 1.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      },
+                      {
+                        "agent": "editor",
+                        "score": 2.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      }
+                    ],
+                    "weights": {
+                      "analyst": 0.4,
+                      "researcher": 0.35,
+                      "editor": 0.25
+                    },
+                    "mean": 2.0500000000000003,
+                    "dispersion": 2.0
+                  },
+                  {
+                    "round": 2,
+                    "votes": [
+                      {
+                        "agent": "analyst",
+                        "score": 2.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      },
+                      {
+                        "agent": "researcher",
+                        "score": 2.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      },
+                      {
+                        "agent": "editor",
+                        "score": 2.0,
+                        "rationale": "Voto roteirizado de teste; não é divergência real de LLM.",
+                        "evidence_ids": [
+                          "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+                          "388be7363d6bb5a52b8047a188850aab8232c912788045d9cdb0ae3e91c502bc",
+                          "3bff84d3328c52c566bc524de1a3db920f63ff6faedf766cae5bc1f12fc01c46",
+                          "501039754659b0a5d4bb1b6ae99ce71c5c4b09dd67c5cd7f541b6ea1daa37ab4"
+                        ]
+                      }
+                    ],
+                    "weights": {
+                      "analyst": 0.4,
+                      "researcher": 0.35,
+                      "editor": 0.25
+                    },
+                    "mean": 2.0,
+                    "dispersion": 0.0
+                  }
+                ],
+                "weights": {
+                  "analyst": 0.4,
+                  "researcher": 0.35,
+                  "editor": 0.25
+                },
+                "mean": 2.0,
+                "dispersion": 0.0,
+                "status": "consensus"
+              }
+            },
+            "id": "9e6aa3eba8b807180168bcd0a617bdfd",
+            "response_schema": null
+          }
+        ]
+      }
+    },
+    {
+      "event": "end",
+      "data": {
+        "run_id": "01a281fb-42aa-775a-9aca-a7b2dbf4d401",
+        "status": "success"
+      }
+    }
+  ],
+  "next": [
+    "human"
+  ],
+  "status": "awaiting_review"
+}

@@ -1,0 +1,49 @@
+{
+  "thread": "520b5911-a108-440f-9b3d-6e82a81e2c12",
+  "inline_zoom_works": true,
+  "inline_drag_works": true,
+  "fit_restores_view": true,
+  "fullscreen_used": false,
+  "old_source_section_removed": true,
+  "findings_by_agent": {
+    "supervisor": [
+      "Recorte identificado: 2025; 5 CNPJs no ranking; categoria todas."
+    ],
+    "analyst": [
+      "Os 5 CNPJs mapeados receberam, juntos, R$ 311.161,45 de Tabata Amaral no recorte de 2025.",
+      "SJR IMOVEIS LTDA (CNPJ 33.927.528/0001-60): R$ 125.317,90 (MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR).",
+      "HUEVOS PRODUCAO E ASSESSORIA LTDA (CNPJ 10.951.191/0001-20): R$ 94.333,55 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.).",
+      "ASHLLEY KAROLYNE SANTANA DE MELO (CNPJ 62.570.543/0001-00): R$ 34.400,00 (DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.)."
+    ],
+    "researcher": [
+      "Cadastros empresariais localizados para 5 CNPJs do ranking.",
+      "ASHLLEY KAROLYNE SANTANA DE MELO (CNPJ 32.731.094/0001-65): 5 inscrições em dívida ativa na base PGFN. Referência: 2026-09-30.",
+      "MONICA ROSANE FERNANDES PINHEIRO DE LIMA aparece como sócio/administrador no cadastro de SJR IMOVEIS LTDA (CNPJ 33.927.528/0001-60).",
+      "ROGER HILAOKI MACEDO NAGATANI aparece como sócio/administrador no cadastro de SJR IMOVEIS LTDA (CNPJ 33.927.528/0001-60).",
+      "MARIA CAROLINA TREVISAN aparece como sócio/administrador no cadastro de HUEVOS PRODUCAO E ASSESSORIA LTDA (CNPJ 10.951.191/0001-20).",
+      "3 trechos normativos distintos recuperados para fundamentar a apuração."
+    ],
+    "editor": [
+      "15 perguntas de aprofundamento propostas para os perfis do dossiê.",
+      "Para SJR IMOVEIS LTDA (CNPJ 33.927.528/0001-60): Quais documentos comprovam os serviços prestados para a manutenção do escritório de apoio à atividade parlamentar no ano de 2025?",
+      "Para SJR IMOVEIS LTDA (CNPJ 33.927.528/0001-60): Quem foram os responsáveis pela seleção da SJR IMOVEIS LTDA para a prestação de serviços em 2025?"
+    ],
+    "auditor": [
+      "Auditoria estrutural: dossiê aprovado nos critérios automáticos desta checagem.",
+      "Auditoria semântica: dossiê aprovado nos critérios automáticos desta checagem."
+    ],
+    "consensus": [
+      "Consenso registrado: prioridade global de aprofundamento 3,0/4, após 1 rodada(s)."
+    ]
+  },
+  "summary": [
+    "Os 5 CNPJs mapeados receberam, juntos, R$ 311.161,45 de Tabata Amaral no recorte de 2025.",
+    "ASHLLEY KAROLYNE SANTANA DE MELO (CNPJ 32.731.094/0001-65): 5 inscrições em dívida ativa na base PGFN. Referência: 2026-09-30.",
+    "O mapa reúne 3 ocorrências de sócios/administradores no cadastro consultado.",
+    "Os agentes chegaram a um consenso de prioridade de aprofundamento de 3,0/4."
+  ],
+  "review_status": "Revisões automáticas estrutural e semântica aprovadas. A revisão humana desta versão está pendente.",
+  "mobile_horizontal_overflow": false,
+  "page_errors": [],
+  "viewer_height": 610
+}

@@ -1,0 +1,391 @@
+[
+  {
+    "id": "H01",
+    "question": "Apure os dois maiores fornecedores de Danilo Forte, ID 62881, na CEAP de 2024. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024
+      ],
+      "deputy_id": 62881,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "20390376000167": 18232652,
+        "02286479000108": 37798033
+      },
+      "ceap_total_cents": 21143706903,
+      "deputy_total_cents": 50259042,
+      "profiles": {
+        "20390376000167": {
+          "total_cents": 18232652,
+          "annual": {
+            "2024": 18232652
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 18232652
+          },
+          "deputy_totals": {
+            "62881": 7532652,
+            "160635": 2200000,
+            "178972": 4500000,
+            "220650": 4000000
+          },
+          "selected_deputy_cents": 7532652,
+          "selected_annual": {
+            "2024": 7532652
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 7532652
+          }
+        },
+        "02286479000108": {
+          "total_cents": 37798033,
+          "annual": {
+            "2024": 37798033
+          },
+          "categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 37798033
+          },
+          "deputy_totals": {
+            "62881": 6505060,
+            "98057": 11043300,
+            "141391": 1302193,
+            "178972": 1715800,
+            "220550": 7565754,
+            "220589": 1708300,
+            "220596": 1846400,
+            "220632": 4611826,
+            "228941": 1499400
+          },
+          "selected_deputy_cents": 6505060,
+          "selected_annual": {
+            "2024": 6505060
+          },
+          "selected_categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 6505060
+          }
+        }
+      }
+    },
+    "data_mode": "integrated",
+    "split": "test",
+    "reference_method": "Decimal sobre linhas originais persistidas, sem analyze ou SUM SQL"
+  },
+  {
+    "id": "H02",
+    "question": "Apure os dois maiores fornecedores de Julio Arcoverde, ID 66385, na CEAP de 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2025
+      ],
+      "deputy_id": 66385,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "10667670000110": 15170000,
+        "21088004000143": 20793000
+      },
+      "ceap_total_cents": 24034747845,
+      "deputy_total_cents": 42459855,
+      "profiles": {
+        "10667670000110": {
+          "total_cents": 15170000,
+          "annual": {
+            "2025": 15170000
+          },
+          "categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 15170000
+          },
+          "deputy_totals": {
+            "66385": 12630000,
+            "234406": 2540000
+          },
+          "selected_deputy_cents": 12630000,
+          "selected_annual": {
+            "2025": 12630000
+          },
+          "selected_categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 12630000
+          }
+        },
+        "21088004000143": {
+          "total_cents": 20793000,
+          "annual": {
+            "2025": 20793000
+          },
+          "categories": {
+            "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 20793000
+          },
+          "deputy_totals": {
+            "66385": 8700000,
+            "220688": 10440000,
+            "234406": 1653000
+          },
+          "selected_deputy_cents": 8700000,
+          "selected_annual": {
+            "2025": 8700000
+          },
+          "selected_categories": {
+            "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.": 8700000
+          }
+        }
+      }
+    },
+    "data_mode": "integrated",
+    "split": "test",
+    "reference_method": "Decimal sobre linhas originais persistidas, sem analyze ou SUM SQL"
+  },
+  {
+    "id": "H03",
+    "question": "Apure os dois maiores fornecedores de Fausto Pinato, ID 66828, na CEAP de 2024 e 2025. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 66828,
+      "cnpjs": [],
+      "category": null,
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "07319323000191": 660942348,
+        "46933438000123": 13587921
+      },
+      "ceap_total_cents": 45178454748,
+      "deputy_total_cents": 94550855,
+      "profiles": {
+        "07319323000191": {
+          "total_cents": 660942348,
+          "annual": {
+            "2024": 338210871,
+            "2025": 322731477
+          },
+          "categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 660942348
+          },
+          "deputy_totals": {
+            "None": 15715000,
+            "66828": 30100000,
+            "73604": 10738600,
+            "73801": 470000,
+            "74043": 9560000,
+            "74084": 11270000,
+            "98148": 2358500,
+            "98615": 4180800,
+            "107970": 550000,
+            "122974": 7270000,
+            "133439": 1065500,
+            "133810": 9120000,
+            "141470": 380000,
+            "141531": 8474900,
+            "143942": 680000,
+            "150418": 6370000,
+            "157130": 4261100,
+            "160535": 5346100,
+            "160552": 5207700,
+            "160665": 1521400,
+            "160673": 7291300,
+            "161440": 450000,
+            "162332": 11760000,
+            "165470": 16240000,
+            "178829": 14860000,
+            "178866": 9991200,
+            "178881": 18250000,
+            "178943": 524000,
+            "204378": 18014300,
+            "204388": 3080000,
+            "204422": 22820667,
+            "204433": 22700,
+            "204462": 3570000,
+            "204464": 85000,
+            "204507": 7231100,
+            "204511": 308000,
+            "204517": 185000,
+            "204518": 870000,
+            "204525": 7965900,
+            "204571": 30357600,
+            "205550": 28930000,
+            "213274": 9649500,
+            "214694": 9891500,
+            "220527": 2660000,
+            "220530": 1061500,
+            "220537": 105000,
+            "220549": 5400000,
+            "220563": 7100000,
+            "220569": 27130000,
+            "220574": 3915000,
+            "220575": 11521300,
+            "220579": 19510000,
+            "220580": 1520000,
+            "220583": 896900,
+            "220593": 10410000,
+            "220601": 10040000,
+            "220606": 12052400,
+            "220608": 8650000,
+            "220625": 18512700,
+            "220629": 7435000,
+            "220633": 291300,
+            "220644": 8261158,
+            "220649": 2730000,
+            "220652": 13620000,
+            "220654": 810000,
+            "220660": 1775800,
+            "220662": 1339300,
+            "220665": 1402000,
+            "220682": 16950300,
+            "220695": 22975828,
+            "220700": 8432600,
+            "224333": 8061728,
+            "226837": 11280000,
+            "227275": 2550000,
+            "229259": 1170000,
+            "74095": 4751300,
+            "74478": 5280000,
+            "141398": 4320000,
+            "141480": 205700,
+            "178854": 48000,
+            "178954": 1571300,
+            "178966": 75000,
+            "198783": 1260000,
+            "204362": 228000,
+            "204376": 1880000,
+            "204379": 464000,
+            "204427": 2800000,
+            "204460": 4950000,
+            "204479": 800000,
+            "204515": 1736000,
+            "204574": 317000,
+            "209189": 431700,
+            "220547": 2450000,
+            "220559": 7808000,
+            "220578": 315000,
+            "220616": 960000,
+            "220639": 3126667,
+            "220668": 283500,
+            "227660": 645000,
+            "230767": 6979000,
+            "234310": 700000
+          },
+          "selected_deputy_cents": 30100000,
+          "selected_annual": {
+            "2024": 15120000,
+            "2025": 14980000
+          },
+          "selected_categories": {
+            "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES": 30100000
+          }
+        },
+        "46933438000123": {
+          "total_cents": 13587921,
+          "annual": {
+            "2024": 7355608,
+            "2025": 6232313
+          },
+          "categories": {
+            "COMBUSTÍVEIS E LUBRIFICANTES.": 13587921
+          },
+          "deputy_totals": {
+            "66828": 13575367,
+            "178829": 12554
+          },
+          "selected_deputy_cents": 13575367,
+          "selected_annual": {
+            "2024": 7355608,
+            "2025": 6219759
+          },
+          "selected_categories": {
+            "COMBUSTÍVEIS E LUBRIFICANTES.": 13575367
+          }
+        }
+      }
+    },
+    "data_mode": "integrated",
+    "split": "test",
+    "reference_method": "Decimal sobre linhas originais persistidas, sem analyze ou SUM SQL"
+  },
+  {
+    "id": "H04",
+    "question": "Apure os dois maiores fornecedores de Bacelar, ID 69871, na CEAP de 2024 e 2025 somente na categoria DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.. Informe os CNPJs e os pagamentos, evolução por ano, categorias e valores recebidos de outros deputados no mesmo recorte. Pesquise cadastro e sanções dos dois; apresente fontes, limitações e perguntas documentais sem presumir irregularidade.",
+    "scope": {
+      "years": [
+        2024,
+        2025
+      ],
+      "deputy_id": 69871,
+      "cnpjs": [],
+      "category": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "limit": 2,
+      "enrich_limit": 2,
+      "version": 1
+    },
+    "reference": {
+      "companies": {
+        "39227792000177": 13500000,
+        "38343508000165": 10804650
+      },
+      "ceap_total_cents": 20220901192,
+      "deputy_total_cents": 37827650,
+      "profiles": {
+        "39227792000177": {
+          "total_cents": 13500000,
+          "annual": {
+            "2024": 3500000,
+            "2025": 10000000
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+          },
+          "deputy_totals": {
+            "69871": 13500000
+          },
+          "selected_deputy_cents": 13500000,
+          "selected_annual": {
+            "2024": 3500000,
+            "2025": 10000000
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 13500000
+          }
+        },
+        "38343508000165": {
+          "total_cents": 10804650,
+          "annual": {
+            "2024": 4368150,
+            "2025": 6436500
+          },
+          "categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+          },
+          "deputy_totals": {
+            "69871": 10804650
+          },
+          "selected_deputy_cents": 10804650,
+          "selected_annual": {
+            "2024": 4368150,
+            "2025": 6436500
+          },
+          "selected_categories": {
+            "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.": 10804650
+          }
+        }
+      }
+    },
+    "data_mode": "integrated",
+    "split": "test",
+    "reference_method": "Decimal sobre linhas originais persistidas, sem analyze ou SUM SQL"
+  }
+]

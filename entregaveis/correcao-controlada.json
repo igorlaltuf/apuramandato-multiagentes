@@ -1,0 +1,21 @@
+{
+  "mode": "dummy",
+  "fault_injection": true,
+  "draft_values_cents": [
+    53031,
+    53030
+  ],
+  "status": "awaiting_review",
+  "correction_rounds": 1,
+  "verdict": {
+    "outcome": "PASS",
+    "issues": [],
+    "evidence_ids": [
+      "f3029f9fd5314d1e12fd8372c29798518b4ab68b7eea71184339fbd021f5a88d",
+      "02d1f7558fd055c0d6adbc419a8144ed802d0dcc5fddf241fe872c1400cd86db",
+      "d99487461970e30689f28360f230461dc594f81d1f19abe1b23277c6764530ac",
+      "3249015a66e4d00c1b44293a8d6ed26fe1f7aa56155b7c8cb39f77000410b5b0"
+    ]
+  },
+  "limitation": "Teste controlado, não um incidente espontâneo em produção."
+}
