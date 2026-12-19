@@ -1,0 +1,10 @@
+{
+  "steps": 12,
+  "speech_and_screen_bullets": true,
+  "presentation_mode": true,
+  "next_previous_keyboard": true,
+  "pdf_contains_all_steps": true,
+  "mobile_horizontal_overflow": false,
+  "page_errors": [],
+  "source": "scripts/build_presentation_script.py"
+}

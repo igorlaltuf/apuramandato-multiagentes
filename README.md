@@ -4,6 +4,8 @@ Sistema de apuração multiagente com LangGraph para pagamentos CEAP, fornecedor
 
 Conceitos para a apresentação, exemplos de perguntas e comparação com o Apura Cota: [como explicar o projeto](docs/como-explicar-o-projeto.md).
 
+Roteiro em bullets para apresentar o projeto, com o que falar e mostrar em 12 passos: [PDF](entregaveis/guia-didatico/roteiro-apresentacao.pdf), [versão em texto](docs/roteiro-apresentacao-bullets.md) e [HTML com modo apresentação](entregaveis/guia-didatico/roteiro-apresentacao.html).
+
 **Estado:** fluxo integrado com modelos e fontes reais, dossiê aprovado, avaliações LangSmith e comparações online preservadas. Serving LangServe local com autenticação, SSE, SQLite e reinício foi executado sem assinatura de hospedagem. Veja [estado da entrega](docs/ESTADO_DA_IMPLEMENTACAO.md), [operação local](deployment/local-serving.md) e [comparações](docs/comparacoes.md).
 
 O [relatório técnico em PDF](entregaveis/igor_laltuf_ai-agents_langgraph-multiagent.pdf) e as evidências de avaliação estão neste repositório. A execução usa dados sintéticos por padrão; as bases reais e credenciais são configuradas separadamente.
